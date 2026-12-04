@@ -1,0 +1,56 @@
+Base
+====
+
+.. code-block:: cpp
+
+   #include <rainbow/rb_sdk/base.hpp>
+
+SDK
+---
+
+.. doxygenclass:: RBBaseSDK
+   :project: rb_sdk
+   :members:
+
+Types
+-----
+
+.. doxygenstruct:: MoveType
+   :project: rb_sdk
+   :members:
+
+.. doxygenstruct:: ConnectOptions
+   :project: rb_sdk
+   :members:
+
+.. doxygenclass:: VisionClientRegistry
+   :project: rb_sdk
+   :members:
+
+.. doxygenclass:: FlowValue
+   :project: rb_sdk
+   :members:
+
+.. doxygenclass:: FlowManagerContext
+   :project: rb_sdk
+   :members:
+
+.. doxygenclass:: FlowManagerArgs
+   :project: rb_sdk
+   :members:
+
+.. doxygenclass:: StopWake
+   :project: rb_sdk
+   :members:
+
+.. doxygenclass:: PeriodicTicker
+   :project: rb_sdk
+   :members:
+
+.. doxygenfile:: base.hpp
+   :project: rb_sdk
+   :sections: enum typedef func
+
+.. doxygenfile:: flow_manager_args.hpp
+   :project: rb_sdk
+   :sections: enum typedef func

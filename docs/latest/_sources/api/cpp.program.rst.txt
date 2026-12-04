@@ -1,0 +1,30 @@
+Program
+=======
+
+.. code-block:: cpp
+
+   #include <rainbow/rb_sdk/program/rb_program_sdk.hpp>
+
+SDK
+---
+
+.. doxygenclass:: RBProgramSDK
+   :project: rb_sdk
+   :members:
+
+Types
+-----
+
+.. doxygenclass:: RpcManagerRegistry
+   :project: rb_sdk
+   :members:
+
+.. doxygenstruct:: ProgramDigitalInputCondition
+   :project: rb_sdk
+   :members:
+
+program/program_interface.hpp
+-----------------------------
+
+.. doxygenfile:: program_interface.hpp
+   :project: rb_sdk
