@@ -1,0 +1,137 @@
+Program
+=======
+
+.. code-block:: python
+
+   from rainbow.rb_sdk import RBProgramSDK
+
+   sdk = RBProgramSDK()
+
+SDK
+---
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBProgramSDK
+   :show-inheritance:
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBProgramSDK.connect
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBProgramSDK.disconnect
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBProgramSDK.close
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBProgramSDK.close_all_for_pid
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBProgramSDK.connect_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBProgramSDK.disconnect_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBProgramSDK.instance
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBProgramSDK.publish
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBProgramSDK.query
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBProgramSDK.query_all
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBProgramSDK.query_one
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBProgramSDK.receive_one
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBProgramSDK.register_zenoh_queryable
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBProgramSDK.register_zenoh_subscriber
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBProgramSDK.transmit_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBProgramSDK.zenoh_queryable
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBProgramSDK.zenoh_subscribe
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBProgramSDK.alarm
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBProgramSDK.alarm_or_halt
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBProgramSDK.all_pause
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBProgramSDK.all_stop
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBProgramSDK.before_close
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBProgramSDK.call_event_tree
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBProgramSDK.change_program
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBProgramSDK.debug_variables
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBProgramSDK.get_digital_input
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBProgramSDK.get_rpc
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBProgramSDK.interface
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBProgramSDK.log
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBProgramSDK.make_script
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBProgramSDK.plugin_execute
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBProgramSDK.program_flow_control
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBProgramSDK.set_variables
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBProgramSDK.simple_wait
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBProgramSDK.user_input
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBProgramSDK.user_select
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBProgramSDK.wait
+
+.. autofunction:: rb_sdk.rb_sdk_cpp.call_event_tree
+
+.. autofunction:: rb_sdk.rb_sdk_cpp.execute_mc_read
+
+.. autofunction:: rb_sdk.rb_sdk_cpp.execute_mc_write
+
+.. autofunction:: rb_sdk.rb_sdk_cpp.execute_modbus_read
+
+.. autofunction:: rb_sdk.rb_sdk_cpp.execute_modbus_write
+
+.. autofunction:: rb_sdk.rb_sdk_cpp.execute_socket_connect
+
+.. autofunction:: rb_sdk.rb_sdk_cpp.execute_socket_read
+
+.. autofunction:: rb_sdk.rb_sdk_cpp.execute_socket_write
+
+.. autofunction:: rb_sdk.rb_sdk_cpp.execute_xgt_read
+
+.. autofunction:: rb_sdk.rb_sdk_cpp.execute_xgt_write
+
+Types
+-----
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RpcManager
+   :show-inheritance:
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RpcResult
+   :show-inheritance:
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RpcResult.bits
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RpcResult.data_bit
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RpcResult.data_bit_fins
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RpcResult.data_word
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RpcResult.data_word_fins
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RpcResult.data_word_xgt
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RpcResult.error
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RpcResult.payload
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RpcResult.regs
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RpcResult.success

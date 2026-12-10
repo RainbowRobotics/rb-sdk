@@ -1,0 +1,120 @@
+sdk.io
+======
+
+``sdk.io`` of :class:`RBManipulateSDK` (:doc:`rb_sdk.rb_sdk_cpp.manipulate`).
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK
+   :show-inheritance:
+
+   Also has every function of :class:`RBBaseSDK` (``connect()``, ``log()``, ...).
+
+   .. rubric:: Functions
+
+   .. autosummary::
+      :nosignatures:
+
+      ~RBManipulateIOSDK.call_ext_aout
+      ~RBManipulateIOSDK.call_ext_dout
+      ~RBManipulateIOSDK.call_ext_dout_bitcombination
+      ~RBManipulateIOSDK.call_ext_dout_pulse
+      ~RBManipulateIOSDK.call_ext_dout_toggle
+      ~RBManipulateIOSDK.call_flange_dout
+      ~RBManipulateIOSDK.call_flange_power
+      ~RBManipulateIOSDK.call_multiple_ext_aout
+      ~RBManipulateIOSDK.call_multiple_ext_dout
+      ~RBManipulateIOSDK.call_multiple_ext_dout_bitcombination
+      ~RBManipulateIOSDK.call_multiple_ext_dout_pulse
+      ~RBManipulateIOSDK.call_multiple_ext_dout_toggle
+      ~RBManipulateIOSDK.call_multiple_flange_dout
+      ~RBManipulateIOSDK.call_multiple_side_aout
+      ~RBManipulateIOSDK.call_multiple_side_dout
+      ~RBManipulateIOSDK.call_multiple_side_dout_bitcombination
+      ~RBManipulateIOSDK.call_multiple_side_dout_pulse
+      ~RBManipulateIOSDK.call_multiple_side_dout_toggle
+      ~RBManipulateIOSDK.call_side_aout
+      ~RBManipulateIOSDK.call_side_dout
+      ~RBManipulateIOSDK.call_side_dout_bitcombination
+      ~RBManipulateIOSDK.call_side_dout_pulse
+      ~RBManipulateIOSDK.call_side_dout_toggle
+      ~RBManipulateIOSDK.save_after_action
+      ~RBManipulateIOSDK.save_ext_din_filter
+      ~RBManipulateIOSDK.save_ext_din_function
+      ~RBManipulateIOSDK.save_ext_dout_function
+      ~RBManipulateIOSDK.save_flange_din_filter
+      ~RBManipulateIOSDK.save_flange_din_function
+      ~RBManipulateIOSDK.save_flange_dout_function
+      ~RBManipulateIOSDK.save_network_parameter
+      ~RBManipulateIOSDK.save_side_din_filter
+      ~RBManipulateIOSDK.save_side_din_function
+      ~RBManipulateIOSDK.save_side_dout_function
+      ~RBManipulateIOSDK.save_user_script
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_ext_aout
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_ext_dout
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_ext_dout_bitcombination
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_ext_dout_pulse
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_ext_dout_toggle
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_flange_dout
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_flange_power
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_multiple_ext_aout
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_multiple_ext_dout
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_multiple_ext_dout_bitcombination
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_multiple_ext_dout_pulse
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_multiple_ext_dout_toggle
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_multiple_flange_dout
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_multiple_side_aout
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_multiple_side_dout
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_multiple_side_dout_bitcombination
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_multiple_side_dout_pulse
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_multiple_side_dout_toggle
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_side_aout
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_side_dout
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_side_dout_bitcombination
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_side_dout_pulse
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_side_dout_toggle
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.save_after_action
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.save_ext_din_filter
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.save_ext_din_function
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.save_ext_dout_function
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.save_flange_din_filter
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.save_flange_din_function
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.save_flange_dout_function
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.save_network_parameter
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.save_side_din_filter
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.save_side_din_function
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.save_side_dout_function
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.save_user_script

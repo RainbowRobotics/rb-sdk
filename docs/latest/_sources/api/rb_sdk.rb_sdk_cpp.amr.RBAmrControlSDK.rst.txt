@@ -1,0 +1,70 @@
+sdk.control
+===========
+
+``sdk.control`` of :class:`RBAmrSDK` (:doc:`rb_sdk.rb_sdk_cpp.amr`).
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBAmrControlSDK
+   :show-inheritance:
+
+   .. rubric:: Functions
+
+   .. autosummary::
+      :nosignatures:
+
+      ~RBAmrControlSDK.control_charge_trigger
+      ~RBAmrControlSDK.control_dock
+      ~RBAmrControlSDK.control_dock_stop
+      ~RBAmrControlSDK.control_get_obs_box
+      ~RBAmrControlSDK.control_get_result_dock
+      ~RBAmrControlSDK.control_get_safety_field
+      ~RBAmrControlSDK.control_get_safety_flag
+      ~RBAmrControlSDK.control_get_safety_io
+      ~RBAmrControlSDK.control_set_avoid
+      ~RBAmrControlSDK.control_set_crossing
+      ~RBAmrControlSDK.control_set_jog
+      ~RBAmrControlSDK.control_set_led
+      ~RBAmrControlSDK.control_set_motor
+      ~RBAmrControlSDK.control_set_obs_box
+      ~RBAmrControlSDK.control_set_safety_field
+      ~RBAmrControlSDK.control_set_safety_flag
+      ~RBAmrControlSDK.control_set_safety_io
+      ~RBAmrControlSDK.control_stream_frequency
+      ~RBAmrControlSDK.control_undock
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrControlSDK.control_charge_trigger
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrControlSDK.control_dock
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrControlSDK.control_dock_stop
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrControlSDK.control_get_obs_box
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrControlSDK.control_get_result_dock
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrControlSDK.control_get_safety_field
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrControlSDK.control_get_safety_flag
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrControlSDK.control_get_safety_io
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrControlSDK.control_set_avoid
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrControlSDK.control_set_crossing
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrControlSDK.control_set_jog
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrControlSDK.control_set_led
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrControlSDK.control_set_motor
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrControlSDK.control_set_obs_box
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrControlSDK.control_set_safety_field
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrControlSDK.control_set_safety_flag
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrControlSDK.control_set_safety_io
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrControlSDK.control_stream_frequency
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrControlSDK.control_undock

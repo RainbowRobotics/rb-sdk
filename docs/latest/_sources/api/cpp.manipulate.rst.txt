@@ -1,0 +1,97 @@
+Manipulate
+==========
+
+.. code-block:: cpp
+
+   #include <rainbow/rb_sdk/manipulate/rb_manipulate_sdk.hpp>
+
+SDK
+---
+
+.. doxygenclass:: RBManipulateSDK
+   :project: rb_sdk
+   :members:
+
+Sub SDKs
+--------
+
+Already available as members of ``RBManipulateSDK`` (``sdk.move``, ``sdk.io``, ...). Each class can also be used on its own.
+
+.. doxygenclass:: RBManipulateConfigSDK
+   :project: rb_sdk
+   :members:
+
+.. doxygenclass:: RBManipulateFlangeSDK
+   :project: rb_sdk
+   :members:
+
+.. doxygenclass:: RBManipulateGetDataSDK
+   :project: rb_sdk
+   :members:
+
+.. doxygenclass:: RBManipulateIOSDK
+   :project: rb_sdk
+   :members:
+
+.. doxygenclass:: RBManipulateMaintenanceSDK
+   :project: rb_sdk
+   :members:
+
+.. doxygenclass:: RBManipulateMoveSDK
+   :project: rb_sdk
+   :members:
+
+.. doxygenclass:: RBManipulatePointSDK
+   :project: rb_sdk
+   :members:
+
+.. doxygenclass:: RBManipulateProgramSDK
+   :project: rb_sdk
+   :members:
+
+.. doxygenclass:: RBManipulateSafetySDK
+   :project: rb_sdk
+   :members:
+
+.. doxygenclass:: RBManipulateServiceSDK
+   :project: rb_sdk
+   :members:
+
+.. doxygenclass:: RBManipulateStateSDK
+   :project: rb_sdk
+   :members:
+
+.. doxygenclass:: RBManipulateVisionSDK
+   :project: rb_sdk
+   :members:
+
+.. doxygenclass:: RBManipulateRT
+   :project: rb_sdk
+   :members:
+
+Types
+-----
+
+.. doxygenstruct:: SettingOptions
+   :project: rb_sdk
+   :members:
+
+.. doxygenstruct:: PinType
+   :project: rb_sdk
+   :members:
+
+.. doxygenstruct:: Project
+   :project: rb_sdk
+   :members:
+
+.. doxygenfile:: manipulate_get_data.hpp
+   :project: rb_sdk
+   :sections: enum typedef func
+
+.. doxygenfile:: manipulate_program.hpp
+   :project: rb_sdk
+   :sections: enum typedef func
+
+.. doxygenfile:: manipulate_vision.hpp
+   :project: rb_sdk
+   :sections: enum typedef func

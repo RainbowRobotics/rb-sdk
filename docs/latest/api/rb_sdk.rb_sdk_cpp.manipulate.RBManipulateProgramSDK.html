@@ -1,0 +1,1342 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>sdk.program &#8212; rb-sdk 0.12.7 documentation</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../_static/styles/theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../_static/scripts/fontawesome.js?digest=cb8930eaaf36d9849b67"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67" />
+
+    <script src="../_static/documentation_options.js?v=aa45213c"></script>
+    <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'api/rb_sdk.rb_sdk_cpp.manipulate.RBManipulateProgramSDK';</script>
+    <script>
+        DOCUMENTATION_OPTIONS.theme_version = '0.21.0';
+        DOCUMENTATION_OPTIONS.theme_switcher_json_url = 'https://rainbowrobotics.github.io/rb-sdk/docs/switcher.json';
+        DOCUMENTATION_OPTIONS.theme_switcher_version_match = '0.12.7';
+        DOCUMENTATION_OPTIONS.show_version_warning_banner =
+            true;
+        </script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="sdk.move" href="rb_sdk.rb_sdk_cpp.manipulate.RBManipulateMoveSDK.html" />
+    <link rel="prev" title="sdk.state" href="rb_sdk.rb_sdk_cpp.manipulate.RBManipulateStateSDK.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="0.12.7" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">rb-sdk 0.12.7 documentation</p>
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item current active">
+  <a class="nav-link nav-internal" href="python.html">
+    Python SDK
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="cpp.html">
+    C++ SDK
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="return_types.html">
+    FlatBuffers Types
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+<div class="version-switcher__container dropdown pst-js-only">
+  <button id="pst-version-switcher-button-2"
+    type="button"
+    class="version-switcher__button btn btn-sm dropdown-toggle"
+    data-bs-toggle="dropdown"
+    aria-haspopup="listbox"
+    aria-controls="pst-version-switcher-list-2"
+    aria-label="Version switcher list"
+  >
+    Choose version  <!-- this text may get changed later by javascript -->
+    <span class="caret"></span>
+  </button>
+  <div id="pst-version-switcher-list-2"
+    class="version-switcher__menu dropdown-menu list-group-flush py-0"
+    role="listbox" aria-labelledby="pst-version-switcher-button-2">
+    <!-- dropdown will be populated by javascript on page load -->
+  </div>
+</div></div>
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/RainbowRobotics/rb-sdk" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://pypi.org/project/rainbow-rb-sdk/" title="PyPI" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-python fa-lg" aria-hidden="true"></i><span class="visually-hidden">PyPI</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item current active">
+  <a class="nav-link nav-internal" href="python.html">
+    Python SDK
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="cpp.html">
+    C++ SDK
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="return_types.html">
+    FlatBuffers Types
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+<div class="version-switcher__container dropdown pst-js-only">
+  <button id="pst-version-switcher-button-3"
+    type="button"
+    class="version-switcher__button btn btn-sm dropdown-toggle"
+    data-bs-toggle="dropdown"
+    aria-haspopup="listbox"
+    aria-controls="pst-version-switcher-list-3"
+    aria-label="Version switcher list"
+  >
+    Choose version  <!-- this text may get changed later by javascript -->
+    <span class="caret"></span>
+  </button>
+  <div id="pst-version-switcher-list-3"
+    class="version-switcher__menu dropdown-menu list-group-flush py-0"
+    role="listbox" aria-labelledby="pst-version-switcher-button-3">
+    <!-- dropdown will be populated by javascript on page load -->
+  </div>
+</div></div>
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/RainbowRobotics/rb-sdk" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://pypi.org/project/rainbow-rb-sdk/" title="PyPI" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-python fa-lg" aria-hidden="true"></i><span class="visually-hidden">PyPI</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item pst-sidebar-collapse"><button id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
+  <svg class="pst-icon" role="img" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+    <path fill="currentColor" d="M3 15.5C2.36232 15.5 1.74874 15.2564 1.28478 14.8189C0.820828 14.3815 0.541576 13.7832 0.504167 13.1467L0.5 13L0.5 3C0.499965 2.36232 0.743605 1.74874 1.18107 1.28478C1.61854 0.820828 2.21676 0.541576 2.85333 0.504167L3 0.5L13 0.5C13.6377 0.499965 14.2513 0.743605 14.7152 1.18107C15.1792 1.61854 15.4584 2.21676 15.4958 2.85333L15.5 3L15.5 13C15.5 13.6377 15.2564 14.2513 14.8189 14.7152C14.3815 15.1792 13.7832 15.4584 13.1467 15.4958L13 15.5L3 15.5ZM3 13.8333L10.5 13.8333L10.5 2.16667L3 2.16667C2.79589 2.16669 2.59889 2.24163 2.44636 2.37726C2.29383 2.5129 2.19638 2.69979 2.1725 2.9025L2.16667 3L2.16667 13C2.16669 13.2041 2.24163 13.4011 2.37726 13.5536C2.5129 13.7062 2.69979 13.8036 2.9025 13.8275L3 13.8333ZM6.65583 10.325L6.5775 10.2558L4.91083 8.58917C4.76735 8.44567 4.68116 8.25476 4.66843 8.05223C4.65569 7.84971 4.71729 7.6495 4.84167 7.48917L4.91083 7.41083L6.5775 5.74417C6.72747 5.59471 6.9287 5.50794 7.14032 5.50148C7.35194 5.49502 7.55809 5.56935 7.7169 5.70937C7.8757 5.8494 7.97525 6.04463 7.99533 6.25539C8.01541 6.46616 7.95451 6.67667 7.825 6.84417L7.75583 6.9225L6.67917 8L7.75583 9.0775C7.89931 9.22099 7.98551 9.41191 7.99824 9.61443C8.01097 9.81695 7.94938 10.0172 7.825 10.1775L7.75583 10.2558C7.61234 10.3993 7.42142 10.4855 7.2189 10.4982C7.01638 10.511 6.81617 10.4494 6.65583 10.325Z"/>
+  </svg>
+  <span class="pst-collapse-sidebar-label">Collapse Sidebar</span>
+  <span class="pst-expand-sidebar-label">Expand Sidebar</span>
+</button></div>
+        <div class="sidebar-primary-item">
+
+<nav class="bd-docs-nav bd-links"
+     aria-label="Section Navigation">
+  <p class="bd-links__title" role="heading" aria-level="1">Section Navigation</p>
+  <div class="bd-toc-item navbar-nav"><ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.base.html">Base</a></li>
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.manipulate.html">Manipulate</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.manipulate.RBManipulateStateSDK.html">sdk.state</a></li>
+<li class="toctree-l2 current active"><a class="current reference internal" href="#">sdk.program</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.manipulate.RBManipulateMoveSDK.html">sdk.move</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.manipulate.RBManipulateConfigSDK.html">sdk.config</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.manipulate.RBManipulateIOSDK.html">sdk.io</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.manipulate.RBManipulateGetDataSDK.html">sdk.get_data</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.manipulate.RBManipulatePointSDK.html">sdk.point</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.manipulate.RBManipulateServiceSDK.html">sdk.service</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.manipulate.RBManipulateMaintenanceSDK.html">sdk.maintenance</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.manipulate.RBManipulateSafetySDK.html">sdk.safety</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.manipulate.RBManipulateFlangeSDK.html">sdk.flange</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.manipulate.RBManipulateVisionSDK.html">sdk.vision</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.manipulate.types.html">Types</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.amr.html">AMR</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.amr.RBAmrAccessorySDK.html">sdk.accessory</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.amr.RBAmrCapabilitySDK.html">sdk.capability</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.amr.RBAmrControlSDK.html">sdk.control</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.amr.RBAmrFileSDK.html">sdk.file</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.amr.RBAmrLocalizationSDK.html">sdk.localization</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.amr.RBAmrMapSDK.html">sdk.map</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.amr.RBAmrMoveSDK.html">sdk.move</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.amr.RBAmrProgramSDK.html">sdk.program</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.amr.RBAmrSensorSDK.html">sdk.sensor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.amr.RBAmrSettingSDK.html">sdk.setting</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.amr.RBAmrStatusSDK.html">sdk.status</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.rby1.html">RBY1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.program.html">Program</a></li>
+<li class="toctree-l1"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.plugin_program_context.html">Plugin Program Context</a></li>
+<li class="toctree-l1"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.plugin_call.html">Plugin Call</a></li>
+<li class="toctree-l1"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.exceptions.html">Exceptions</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Other Python modules</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="rb_sdk.amr_sdk.html">rb_sdk.amr_sdk package</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.amr_sdk.schema.html">rb_sdk.amr_sdk.schema package</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1"><a class="reference internal" href="rb_sdk.base_sdk.html">rb_sdk.base_sdk package</a></li>
+<li class="toctree-l1"><a class="reference internal" href="rb_sdk.schema.html">rb_sdk.schema package</a></li>
+</ul>
+</div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-home"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="python.html" class="nav-link">Python SDK</a></li>
+    
+    
+    <li class="breadcrumb-item"><a href="rb_sdk.rb_sdk_cpp.manipulate.html" class="nav-link">Manipulate</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">sdk.program</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section id="sdk-program">
+<h1>sdk.program<a class="headerlink" href="#sdk-program" title="Link to this heading">#</a></h1>
+<p><code class="docutils literal notranslate"><span class="pre">sdk.program</span></code> of <code class="xref py py-class docutils literal notranslate"><span class="pre">RBManipulateSDK</span></code> (<a class="reference internal" href="rb_sdk.rb_sdk_cpp.manipulate.html"><span class="doc">Manipulate</span></a>).</p>
+<dl class="py class">
+<dt class="sig sig-object py" id="rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">rb_sdk.rb_sdk_cpp.</span></span><span class="sig-name descname"><span class="pre">RBManipulateProgramSDK</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <a class="reference internal" href="rb_sdk.rb_sdk_cpp.base.html#rb_sdk.rb_sdk_cpp.RBBaseSDK" title="rb_sdk.rb_sdk_cpp.RBBaseSDK"><code class="xref py py-class docutils literal notranslate"><span class="pre">RBBaseSDK</span></code></a></p>
+<p>Also has every function of <a class="reference internal" href="rb_sdk.rb_sdk_cpp.base.html#rb_sdk.rb_sdk_cpp.RBBaseSDK" title="rb_sdk.rb_sdk_cpp.RBBaseSDK"><code class="xref py py-class docutils literal notranslate"><span class="pre">RBBaseSDK</span></code></a> (<code class="docutils literal notranslate"><span class="pre">connect()</span></code>, <code class="docutils literal notranslate"><span class="pre">log()</span></code>, …).</p>
+<p class="rubric">Functions</p>
+<div class="pst-scrollable-table-container"><table class="autosummary longtable table">
+<tbody>
+<tr class="row-odd"><td><p><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_coredata_pub_frequency" title="rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_coredata_pub_frequency"><code class="xref py py-obj docutils literal notranslate"><span class="pre">call_coredata_pub_frequency</span></code></a></p></td>
+<td><p>Requests the cobot to set its core data publication frequency.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_halt" title="rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_halt"><code class="xref py py-obj docutils literal notranslate"><span class="pre">call_halt</span></code></a></p></td>
+<td><p>Requests the cobot to stop motion entirely.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_pause" title="rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_pause"><code class="xref py py-obj docutils literal notranslate"><span class="pre">call_pause</span></code></a></p></td>
+<td><p>Requests the cobot to pause motion.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_program_after" title="rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_program_after"><code class="xref py py-obj docutils literal notranslate"><span class="pre">call_program_after</span></code></a></p></td>
+<td><p>Requests the cobot to run teardown after a program ends.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_program_before" title="rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_program_before"><code class="xref py py-obj docutils literal notranslate"><span class="pre">call_program_before</span></code></a></p></td>
+<td><p>Requests the cobot to run setup before a program starts.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_resume" title="rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_resume"><code class="xref py py-obj docutils literal notranslate"><span class="pre">call_resume</span></code></a></p></td>
+<td><p>Requests the cobot to resume motion.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_shared_memory_follow" title="rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_shared_memory_follow"><code class="xref py py-obj docutils literal notranslate"><span class="pre">call_shared_memory_follow</span></code></a></p></td>
+<td><p>Requests the cobot to turn shared memory follow on or off.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.folder_finish_at" title="rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.folder_finish_at"><code class="xref py py-obj docutils literal notranslate"><span class="pre">folder_finish_at</span></code></a></p></td>
+<td><p>Starts background monitoring that breaks a Folder step's children once its finish_at condition becomes true.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.position_home" title="rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.position_home"><code class="xref py py-obj docutils literal notranslate"><span class="pre">position_home</span></code></a></p></td>
+<td><p>Moves the robot back to the begin position previously captured by <code class="docutils literal notranslate"><span class="pre">set_begin.</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.set_begin" title="rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.set_begin"><code class="xref py py-obj docutils literal notranslate"><span class="pre">set_begin</span></code></a></p></td>
+<td><p>Captures the robot's current pose into program local variables as the task's &quot;begin&quot; position.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.set_pin_point_or_joint" title="rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.set_pin_point_or_joint"><code class="xref py py-obj docutils literal notranslate"><span class="pre">set_pin_point_or_joint</span></code></a></p></td>
+<td><p>Computes and stores a pin's target value into the program's local variables.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.setting" title="rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.setting"><code class="xref py py-obj docutils literal notranslate"><span class="pre">setting</span></code></a></p></td>
+<td><p>Dispatches to the appropriate robot configuration setter based on <code class="docutils literal notranslate"><span class="pre">option.</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.tool_out" title="rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.tool_out"><code class="xref py py-obj docutils literal notranslate"><span class="pre">tool_out</span></code></a></p></td>
+<td><p>Sets the tool (flange) power voltage and digital outputs.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<dl class="py method">
+<dt class="sig sig-object py" id="rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_coredata_pub_frequency">
+<span class="sig-name descname"><span class="pre">call_coredata_pub_frequency</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK" title="rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK"><span class="pre">rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK</span></a></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">robot_model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">frequency</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Response_FunctionsTD" title="rb_schemas.fbs_types.ipc.Response_FunctionsTD"><span class="pre">rb_schemas.fbs_types.ipc.Response_FunctionsTD</span></a></span></span><a class="headerlink" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_coredata_pub_frequency" title="Link to this definition">#</a></dt>
+<dd><p>Requests the cobot to set its core data publication frequency.</p>
+<p>Sets how often the robot publishes its periodic core-data state stream
+on the {robot_model}/state_core topic (<code class="docutils literal notranslate"><span class="pre">IPC::State_Core</span></code> — joint/
+Cartesian refs, encoder values, etc.) that other parts of this SDK
+subscribe to (e.g. <code class="docutils literal notranslate"><span class="pre">folder_finish_at).</span></code></p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>robot_model</strong> – Name of the robot model.</p></li>
+<li><p><strong>frequency</strong> – Publication frequency, in Hz. The firmware clamps this
+to the range [0.1, 500.0] before applying it; the
+default rate before any call is 20 Hz.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>IPC::Response_FunctionsT containing the request result.</p>
+</dd>
+<dt class="field-odd">Raises<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>std::runtime_error</strong> – If the query fails or the result cannot be
+    retrieved.</p>
+</dd>
+</dl>
+<p class="rubric">Example</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">sdk</span> <span class="o">=</span> <span class="n">RBManipulateSDK</span><span class="p">()</span>
+<span class="n">sdk</span><span class="o">.</span><span class="n">program</span><span class="o">.</span><span class="n">call_coredata_pub_frequency</span><span class="p">(</span><span class="n">robot_model</span><span class="o">=</span><span class="s2">&quot;C500920&quot;</span><span class="p">,</span> <span class="n">frequency</span><span class="o">=</span><span class="mf">0.0</span><span class="p">)</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_halt">
+<span class="sig-name descname"><span class="pre">call_halt</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK" title="rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK"><span class="pre">rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK</span></a></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">robot_model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Response_FunctionsTD" title="rb_schemas.fbs_types.ipc.Response_FunctionsTD"><span class="pre">rb_schemas.fbs_types.ipc.Response_FunctionsTD</span></a></span></span><a class="headerlink" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_halt" title="Link to this definition">#</a></dt>
+<dd><p>Requests the cobot to stop motion entirely.</p>
+<p>Fully stops in-progress motion, as opposed to <code class="docutils literal notranslate"><span class="pre">call_pause's</span></code>
+temporary pause (which can be continued via <code class="docutils literal notranslate"><span class="pre">call_resume).</span></code></p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>robot_model</strong> – Name of the robot model.</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>IPC::Response_FunctionsT containing the halt request result.</p>
+</dd>
+<dt class="field-odd">Raises<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>std::runtime_error</strong> – If the query fails or the result cannot be
+    retrieved.</p>
+</dd>
+</dl>
+<p class="rubric">Example</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">sdk</span> <span class="o">=</span> <span class="n">RBManipulateSDK</span><span class="p">()</span>
+<span class="n">sdk</span><span class="o">.</span><span class="n">program</span><span class="o">.</span><span class="n">call_halt</span><span class="p">(</span><span class="n">robot_model</span><span class="o">=</span><span class="s2">&quot;C500920&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_pause">
+<span class="sig-name descname"><span class="pre">call_pause</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK" title="rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK"><span class="pre">rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK</span></a></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">robot_model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Response_FunctionsTD" title="rb_schemas.fbs_types.ipc.Response_FunctionsTD"><span class="pre">rb_schemas.fbs_types.ipc.Response_FunctionsTD</span></a></span></span><a class="headerlink" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_pause" title="Link to this definition">#</a></dt>
+<dd><p>Requests the cobot to pause motion.</p>
+<p>Temporarily pauses in-progress motion; call <code class="docutils literal notranslate"><span class="pre">call_resume</span></code> afterward
+to continue from where it was paused.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>robot_model</strong> – Name of the robot model.</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>IPC::Response_FunctionsT containing the pause request result.</p>
+</dd>
+<dt class="field-odd">Raises<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>std::runtime_error</strong> – If the query fails or the result cannot be
+    retrieved.</p>
+</dd>
+</dl>
+<p class="rubric">Example</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">sdk</span> <span class="o">=</span> <span class="n">RBManipulateSDK</span><span class="p">()</span>
+<span class="n">sdk</span><span class="o">.</span><span class="n">program</span><span class="o">.</span><span class="n">call_pause</span><span class="p">(</span><span class="n">robot_model</span><span class="o">=</span><span class="s2">&quot;C500920&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_program_after">
+<span class="sig-name descname"><span class="pre">call_program_after</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK" title="rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK"><span class="pre">rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK</span></a></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">robot_model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">option</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Response_FunctionsTD" title="rb_schemas.fbs_types.ipc.Response_FunctionsTD"><span class="pre">rb_schemas.fbs_types.ipc.Response_FunctionsTD</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span></span><a class="headerlink" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_program_after" title="Link to this definition">#</a></dt>
+<dd><p>Requests the cobot to run teardown after a program ends.</p>
+<p>Called after a program finishes execution, pairing with
+<code class="docutils literal notranslate"><span class="pre">call_program_before</span></code> which runs beforehand. The firmware resumes
+any paused motion, stops all in-progress motion, restores the user-
+frame, area, out/self-collision, and TCP parameters that were in
+effect before the program ran, clears special DIN/DOUT masks, speed
+saturation, move-break, jacobian reflection mode, manual/landmark
+target shift, and fixed speed/time, and stops any running pattern.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>robot_model</strong> – Name of the robot model.</p></li>
+<li><p><strong>option</strong> – Currently ignored by the firmware (received but cast away
+unused); no option values are assigned or documented
+anywhere in the request schema.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>IPC::Response_FunctionsT containing the request result, or
+std::nullopt if the robot did not reply (or replied with an error)
+— that case is logged and swallowed so a silent robot does not
+block the program from finishing.</p>
+</dd>
+</dl>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Does not throw on a Zenoh no-reply or peer error response. Other
+runtime errors still propagate because they usually indicate local
+decode/SDK bugs rather than a silent robot.</p>
+</div>
+<p class="rubric">Example</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">sdk</span> <span class="o">=</span> <span class="n">RBManipulateSDK</span><span class="p">()</span>
+<span class="n">sdk</span><span class="o">.</span><span class="n">program</span><span class="o">.</span><span class="n">call_program_after</span><span class="p">(</span><span class="n">robot_model</span><span class="o">=</span><span class="s2">&quot;C500920&quot;</span><span class="p">,</span> <span class="n">option</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_program_before">
+<span class="sig-name descname"><span class="pre">call_program_before</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK" title="rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK"><span class="pre">rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK</span></a></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">robot_model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">option</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">monitoring_name</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">]</span></span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Response_FunctionsTD" title="rb_schemas.fbs_types.ipc.Response_FunctionsTD"><span class="pre">rb_schemas.fbs_types.ipc.Response_FunctionsTD</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span></span><a class="headerlink" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_program_before" title="Link to this definition">#</a></dt>
+<dd><p>Requests the cobot to run setup before a program starts.</p>
+<p>Called before a program begins execution: the firmware stops all in-
+progress motion, clears special DIN/DOUT masks, speed saturation,
+move-break, jacobian reflection mode, manual/landmark target shift,
+fixed speed/time, and arc-sensing/pattern state, resetting the robot
+to a clean state for the new program. Also registers the given system
+variables to monitor while the program runs.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>robot_model</strong> – Name of the robot model.</p></li>
+<li><p><strong>option</strong> – Currently ignored by the firmware (received but cast away
+unused); no option values are assigned or documented
+anywhere in the request schema.</p></li>
+<li><p><strong>monitoring_name</strong> – Names of the system variables to monitor.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>IPC::Response_FunctionsT containing the request result, or
+std::nullopt if the robot did not reply (or replied with an error)
+— that case is logged and swallowed so a silent robot does not
+block the program from starting.</p>
+</dd>
+</dl>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Does not throw on a Zenoh no-reply or peer error response. Other
+runtime errors still propagate because they usually indicate local
+decode/SDK bugs rather than a silent robot.</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p><code class="docutils literal notranslate"><span class="pre">monitoring_name</span></code> is optional; when omitted it is sent as an
+empty list</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>The firmware requires the robot to be idle; if motion is still in
+progress it returns a warning result instead of performing the
+reset (this SDK call does not itself throw on that warning — only
+on a missing/failed response).</p>
+</div>
+<p class="rubric">Example</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">sdk</span> <span class="o">=</span> <span class="n">RBManipulateSDK</span><span class="p">()</span>
+<span class="n">sdk</span><span class="o">.</span><span class="n">program</span><span class="o">.</span><span class="n">call_program_before</span><span class="p">(</span><span class="n">robot_model</span><span class="o">=</span><span class="s2">&quot;C500920&quot;</span><span class="p">,</span> <span class="n">option</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_resume">
+<span class="sig-name descname"><span class="pre">call_resume</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK" title="rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK"><span class="pre">rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK</span></a></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">robot_model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Response_FunctionsTD" title="rb_schemas.fbs_types.ipc.Response_FunctionsTD"><span class="pre">rb_schemas.fbs_types.ipc.Response_FunctionsTD</span></a></span></span><a class="headerlink" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_resume" title="Link to this definition">#</a></dt>
+<dd><p>Requests the cobot to resume motion.</p>
+<p>Resumes motion previously paused via <code class="docutils literal notranslate"><span class="pre">call_pause,</span></code> so the in-
+progress move/program can continue from where it left off.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>robot_model</strong> – Name of the robot model.</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>IPC::Response_FunctionsT containing the resume request result.</p>
+</dd>
+<dt class="field-odd">Raises<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>std::runtime_error</strong> – If the query fails or the result cannot be
+    retrieved.</p>
+</dd>
+</dl>
+<p class="rubric">Example</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">sdk</span> <span class="o">=</span> <span class="n">RBManipulateSDK</span><span class="p">()</span>
+<span class="n">sdk</span><span class="o">.</span><span class="n">program</span><span class="o">.</span><span class="n">call_resume</span><span class="p">(</span><span class="n">robot_model</span><span class="o">=</span><span class="s2">&quot;C500920&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_shared_memory_follow">
+<span class="sig-name descname"><span class="pre">call_shared_memory_follow</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK" title="rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK"><span class="pre">rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK</span></a></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">robot_model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">onoff</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Response_FunctionsTD" title="rb_schemas.fbs_types.ipc.Response_FunctionsTD"><span class="pre">rb_schemas.fbs_types.ipc.Response_FunctionsTD</span></a></span></span><a class="headerlink" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_shared_memory_follow" title="Link to this definition">#</a></dt>
+<dd><p>Requests the cobot to turn shared memory follow on or off.</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>0: off</p></li>
+<li><p>1: on</p></li>
+</ul>
+</div></blockquote>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>robot_model</strong> – Name of the robot model.</p></li>
+<li><p><strong>onoff</strong> – Shared memory follow switch.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>IPC::Response_FunctionsT containing the request result.</p>
+</dd>
+<dt class="field-odd">Raises<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>std::runtime_error</strong> – If the query fails or the result cannot be
+    retrieved.</p>
+</dd>
+</dl>
+<p class="rubric">Example</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">sdk</span> <span class="o">=</span> <span class="n">RBManipulateSDK</span><span class="p">()</span>
+<span class="n">sdk</span><span class="o">.</span><span class="n">program</span><span class="o">.</span><span class="n">call_shared_memory_follow</span><span class="p">(</span><span class="n">robot_model</span><span class="o">=</span><span class="s2">&quot;C500920&quot;</span><span class="p">,</span> <span class="n">onoff</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.folder_finish_at">
+<span class="sig-name descname"><span class="pre">folder_finish_at</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK" title="rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK"><span class="pre">rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK</span></a></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">robot_model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.folder_finish_at" title="Link to this definition">#</a></dt>
+<dd><p>Starts background monitoring that breaks a Folder step’s children once
+its finish_at condition becomes true.</p>
+<p>Only works inside a running program; called directly, it is a no-op.
+When the Folder step has a finish_at expression, this subscribes to
+the robot’s state_core topic and evaluates that expression against the
+program variables on every state update. As soon as it evaluates true,
+this calls <code class="docutils literal notranslate"><span class="pre">call_smoothjog_stop</span></code> with the evaluated stop_time, then
+breaks the folder (via the context’s break_folder) at the depth
+captured on entry, terminating the moves underneath that folder.
+Monitoring also stops on its own once execution has already exited the
+target folder depth. This is also a no-op if the step has no finish_at
+value set.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>robot_model</strong> – Name of the robot model.</p>
+</dd>
+</dl>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Exceptions from the background monitor (e.g. from evaluating
+finish_at/stop_time) are caught and logged to stderr rather than
+propagated, since they run asynchronously in a subscription
+callback.</p>
+</div>
+<p class="rubric">Example</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">sdk</span> <span class="o">=</span> <span class="n">RBManipulateSDK</span><span class="p">()</span>
+<span class="n">sdk</span><span class="o">.</span><span class="n">program</span><span class="o">.</span><span class="n">folder_finish_at</span><span class="p">(</span><span class="n">robot_model</span><span class="o">=</span><span class="s2">&quot;C500920&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.position_home">
+<span class="sig-name descname"><span class="pre">position_home</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK" title="rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK"><span class="pre">rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK</span></a></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">robot_model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">move_type</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">posture</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">object</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">project</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">spd_vel_ratio</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">spd_acc_ratio</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.position_home" title="Link to this definition">#</a></dt>
+<dd><p>Moves the robot back to the begin position previously captured by
+<code class="docutils literal notranslate"><span class="pre">set_begin.</span></code></p>
+<p>Only works inside a running program; called directly, it throws. Reads
+the MANIPULATE_BEGIN_* / MAIN_MANIPULATE_BEGIN_* program local
+variables set by <code class="docutils literal notranslate"><span class="pre">set_begin</span></code> and issues a <code class="docutils literal notranslate"><span class="pre">call_move_j</span></code> or
+<code class="docutils literal notranslate"><span class="pre">call_move_l</span></code> back to that pose, scaled by the speed ratio also
+captured by <code class="docutils literal notranslate"><span class="pre">set_begin.</span></code> If none of those local variables were ever
+set (i.e. <code class="docutils literal notranslate"><span class="pre">set_begin</span></code> never ran successfully in this task), or if
+the specific pose requested by <code class="docutils literal notranslate"><span class="pre">posture</span></code> / <code class="docutils literal notranslate"><span class="pre">move_type</span></code> /
+<code class="docutils literal notranslate"><span class="pre">project</span></code> is missing, this is a no-op. A <code class="docutils literal notranslate"><span class="pre">posture</span></code> other than
+Posture::ZERO moves to the zero pose rather than to a captured one.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>robot_model</strong> – Name of the robot model.</p></li>
+<li><p><strong>move_type</strong> – Move type: <code class="docutils literal notranslate"><span class="pre">MoveType::J</span></code> for a joint-space move back
+to MANIPULATE_BEGIN_JOINTS, or <code class="docutils literal notranslate"><span class="pre">MoveType::L</span></code> for a
+Cartesian move back to MANIPULATE_BEGIN_CARTES.</p></li>
+<li><p><strong>posture</strong> – Posture::ZERO (Project Home Posture) reads the captured
+begin position and performs the move described above. Any
+other value (Posture::ONE = Joint Zero Posture) moves to
+a seven-value zero pose instead, without consulting the
+captured begin variables.</p></li>
+<li><p><strong>project</strong> – Project::MAIN reads the MAIN_MANIPULATE_BEGIN_* /
+MAIN_MANIPULATE_BEGIN_SPEED_RATIO variables (the
+outermost task’s begin position); Project::SUB reads the
+plain MANIPULATE_BEGIN_* / MANIPULATE_BEGIN_SPEED_RATIO
+variables (the current task’s own begin position, main or
+sub).</p></li>
+<li><p><strong>spd_vel_ratio</strong> – Velocity scale factor, multiplied by the speed
+ratio captured by <code class="docutils literal notranslate"><span class="pre">set_begin</span></code> (defaults to 1.0 if
+none was captured) to form the move’s spd_vel_para.</p></li>
+<li><p><strong>spd_acc_ratio</strong> – Acceleration scale factor, multiplied by the same
+captured speed ratio to form the move’s
+spd_acc_para.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Raises<span class="colon">:</span></dt>
+<dd class="field-even"><p><strong>std::runtime_error</strong> – If called directly (outside a running
+    program), or if the underlying <code class="docutils literal notranslate"><span class="pre">call_move_j</span></code>
+    / <code class="docutils literal notranslate"><span class="pre">call_move_l</span></code> fails.</p>
+</dd>
+</dl>
+<p class="rubric">Example</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">sdk</span> <span class="o">=</span> <span class="n">RBManipulateSDK</span><span class="p">()</span>
+<span class="n">sdk</span><span class="o">.</span><span class="n">program</span><span class="o">.</span><span class="n">position_home</span><span class="p">(</span>
+    <span class="n">robot_model</span><span class="o">=</span><span class="s2">&quot;C500920&quot;</span><span class="p">,</span>
+    <span class="n">move_type</span><span class="o">=</span><span class="s2">&quot;...&quot;</span><span class="p">,</span>
+    <span class="n">posture</span><span class="o">=...</span><span class="p">,</span>
+    <span class="n">project</span><span class="o">=</span><span class="s2">&quot;...&quot;</span><span class="p">,</span>
+    <span class="n">spd_vel_ratio</span><span class="o">=</span><span class="mf">0.0</span><span class="p">,</span>
+    <span class="n">spd_acc_ratio</span><span class="o">=</span><span class="mf">0.0</span><span class="p">,</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.set_begin">
+<span class="sig-name descname"><span class="pre">set_begin</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK" title="rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK"><span class="pre">rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK</span></a></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">robot_model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">position</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">float</span><span class="p"><span class="pre">]</span></span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">speed_ratio</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Response_FunctionsTD" title="rb_schemas.fbs_types.ipc.Response_FunctionsTD"><span class="pre">rb_schemas.fbs_types.ipc.Response_FunctionsTD</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span></span><a class="headerlink" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.set_begin" title="Link to this definition">#</a></dt>
+<dd><p>Captures the robot’s current pose into program local variables as the
+task’s “begin” position.</p>
+<p>Only works inside a running program; called directly, it performs no
+action and immediately returns std::nullopt. Reads the robot’s current
+joint/Cartesian reference pose from the {robot_model}/state_core topic
+and stores it under MANIPULATE_BEGIN_JOINTS/MANIPULATE_BEGIN_CARTES in
+the program local variables; if the current step is not inside a sub-
+task, the same values are also stored under
+MAIN_MANIPULATE_BEGIN_JOINTS/MAIN_MANIPULATE_BEGIN_CARTES. If
+<code class="docutils literal notranslate"><span class="pre">position</span></code> / <code class="docutils literal notranslate"><span class="pre">speed_ratio</span></code> are given, they override
+MANIPULATE_BEGIN_JOINTS / MANIPULATE_BEGIN_SPEED_RATIO (and, for a
+main task, the corresponding MAIN_* variant) instead of the values
+read from the robot. Finally registers the resulting joint pose with
+the robot as its home joint info (<code class="docutils literal notranslate"><span class="pre">set_home_joint_info:</span></code> home_type 0
+for a main task, 1 otherwise) so <code class="docutils literal notranslate"><span class="pre">position_home</span></code> can later move back
+to it.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>robot_model</strong> – Name of the robot model.</p></li>
+<li><p><strong>position</strong> – Optional joint-angle override for
+MANIPULATE_BEGIN_JOINTS (and
+MAIN_MANIPULATE_BEGIN_JOINTS for a main task); if
+omitted, the joint pose read from state_core is used.</p></li>
+<li><p><strong>speed_ratio</strong> – Optional override for MANIPULATE_BEGIN_SPEED_RATIO
+(and MAIN_MANIPULATE_BEGIN_SPEED_RATIO for a main
+task).</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>IPC::Response_FunctionsT wrapping the set_home_joint_info result,
+or std::nullopt when called directly (outside a running program),
+or if reading state_core / setting the home joint info failed (in
+which case the begin-position local variables are instead reset to
+a seven-value zero pose).</p>
+</dd>
+</dl>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>On failure (state_core read error or a failed set_home_joint_info
+result), MANIPULATE_BEGIN_JOINTS and MANIPULATE_BEGIN_CARTES are
+reset to seven zeros and the exception is caught and not re-
+thrown.</p>
+</div>
+<p class="rubric">Example</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">sdk</span> <span class="o">=</span> <span class="n">RBManipulateSDK</span><span class="p">()</span>
+<span class="n">sdk</span><span class="o">.</span><span class="n">program</span><span class="o">.</span><span class="n">set_begin</span><span class="p">(</span><span class="n">robot_model</span><span class="o">=</span><span class="s2">&quot;C500920&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.set_pin_point_or_joint">
+<span class="sig-name descname"><span class="pre">set_pin_point_or_joint</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK" title="rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK"><span class="pre">rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK</span></a></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">robot_model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">target</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.MoveInput_TargetTD" title="rb_schemas.fbs_types.ipc.MoveInput_TargetTD"><span class="pre">rb_schemas.fbs_types.ipc.MoveInput_TargetTD</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">reference_target</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">float</span><span class="p"><span class="pre">]</span></span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pin_type</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Response_Get_ValueTD" title="rb_schemas.fbs_types.ipc.Response_Get_ValueTD"><span class="pre">rb_schemas.fbs_types.ipc.Response_Get_ValueTD</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span></span><a class="headerlink" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.set_pin_point_or_joint" title="Link to this definition">#</a></dt>
+<dd><p>Computes and stores a pin’s target value into the program’s local
+variables.</p>
+<p>Only works inside a running program; called directly, it performs no
+calculation and immediately returns std::nullopt. When
+<code class="docutils literal notranslate"><span class="pre">reference_target</span></code> is given, the pin value is computed relative to
+it (via the SDK’s relative-value calculation); otherwise it is
+computed as an absolute value.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>robot_model</strong> – Name of the robot model.</p></li>
+<li><p><strong>target</strong> – Target position/joint values and frame information used as
+the pin’s (relative) target. tar_frame is -1 Joint, 0
+Global, 1 Tool, 2 User, or 3 Target frame; tar_unit is 0
+mm/deg, 1 m/rad, or 2 inch/deg.</p></li>
+<li><p><strong>reference_target</strong> – Optional reference values used for relative
+calculation; if omitted, an absolute value is
+computed instead.</p></li>
+<li><p><strong>pin_type</strong> – Pin type: “POINT” for a Cartesian-space pin, or “JOINT”
+for a joint-space pin.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>IPC::Response_Get_ValueT containing the calculated value, or
+std::nullopt when called directly (outside a running program).</p>
+</dd>
+<dt class="field-odd">Raises<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>std::runtime_error</strong> – If the relative or absolute value calculation
+    fails.</p>
+</dd>
+</dl>
+<p class="rubric">Example</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">sdk</span> <span class="o">=</span> <span class="n">RBManipulateSDK</span><span class="p">()</span>
+<span class="n">sdk</span><span class="o">.</span><span class="n">program</span><span class="o">.</span><span class="n">set_pin_point_or_joint</span><span class="p">(</span><span class="n">robot_model</span><span class="o">=</span><span class="s2">&quot;C500920&quot;</span><span class="p">,</span> <span class="n">target</span><span class="o">=</span><span class="p">{</span><span class="o">...</span><span class="p">},</span> <span class="n">pin_type</span><span class="o">=</span><span class="s2">&quot;...&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.setting">
+<span class="sig-name descname"><span class="pre">setting</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK" title="rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK"><span class="pre">rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK</span></a></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">robot_model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">option</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">out_collision</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Request_Set_Out_Collision_ParaTD" title="rb_schemas.fbs_types.ipc.Request_Set_Out_Collision_ParaTD"><span class="pre">rb_schemas.fbs_types.ipc.Request_Set_Out_Collision_ParaTD</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">self_collision</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Request_Set_Self_Collision_ParaTD" title="rb_schemas.fbs_types.ipc.Request_Set_Self_Collision_ParaTD"><span class="pre">rb_schemas.fbs_types.ipc.Request_Set_Self_Collision_ParaTD</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">user_frame_selection</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Request_Set_User_FrameTD" title="rb_schemas.fbs_types.ipc.Request_Set_User_FrameTD"><span class="pre">rb_schemas.fbs_types.ipc.Request_Set_User_FrameTD</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">fixed_speed</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Request_Set_Fixed_Speed_ModeTD" title="rb_schemas.fbs_types.ipc.Request_Set_Fixed_Speed_ModeTD"><span class="pre">rb_schemas.fbs_types.ipc.Request_Set_Fixed_Speed_ModeTD</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">target_shift</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Request_Set_ShiftTD" title="rb_schemas.fbs_types.ipc.Request_Set_ShiftTD"><span class="pre">rb_schemas.fbs_types.ipc.Request_Set_ShiftTD</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">speed_bar</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Request_MotionSpeedBarTD" title="rb_schemas.fbs_types.ipc.Request_MotionSpeedBarTD"><span class="pre">rb_schemas.fbs_types.ipc.Request_MotionSpeedBarTD</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">time_constraint</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Request_Set_TimeConstraintTD" title="rb_schemas.fbs_types.ipc.Request_Set_TimeConstraintTD"><span class="pre">rb_schemas.fbs_types.ipc.Request_Set_TimeConstraintTD</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ascii_function_call</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Request_Set_AsciiFunctionCallTD" title="rb_schemas.fbs_types.ipc.Request_Set_AsciiFunctionCallTD"><span class="pre">rb_schemas.fbs_types.ipc.Request_Set_AsciiFunctionCallTD</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">joint_impedance</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Request_Set_Joint_ImpedanceTD" title="rb_schemas.fbs_types.ipc.Request_Set_Joint_ImpedanceTD"><span class="pre">rb_schemas.fbs_types.ipc.Request_Set_Joint_ImpedanceTD</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">free_drive</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Request_Set_Free_DriveTD" title="rb_schemas.fbs_types.ipc.Request_Set_Free_DriveTD"><span class="pre">rb_schemas.fbs_types.ipc.Request_Set_Free_DriveTD</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">master_mode</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Request_Set_Master_ModeTD" title="rb_schemas.fbs_types.ipc.Request_Set_Master_ModeTD"><span class="pre">rb_schemas.fbs_types.ipc.Request_Set_Master_ModeTD</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">user_frame_6dof</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Request_Set_User_Frame_6DofTD" title="rb_schemas.fbs_types.ipc.Request_Set_User_Frame_6DofTD"><span class="pre">rb_schemas.fbs_types.ipc.Request_Set_User_Frame_6DofTD</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">user_frame_tcp</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Request_Set_User_Frame_TCPTD" title="rb_schemas.fbs_types.ipc.Request_Set_User_Frame_TCPTD"><span class="pre">rb_schemas.fbs_types.ipc.Request_Set_User_Frame_TCPTD</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">user_frame_3points</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Request_Set_User_Frame_3PointsTD" title="rb_schemas.fbs_types.ipc.Request_Set_User_Frame_3PointsTD"><span class="pre">rb_schemas.fbs_types.ipc.Request_Set_User_Frame_3PointsTD</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">target_shift_landmark</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Request_Set_Shift_LandMarkTD" title="rb_schemas.fbs_types.ipc.Request_Set_Shift_LandMarkTD"><span class="pre">rb_schemas.fbs_types.ipc.Request_Set_Shift_LandMarkTD</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">program_flow_manage</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Request_Set_ProgramFlowManageTD" title="rb_schemas.fbs_types.ipc.Request_Set_ProgramFlowManageTD"><span class="pre">rb_schemas.fbs_types.ipc.Request_Set_ProgramFlowManageTD</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">din_function_mask</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Request_Set_DinFunctionMaskTD" title="rb_schemas.fbs_types.ipc.Request_Set_DinFunctionMaskTD"><span class="pre">rb_schemas.fbs_types.ipc.Request_Set_DinFunctionMaskTD</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">dout_function_mask</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Request_Set_DoutFunctionMaskTD" title="rb_schemas.fbs_types.ipc.Request_Set_DoutFunctionMaskTD"><span class="pre">rb_schemas.fbs_types.ipc.Request_Set_DoutFunctionMaskTD</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">jacobian_based_speed_control</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Request_Set_JacobSpeedModeTD" title="rb_schemas.fbs_types.ipc.Request_Set_JacobSpeedModeTD"><span class="pre">rb_schemas.fbs_types.ipc.Request_Set_JacobSpeedModeTD</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ik_damping_mode</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Request_Set_IKdampingModeTD" title="rb_schemas.fbs_types.ipc.Request_Set_IKdampingModeTD"><span class="pre">rb_schemas.fbs_types.ipc.Request_Set_IKdampingModeTD</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">self_vibration_mode</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Request_Set_SelfVibrationModeTD" title="rb_schemas.fbs_types.ipc.Request_Set_SelfVibrationModeTD"><span class="pre">rb_schemas.fbs_types.ipc.Request_Set_SelfVibrationModeTD</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vibration_motion_based</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.muscat.Request_Wrapper_VibrationMotionTD" title="rb_schemas.fbs_types.muscat.Request_Wrapper_VibrationMotionTD"><span class="pre">rb_schemas.fbs_types.muscat.Request_Wrapper_VibrationMotionTD</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">external_axis_sync</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Request_Set_ExternalAxisSyncTD" title="rb_schemas.fbs_types.ipc.Request_Set_ExternalAxisSyncTD"><span class="pre">rb_schemas.fbs_types.ipc.Request_Set_ExternalAxisSyncTD</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">tcp_speed_bound</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Request_Set_TcpSpeedBoundTD" title="rb_schemas.fbs_types.ipc.Request_Set_TcpSpeedBoundTD"><span class="pre">rb_schemas.fbs_types.ipc.Request_Set_TcpSpeedBoundTD</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">move_break</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Request_Set_MoveBreakTD" title="rb_schemas.fbs_types.ipc.Request_Set_MoveBreakTD"><span class="pre">rb_schemas.fbs_types.ipc.Request_Set_MoveBreakTD</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">joint_reference_filter</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Request_Set_JointRef_FilterTD" title="rb_schemas.fbs_types.ipc.Request_Set_JointRef_FilterTD"><span class="pre">rb_schemas.fbs_types.ipc.Request_Set_JointRef_FilterTD</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">self_collision_blind</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Request_Set_SelfCollBlindTD" title="rb_schemas.fbs_types.ipc.Request_Set_SelfCollBlindTD"><span class="pre">rb_schemas.fbs_types.ipc.Request_Set_SelfCollBlindTD</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">joint_origin_calibration</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">dict</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">wrist_singular_mode</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Request_Set_WristSingular_ModeTD" title="rb_schemas.fbs_types.ipc.Request_Set_WristSingular_ModeTD"><span class="pre">rb_schemas.fbs_types.ipc.Request_Set_WristSingular_ModeTD</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">operation_range_check</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Request_Set_Range_CheckTD" title="rb_schemas.fbs_types.ipc.Request_Set_Range_CheckTD"><span class="pre">rb_schemas.fbs_types.ipc.Request_Set_Range_CheckTD</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">extft_software_nulling</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Request_EXTFT_Software_NullingTD" title="rb_schemas.fbs_types.ipc.Request_EXTFT_Software_NullingTD"><span class="pre">rb_schemas.fbs_types.ipc.Request_EXTFT_Software_NullingTD</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">save_datalog</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Request_Data_Log_StartTD" title="rb_schemas.fbs_types.ipc.Request_Data_Log_StartTD"><span class="pre">rb_schemas.fbs_types.ipc.Request_Data_Log_StartTD</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.setting" title="Link to this definition">#</a></dt>
+<dd><p>Dispatches to the appropriate robot configuration setter based on
+<code class="docutils literal notranslate"><span class="pre">option.</span></code></p>
+<p>A single unified entry point for the many <cite>set_*</cite>/<cite>call_*</cite>
+configuration calls on <code class="docutils literal notranslate"><span class="pre">RBManipulateConfigSDK:</span></code> pass one of the
+SettingOptions::* constants as <code class="docutils literal notranslate"><span class="pre">option,</span></code> populate the single
+corresponding parameter below, and leave every other parameter unset.
+Throws if the parameter matching <code class="docutils literal notranslate"><span class="pre">option</span></code> is not provided, or if
+<code class="docutils literal notranslate"><span class="pre">option</span></code> matches none of the known SettingOptions values.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>robot_model</strong> – Name of the robot model.</p></li>
+<li><p><strong>option</strong> – One of the SettingOptions::* constants selecting which
+setter to invoke.</p></li>
+<li><p><strong>out_collision</strong> – Required when <code class="docutils literal notranslate"><span class="pre">option</span></code> is
+SettingOptions::OUT_COLLISION; forwarded to
+<code class="docutils literal notranslate"><span class="pre">RBManipulateConfigSDK::set_out_collision_para.</span></code></p></li>
+<li><p><strong>self_collision</strong> – Required when <code class="docutils literal notranslate"><span class="pre">option</span></code> is
+SettingOptions::SELF_COLLISION; forwarded to <code class="docutils literal notranslate"><span class="pre">RBM</span>
+<span class="pre">anipulateConfigSDK::set_self_collision_para.</span></code></p></li>
+<li><p><strong>user_frame_selection</strong> – Required when <code class="docutils literal notranslate"><span class="pre">option</span></code> is
+SettingOptions::USER_FRAME_SELECTION;
+forwarded to <code class="docutils literal notranslate"><span class="pre">RBManipulateConfigSDK::set_us</span>
+<span class="pre">erframe_num.</span></code> Both “user_frame_num” and the
+legacy program-args key
+“target_user_frame_num” are accepted;
+neither present throws rather than silently
+selecting user frame 0. That resolution runs
+in the dedicated type_caster at the pybind
+boundary
+(binding/glue/program_setting_caster.hpp);
+this function only sees the resolved
+<code class="docutils literal notranslate"><span class="pre">UserFrameSelectionArg.</span></code></p></li>
+<li><p><strong>fixed_speed</strong> – Required when <code class="docutils literal notranslate"><span class="pre">option</span></code> is
+SettingOptions::FIXED_SPEED; forwarded to
+<code class="docutils literal notranslate"><span class="pre">RBManipulateConfigSDK::set_fixed_speed.</span></code></p></li>
+<li><p><strong>target_shift</strong> – Required when <code class="docutils literal notranslate"><span class="pre">option</span></code> is
+SettingOptions::TARGET_SHIFT; forwarded to
+<code class="docutils literal notranslate"><span class="pre">RBManipulateConfigSDK::set_shift.</span></code></p></li>
+<li><p><strong>speed_bar</strong> – Required when <code class="docutils literal notranslate"><span class="pre">option</span></code> is SettingOptions::SPEED_BAR;
+forwarded to <code class="docutils literal notranslate"><span class="pre">RBManipulateConfigSDK::call_speedbar.</span></code></p></li>
+<li><p><strong>time_constraint</strong> – Required when <code class="docutils literal notranslate"><span class="pre">option</span></code> is
+SettingOptions::TIME_CONSTRAINT; forwarded to
+<code class="docutils literal notranslate"><span class="pre">RBManipulateConfigSDK::set_timeconstraint.</span></code></p></li>
+<li><p><strong>ascii_function_call</strong> – Required when <code class="docutils literal notranslate"><span class="pre">option</span></code> is
+SettingOptions::ASCII_FUNCTION_CALL;
+forwarded to <code class="docutils literal notranslate"><span class="pre">RBManipulateConfigSDK::set_asc</span>
+<span class="pre">ii_functioncall.</span></code></p></li>
+<li><p><strong>joint_impedance</strong> – Required when <code class="docutils literal notranslate"><span class="pre">option</span></code> is
+SettingOptions::JOINT_IMPEDANCE; forwarded to
+<code class="docutils literal notranslate"><span class="pre">RBManipulateConfigSDK::set_joint_impedance.</span></code></p></li>
+<li><p><strong>free_drive</strong> – Required when <code class="docutils literal notranslate"><span class="pre">option</span></code> is
+SettingOptions::FREE_DRIVE; forwarded to
+<code class="docutils literal notranslate"><span class="pre">RBManipulateConfigSDK::set_freedrive.</span></code></p></li>
+<li><p><strong>master_mode</strong> – Required when <code class="docutils literal notranslate"><span class="pre">option</span></code> is
+SettingOptions::MASTER_MODE; forwarded to
+<code class="docutils literal notranslate"><span class="pre">RBManipulateConfigSDK::set_master_mode.</span></code></p></li>
+<li><p><strong>user_frame_6dof</strong> – Required when <code class="docutils literal notranslate"><span class="pre">option</span></code> is
+SettingOptions::USER_FRAME_6DOF; forwarded to
+<code class="docutils literal notranslate"><span class="pre">RBManipulateConfigSDK::set_userframe_6dof.</span></code></p></li>
+<li><p><strong>user_frame_tcp</strong> – Required when <code class="docutils literal notranslate"><span class="pre">option</span></code> is
+SettingOptions::USER_FRAME_TCP; forwarded to
+<code class="docutils literal notranslate"><span class="pre">RBManipulateConfigSDK::set_userframe_tcp.</span></code></p></li>
+<li><p><strong>user_frame_3points</strong> – Required when <code class="docutils literal notranslate"><span class="pre">option</span></code> is
+SettingOptions::USER_FRAME_3POINTS; forwarded
+to <code class="docutils literal notranslate"><span class="pre">RBManipulateConfigSDK::set_userframe_3poi</span>
+<span class="pre">nts.</span></code></p></li>
+<li><p><strong>target_shift_landmark</strong> – Required when <code class="docutils literal notranslate"><span class="pre">option</span></code> is
+SettingOptions::TARGET_SHIFT_LANDMARK; the
+6 reference/present points are rounded to 3
+decimal places and padded to 7 values
+before being forwarded to <code class="docutils literal notranslate"><span class="pre">RBManipulateCon</span>
+<span class="pre">figSDK::set_shift_landmark.</span></code> Each point
+may be either a MoveInput_Target dict or,
+as legacy program args store them, a bare
+list of coordinates (taken as frame 0 /
+unit 0); that discrimination and the null
+check run in the dedicated type_caster at
+the pybind boundary
+(binding/glue/program_setting_caster.hpp),
+so this function only sees the resolved
+<code class="docutils literal notranslate"><span class="pre">ShiftLandMarkArg.</span></code></p></li>
+<li><p><strong>program_flow_manage</strong> – Required when <code class="docutils literal notranslate"><span class="pre">option</span></code> is
+SettingOptions::PROGRAM_FLOW_MANAGE;
+forwarded to <code class="docutils literal notranslate"><span class="pre">RBManipulateConfigSDK::set_pro</span>
+<span class="pre">gram_flow_manage.</span></code></p></li>
+<li><p><strong>din_function_mask</strong> – Required when <code class="docutils literal notranslate"><span class="pre">option</span></code> is
+SettingOptions::DIN_FUNCTION_MASK; forwarded to
+<a href="#id1"><span class="problematic" id="id2">``</span></a>RBManipulateConfigSDK::set_din_function_mask.
+``</p></li>
+<li><p><strong>dout_function_mask</strong> – Required when <code class="docutils literal notranslate"><span class="pre">option</span></code> is
+SettingOptions::DOUT_FUNCTION_MASK; forwarded
+to <code class="docutils literal notranslate"><span class="pre">RBManipulateConfigSDK::set_dout_function_</span>
+<span class="pre">mask.</span></code></p></li>
+<li><p><strong>jacobian_based_speed_control</strong> – Required when <code class="docutils literal notranslate"><span class="pre">option</span></code> is SettingO
+ptions::JACOBIAN_BASED_SPEED_CONTROL
+; forwarded to <code class="docutils literal notranslate"><span class="pre">RBManipulateConfigS</span>
+<span class="pre">DK::set_jacob_speed_mode.</span></code></p></li>
+<li><p><strong>ik_damping_mode</strong> – Required when <code class="docutils literal notranslate"><span class="pre">option</span></code> is
+SettingOptions::IK_DAMPING_MODE; forwarded to
+<code class="docutils literal notranslate"><span class="pre">RBManipulateConfigSDK::set_ik_damping_mode.</span></code></p></li>
+<li><p><strong>self_vibration_mode</strong> – Required when <code class="docutils literal notranslate"><span class="pre">option</span></code> is
+SettingOptions::SELF_VIBRATION_MODE;
+forwarded to <code class="docutils literal notranslate"><span class="pre">RBManipulateConfigSDK::set_sel</span>
+<span class="pre">f_vibration_mode.</span></code></p></li>
+<li><p><strong>vibration_motion_based</strong> – Required when <code class="docutils literal notranslate"><span class="pre">option</span></code> is
+SettingOptions::VIBRATION_MOTION_BASED.
+Passed from Python as a flat dict
+{“onoff”: 1/0, “frame”:, “x_mag”:, …},
+matching the
+<code class="docutils literal notranslate"><span class="pre">Request_Wrapper_VibrationMotion</span></code> schema
+table and what the FE actually sends — not
+the wire request shape
+(<code class="docutils literal notranslate"><span class="pre">Request_Wrapper_VibrationMotion_On</span></code> /
+<code class="docutils literal notranslate"><span class="pre">_Off,</span></code> sent as two separate RPCs;
+“onoff” only selects which one to call).
+When onoff == 1, all 10 of
+frame/x_mag/y_mag/z_mag/x_freq/y_freq/
+z_freq/x_phase/y_phase/z_phase must be
+present (each parsed via
+<code class="docutils literal notranslate"><span class="pre">rb_glue::to_int</span></code> / <code class="docutils literal notranslate"><span class="pre">to_double,</span></code>
+tolerating string-typed values from
+loosely-typed program args) or the request
+is rejected — the auto dict-to-struct
+caster would otherwise silently fill
+missing fields with 0. That validation
+runs in the dedicated type_caster at the
+pybind boundary (binding/glue/vibration_mo
+tion_caster.hpp); this function only sees
+the resolved <code class="docutils literal notranslate"><span class="pre">VibrationMotionBasedArg.</span></code>
+Forwarded to <code class="docutils literal notranslate"><span class="pre">RBManipulateConfigSDK::call</span>
+<span class="pre">_vibration_motion_on</span></code> /
+<code class="docutils literal notranslate"><span class="pre">call_vibration_motion_off.</span></code></p></li>
+<li><p><strong>external_axis_sync</strong> – Required when <code class="docutils literal notranslate"><span class="pre">option</span></code> is
+SettingOptions::EXTERNAL_AXIS_SYNC; forwarded
+to <code class="docutils literal notranslate"><span class="pre">RBManipulateConfigSDK::set_external_axis_</span>
+<span class="pre">sync.</span></code></p></li>
+<li><p><strong>tcp_speed_bound</strong> – Required when <code class="docutils literal notranslate"><span class="pre">option</span></code> is
+SettingOptions::TCP_SPEED_BOUND; forwarded to
+<code class="docutils literal notranslate"><span class="pre">RBManipulateConfigSDK::set_tcp_speed_bound.</span></code></p></li>
+<li><p><strong>move_break</strong> – Required when <code class="docutils literal notranslate"><span class="pre">option</span></code> is
+SettingOptions::MOVE_BREAK_BLOCK; forwarded to
+<code class="docutils literal notranslate"><span class="pre">RBManipulateConfigSDK::set_move_break.</span></code></p></li>
+<li><p><strong>joint_reference_filter</strong> – Required when <code class="docutils literal notranslate"><span class="pre">option</span></code> is
+SettingOptions::JOINT_REFERENCE_FILTER;
+forwarded to <code class="docutils literal notranslate"><span class="pre">RBManipulateConfigSDK::set_</span>
+<span class="pre">joint_reference_filter.</span></code></p></li>
+<li><p><strong>self_collision_blind</strong> – Required when <code class="docutils literal notranslate"><span class="pre">option</span></code> is
+SettingOptions::SELF_COLL_DETECT_BLIND;
+forwarded to <code class="docutils literal notranslate"><span class="pre">RBManipulateConfigSDK::set_se</span>
+<span class="pre">lf_collision_blind.</span></code></p></li>
+<li><p><strong>joint_origin_calibration</strong> – Required when <code class="docutils literal notranslate"><span class="pre">option</span></code> is SettingOptio
+ns::JOINT_ORIGIN_CALIBRATION. The
+underlying dict’s “table_option” key (0:
+Clear, 1: Add, 2: Run (Calculate), 3:
+Reflect) selects which of <code class="docutils literal notranslate"><span class="pre">RBManipulate</span>
+<span class="pre">MaintenanceSDK::call_origin_calib_clr,</span></code>
+<code class="docutils literal notranslate"><span class="pre">call_origin_calib_add,</span></code>
+<code class="docutils literal notranslate"><span class="pre">call_origin_calib_run,</span></code> or
+<code class="docutils literal notranslate"><span class="pre">call_origin_calib_reflect</span></code> is
+invoked; missing “table_option” or a
+case’s own required fields throws. That
+resolution runs in the dedicated
+type_caster at the pybind boundary (bind
+ing/glue/program_setting_caster.hpp);
+this function only sees the resolved
+<code class="docutils literal notranslate"><span class="pre">JointOriginCalibArg.</span></code></p></li>
+<li><p><strong>wrist_singular_mode</strong> – Required when <code class="docutils literal notranslate"><span class="pre">option</span></code> is
+SettingOptions::WRIST_SINGULARITY_MODE;
+forwarded to <code class="docutils literal notranslate"><span class="pre">RBManipulateConfigSDK::set_wri</span>
+<span class="pre">st_singularity_mode.</span></code></p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>IPC::Response_FunctionsT containing the underlying setter’s
+result.</p>
+</dd>
+<dt class="field-odd">Raises<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>std::runtime_error</strong> – If the parameter matching <code class="docutils literal notranslate"><span class="pre">option</span></code> is not
+    provided, if <code class="docutils literal notranslate"><span class="pre">option</span></code> matches no known
+    SettingOptions value, or if the chosen
+    setter’s own validation fails.</p>
+</dd>
+</dl>
+<p class="rubric">Example</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">sdk</span> <span class="o">=</span> <span class="n">RBManipulateSDK</span><span class="p">()</span>
+<span class="n">sdk</span><span class="o">.</span><span class="n">program</span><span class="o">.</span><span class="n">setting</span><span class="p">(</span><span class="n">robot_model</span><span class="o">=</span><span class="s2">&quot;C500920&quot;</span><span class="p">,</span> <span class="n">option</span><span class="o">=</span><span class="s2">&quot;...&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.tool_out">
+<span class="sig-name descname"><span class="pre">tool_out</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK" title="rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK"><span class="pre">rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK</span></a></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">robot_model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">tool_voltage</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">tool_dout_args</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Request_Flange_Digital_OutTD" title="rb_schemas.fbs_types.ipc.Request_Flange_Digital_OutTD"><span class="pre">rb_schemas.fbs_types.ipc.Request_Flange_Digital_OutTD</span></a><span class="p"><span class="pre">]</span></span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Response_FunctionsTD" title="rb_schemas.fbs_types.ipc.Response_FunctionsTD"><span class="pre">rb_schemas.fbs_types.ipc.Response_FunctionsTD</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span></span><a class="headerlink" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.tool_out" title="Link to this definition">#</a></dt>
+<dd><p>Sets the tool (flange) power voltage and digital outputs.</p>
+<p>Only works inside a running program; called directly, it performs no
+action and immediately returns std::nullopt.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>robot_model</strong> – Name of the robot model.</p></li>
+<li><p><strong>tool_voltage</strong> – Desired flange power voltage, forwarded to
+<code class="docutils literal notranslate"><span class="pre">call_flange_power:</span></code> 0 power off, 12 12V, 24 24V,
+or a negative value to leave the current voltage
+unchanged.</p></li>
+<li><p><strong>tool_dout_args</strong> – Digital output arguments to apply to the flange.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>IPC::Response_FunctionsT containing the digital-out request
+result, or std::nullopt when called directly (outside a running
+program).</p>
+</dd>
+<dt class="field-odd">Raises<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>std::runtime_error</strong> – If either underlying flange call fails; the
+    original message is wrapped as “Tool Out
+    failed: …”.</p>
+</dd>
+</dl>
+<p class="rubric">Example</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">sdk</span> <span class="o">=</span> <span class="n">RBManipulateSDK</span><span class="p">()</span>
+<span class="n">sdk</span><span class="o">.</span><span class="n">program</span><span class="o">.</span><span class="n">tool_out</span><span class="p">(</span><span class="n">robot_model</span><span class="o">=</span><span class="s2">&quot;C500920&quot;</span><span class="p">,</span> <span class="n">tool_voltage</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">tool_dout_args</span><span class="o">=</span><span class="p">[</span><span class="o">...</span><span class="p">])</span>
+</pre></div>
+</div>
+</dd></dl>
+
+</dd></dl>
+
+</section>
+
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="rb_sdk.rb_sdk_cpp.manipulate.RBManipulateStateSDK.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">sdk.state</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="rb_sdk.rb_sdk_cpp.manipulate.RBManipulateMoveSDK.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">sdk.move</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+<div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> On this page
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK"><code class="docutils literal notranslate"><span class="pre">RBManipulateProgramSDK</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_coredata_pub_frequency"><code class="docutils literal notranslate"><span class="pre">call_coredata_pub_frequency()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_halt"><code class="docutils literal notranslate"><span class="pre">call_halt()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_pause"><code class="docutils literal notranslate"><span class="pre">call_pause()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_program_after"><code class="docutils literal notranslate"><span class="pre">call_program_after()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_program_before"><code class="docutils literal notranslate"><span class="pre">call_program_before()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_resume"><code class="docutils literal notranslate"><span class="pre">call_resume()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_shared_memory_follow"><code class="docutils literal notranslate"><span class="pre">call_shared_memory_follow()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.folder_finish_at"><code class="docutils literal notranslate"><span class="pre">folder_finish_at()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.position_home"><code class="docutils literal notranslate"><span class="pre">position_home()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.set_begin"><code class="docutils literal notranslate"><span class="pre">set_begin()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.set_pin_point_or_joint"><code class="docutils literal notranslate"><span class="pre">set_pin_point_or_joint()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.setting"><code class="docutils literal notranslate"><span class="pre">setting()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.tool_out"><code class="docutils literal notranslate"><span class="pre">tool_out()</span></code></a></li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+  <div class="sidebar-secondary-item">
+
+  <div class="tocsection sourcelink">
+    <a href="../_sources/api/rb_sdk.rb_sdk_cpp.manipulate.RBManipulateProgramSDK.rst.txt">
+      <i class="fa-solid fa-file-lines"></i> Show Source
+    </a>
+  </div>
+</div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2026, Rainbow Robotics.
+      <br/>
+    
+  </p>
+</div>
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
+    <br/>
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+<p class="theme-version">
+  <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.21.0.
+</p></div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

@@ -1,0 +1,62 @@
+Plugin Program Context
+======================
+
+.. code-block:: python
+
+   from rainbow.rb_sdk import PluginProgramContext
+
+SDK
+---
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.PluginProgramContext
+   :show-inheritance:
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PluginProgramContext.control_topic
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PluginProgramContext.exec_robot_model
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PluginProgramContext.in_execute
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PluginProgramContext.plugin_id
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PluginProgramContext.started
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.PluginProgramContext.begin_execution
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.PluginProgramContext.check_stop
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.PluginProgramContext.done
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.PluginProgramContext.end_execution
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.PluginProgramContext.executor_state
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.PluginProgramContext.get_variable
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.PluginProgramContext.is_paused
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.PluginProgramContext.is_stopped
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.PluginProgramContext.on_execute
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.PluginProgramContext.on_executor_state_change
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.PluginProgramContext.pause
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.PluginProgramContext.set_execute_handler
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.PluginProgramContext.set_state_change_handler
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.PluginProgramContext.set_variable
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.PluginProgramContext.start
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.PluginProgramContext.stop
+
+Exceptions
+----------
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.PluginStopped
+   :members:
+   :show-inheritance:
+   :undoc-members:

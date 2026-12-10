@@ -1,0 +1,1155 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Plugin &#8212; rb-sdk 0.12.5 documentation</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../_static/styles/theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../_static/scripts/fontawesome.js?digest=cb8930eaaf36d9849b67"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67" />
+
+    <script src="../_static/documentation_options.js?v=39c52f4f"></script>
+    <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'api/cpp.plugin';</script>
+    <script>
+        DOCUMENTATION_OPTIONS.theme_version = '0.21.0';
+        DOCUMENTATION_OPTIONS.theme_switcher_json_url = 'https://rainbowrobotics.github.io/rb-sdk/docs/switcher.json';
+        DOCUMENTATION_OPTIONS.theme_switcher_version_match = '0.12.5';
+        DOCUMENTATION_OPTIONS.show_version_warning_banner =
+            true;
+        </script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Argument Types" href="cpp.types.html" />
+    <link rel="prev" title="Program" href="cpp.program.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="0.12.5" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">rb-sdk 0.12.5 documentation</p>
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="python.html">
+    Python SDK
+  </a>
+</li>
+
+
+<li class="nav-item current active">
+  <a class="nav-link nav-internal" href="cpp.html">
+    C++ SDK
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="return_types.html">
+    FlatBuffers Types
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+<div class="version-switcher__container dropdown pst-js-only">
+  <button id="pst-version-switcher-button-2"
+    type="button"
+    class="version-switcher__button btn btn-sm dropdown-toggle"
+    data-bs-toggle="dropdown"
+    aria-haspopup="listbox"
+    aria-controls="pst-version-switcher-list-2"
+    aria-label="Version switcher list"
+  >
+    Choose version  <!-- this text may get changed later by javascript -->
+    <span class="caret"></span>
+  </button>
+  <div id="pst-version-switcher-list-2"
+    class="version-switcher__menu dropdown-menu list-group-flush py-0"
+    role="listbox" aria-labelledby="pst-version-switcher-button-2">
+    <!-- dropdown will be populated by javascript on page load -->
+  </div>
+</div></div>
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/RainbowRobotics/rb-sdk" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://pypi.org/project/rainbow-rb-sdk/" title="PyPI" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-python fa-lg" aria-hidden="true"></i><span class="visually-hidden">PyPI</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="python.html">
+    Python SDK
+  </a>
+</li>
+
+
+<li class="nav-item current active">
+  <a class="nav-link nav-internal" href="cpp.html">
+    C++ SDK
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="return_types.html">
+    FlatBuffers Types
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+<div class="version-switcher__container dropdown pst-js-only">
+  <button id="pst-version-switcher-button-3"
+    type="button"
+    class="version-switcher__button btn btn-sm dropdown-toggle"
+    data-bs-toggle="dropdown"
+    aria-haspopup="listbox"
+    aria-controls="pst-version-switcher-list-3"
+    aria-label="Version switcher list"
+  >
+    Choose version  <!-- this text may get changed later by javascript -->
+    <span class="caret"></span>
+  </button>
+  <div id="pst-version-switcher-list-3"
+    class="version-switcher__menu dropdown-menu list-group-flush py-0"
+    role="listbox" aria-labelledby="pst-version-switcher-button-3">
+    <!-- dropdown will be populated by javascript on page load -->
+  </div>
+</div></div>
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/RainbowRobotics/rb-sdk" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://pypi.org/project/rainbow-rb-sdk/" title="PyPI" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-python fa-lg" aria-hidden="true"></i><span class="visually-hidden">PyPI</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item pst-sidebar-collapse"><button id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
+  <svg class="pst-icon" role="img" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+    <path fill="currentColor" d="M3 15.5C2.36232 15.5 1.74874 15.2564 1.28478 14.8189C0.820828 14.3815 0.541576 13.7832 0.504167 13.1467L0.5 13L0.5 3C0.499965 2.36232 0.743605 1.74874 1.18107 1.28478C1.61854 0.820828 2.21676 0.541576 2.85333 0.504167L3 0.5L13 0.5C13.6377 0.499965 14.2513 0.743605 14.7152 1.18107C15.1792 1.61854 15.4584 2.21676 15.4958 2.85333L15.5 3L15.5 13C15.5 13.6377 15.2564 14.2513 14.8189 14.7152C14.3815 15.1792 13.7832 15.4584 13.1467 15.4958L13 15.5L3 15.5ZM3 13.8333L10.5 13.8333L10.5 2.16667L3 2.16667C2.79589 2.16669 2.59889 2.24163 2.44636 2.37726C2.29383 2.5129 2.19638 2.69979 2.1725 2.9025L2.16667 3L2.16667 13C2.16669 13.2041 2.24163 13.4011 2.37726 13.5536C2.5129 13.7062 2.69979 13.8036 2.9025 13.8275L3 13.8333ZM6.65583 10.325L6.5775 10.2558L4.91083 8.58917C4.76735 8.44567 4.68116 8.25476 4.66843 8.05223C4.65569 7.84971 4.71729 7.6495 4.84167 7.48917L4.91083 7.41083L6.5775 5.74417C6.72747 5.59471 6.9287 5.50794 7.14032 5.50148C7.35194 5.49502 7.55809 5.56935 7.7169 5.70937C7.8757 5.8494 7.97525 6.04463 7.99533 6.25539C8.01541 6.46616 7.95451 6.67667 7.825 6.84417L7.75583 6.9225L6.67917 8L7.75583 9.0775C7.89931 9.22099 7.98551 9.41191 7.99824 9.61443C8.01097 9.81695 7.94938 10.0172 7.825 10.1775L7.75583 10.2558C7.61234 10.3993 7.42142 10.4855 7.2189 10.4982C7.01638 10.511 6.81617 10.4494 6.65583 10.325Z"/>
+  </svg>
+  <span class="pst-collapse-sidebar-label">Collapse Sidebar</span>
+  <span class="pst-expand-sidebar-label">Expand Sidebar</span>
+</button></div>
+        <div class="sidebar-primary-item">
+
+<nav class="bd-docs-nav bd-links"
+     aria-label="Section Navigation">
+  <p class="bd-links__title" role="heading" aria-level="1">Section Navigation</p>
+  <div class="bd-toc-item navbar-nav"><ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="cpp.base.html">Base</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cpp.manipulate.html">Manipulate</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cpp.rby1.html">RBY1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cpp.program.html">Program</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Plugin</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cpp.types.html">Argument Types</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cpp.internals.html">Internals</a></li>
+</ul>
+</div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-home"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="cpp.html" class="nav-link">C++ SDK</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">Plugin</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section id="plugin">
+<h1>Plugin<a class="headerlink" href="#plugin" title="Link to this heading">#</a></h1>
+<div class="highlight-cpp notranslate"><div class="highlight"><pre><span></span><span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;rainbow/rb_sdk/plugin/rb_plugin.hpp&gt;</span>
+</pre></div>
+</div>
+<section id="sdk">
+<h2>SDK<a class="headerlink" href="#sdk" title="Link to this heading">#</a></h2>
+<dl class="cpp class">
+<dt class="sig sig-object cpp" id="_CPPv4N9rb_plugin12RBPluginCallE">
+<span id="_CPPv3N9rb_plugin12RBPluginCallE"></span><span id="_CPPv2N9rb_plugin12RBPluginCallE"></span><span id="rb_plugin::RBPluginCall"></span><span class="target" id="classrb__plugin_1_1RBPluginCall"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">RBPluginCall</span></span></span><a class="headerlink" href="#_CPPv4N9rb_plugin12RBPluginCallE" title="Link to this definition">#</a><br /></dt>
+<dd><div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-types">Public Types</p>
+<dl class="cpp type">
+<dt class="sig sig-object cpp" id="_CPPv4N9rb_plugin12RBPluginCall11SubCallbackE">
+<span id="_CPPv3N9rb_plugin12RBPluginCall11SubCallbackE"></span><span id="_CPPv2N9rb_plugin12RBPluginCall11SubCallbackE"></span><span class="target" id="classrb__plugin_1_1RBPluginCall_1a35e0ebef55f15262ed4fb09e668d3033"></span><span class="k"><span class="pre">using</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">SubCallback</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">function</span></span><span class="p"><span class="pre">&lt;</span></span><span class="kt"><span class="pre">void</span></span><span class="p"><span class="pre">(</span></span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n"><span class="pre">topic</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">nlohmann</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">json</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n"><span class="pre">payload</span></span><span class="p"><span class="pre">)</span></span><span class="p"><span class="pre">&gt;</span></span><a class="headerlink" href="#_CPPv4N9rb_plugin12RBPluginCall11SubCallbackE" title="Link to this definition">#</a><br /></dt>
+<dd><p>Callback invoked for subscribed plugin messages. </p>
+<dl class="field-list simple">
+<dt class="field-odd">Param topic<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Fully scoped topic, echoed by the gateway. </p>
+</dd>
+<dt class="field-even">Param payload<span class="colon">:</span></dt>
+<dd class="field-even"><p>Message payload, or JSON null when the gateway sends no payload. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp type">
+<dt class="sig sig-object cpp" id="_CPPv4N9rb_plugin12RBPluginCall12ServeHandlerE">
+<span id="_CPPv3N9rb_plugin12RBPluginCall12ServeHandlerE"></span><span id="_CPPv2N9rb_plugin12RBPluginCall12ServeHandlerE"></span><span class="target" id="classrb__plugin_1_1RBPluginCall_1a534ed9c69922680c87ed7e46b815ef68"></span><span class="k"><span class="pre">using</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">ServeHandler</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">function</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">nlohmann</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">json</span></span><span class="p"><span class="pre">(</span></span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">nlohmann</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">json</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n"><span class="pre">payload</span></span><span class="p"><span class="pre">)</span></span><span class="p"><span class="pre">&gt;</span></span><a class="headerlink" href="#_CPPv4N9rb_plugin12RBPluginCall12ServeHandlerE" title="Link to this definition">#</a><br /></dt>
+<dd><p>Handler invoked for served gateway calls. </p>
+<p>plugin.py::_on_serve_call equivalent: payload in, reply payload out.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Param payload<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Request payload, or JSON null when omitted.</p>
+</dd>
+<dt class="field-even">Return<span class="colon">:</span></dt>
+<dd class="field-even"><p>Reply payload to send through the gateway. </p>
+</dd>
+</dl>
+</dd></dl>
+
+</div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-functions">Public Functions</p>
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK9rb_plugin12RBPluginCall8data_dirEv">
+<span id="_CPPv3NK9rb_plugin12RBPluginCall8data_dirEv"></span><span id="_CPPv2NK9rb_plugin12RBPluginCall8data_dirEv"></span><span id="rb_plugin::RBPluginCall::data_dirC"></span><span class="target" id="classrb__plugin_1_1RBPluginCall_1a2b775b0d3322a3f43a6124ae1a9cc395"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">data_dir</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK9rb_plugin12RBPluginCall8data_dirEv" title="Link to this definition">#</a><br /></dt>
+<dd><p>Returns this plugin’s persistent data directory, creating it if missing. </p>
+<p>Store files the plugin must keep (state, caches, user settings) here. The install directory (the process working directory) is replaced on every plugin update, so anything written there is lost. This directory survives updates and restarts, and is removed when the plugin is deleted.</p>
+<p>Resolves to <code class="docutils literal notranslate"><span class="pre">RB_PLUGIN_DATA_DIR</span></code> (set by Muscat when it starts the plugin); when unset, <code class="docutils literal notranslate"><span class="pre">/app/data/runtime/plugins/data/{plugin_id}</span></code> is used.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Throws<span class="colon">:</span></dt>
+<dd class="field-odd"><p><span><span class="cpp-expr sig sig-inline cpp"><span class="n">std</span><span class="p">::</span><span class="n">filesystem</span><span class="p">::</span><span class="n">filesystem_error</span></span></span> – If the directory cannot be created. </p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Absolute path of the data directory.</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK9rb_plugin12RBPluginCall6scopedERKNSt6stringE">
+<span id="_CPPv3NK9rb_plugin12RBPluginCall6scopedERKNSt6stringE"></span><span id="_CPPv2NK9rb_plugin12RBPluginCall6scopedERKNSt6stringE"></span><span id="rb_plugin::RBPluginCall::scoped__ssCRC"></span><span class="target" id="classrb__plugin_1_1RBPluginCall_1ade657b7bd521d1b402eff1ca43d5a3e4"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">scoped</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">key</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK9rb_plugin12RBPluginCall6scopedERKNSt6stringE" title="Link to this definition">#</a><br /></dt>
+<dd><p>plugin.py::_scoped. </p>
+<p>A key starting with “/” is treated as absolute and ignores the plugin prefix. Other keys become <code class="docutils literal notranslate"><span class="pre">&quot;{plugin_id}/{key}&quot;</span></code>, unless they already carry this plugin_id prefix.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>key</strong> – Topic or key expression to scope.</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Slash-trimmed absolute or plugin-scoped topic. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK9rb_plugin12RBPluginCall9connectedEv">
+<span id="_CPPv3NK9rb_plugin12RBPluginCall9connectedEv"></span><span id="_CPPv2NK9rb_plugin12RBPluginCall9connectedEv"></span><span id="rb_plugin::RBPluginCall::connectedC"></span><span class="target" id="classrb__plugin_1_1RBPluginCall_1a4a07bc0f35575e88e6466798589be239"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">connected</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK9rb_plugin12RBPluginCall9connectedEv" title="Link to this definition">#</a><br /></dt>
+<dd><p>Returns whether the Socket.IO namespace is currently connected. </p>
+<p>plugin.py::self._client.connected. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N9rb_plugin12RBPluginCall7publishERKNSt6stringERKN8nlohmann4jsonE">
+<span id="_CPPv3N9rb_plugin12RBPluginCall7publishERKNSt6stringERKN8nlohmann4jsonE"></span><span id="_CPPv2N9rb_plugin12RBPluginCall7publishERKNSt6stringERKN8nlohmann4jsonE"></span><span id="rb_plugin::RBPluginCall::publish__ssCR.nlohmann::jsonCR"></span><span class="target" id="classrb__plugin_1_1RBPluginCall_1a92c7b6cec8e1e27ef78cc579f7d9aef8"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">publish</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">topic</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">nlohmann</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">json</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">payload</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N9rb_plugin12RBPluginCall7publishERKNSt6stringERKN8nlohmann4jsonE" title="Link to this definition">#</a><br /></dt>
+<dd><p>plugin.py::publish. </p>
+<p>Scopes <code class="docutils literal notranslate"><span class="pre">topic</span></code> with <a class="reference internal" href="#classrb__plugin_1_1RBPluginCall_1ade657b7bd521d1b402eff1ca43d5a3e4"><span class="std std-ref">scoped()</span></a> and publishes through the gateway. If disconnected, the message is silently dropped.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>topic</strong> – Topic to publish to. </p></li>
+<li><p><strong>payload</strong> – Payload to send. </p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N9rb_plugin12RBPluginCall9subscribeERKNSt6stringE11SubCallback">
+<span id="_CPPv3N9rb_plugin12RBPluginCall9subscribeERKNSt6stringE11SubCallback"></span><span id="_CPPv2N9rb_plugin12RBPluginCall9subscribeERKNSt6stringE11SubCallback"></span><span id="rb_plugin::RBPluginCall::subscribe__ssCR.SubCallback"></span><span class="target" id="classrb__plugin_1_1RBPluginCall_1a8af751069ef81846073b17edf0510928"></span><a class="reference internal" href="#_CPPv4N9rb_plugin12SubscriptionE" title="rb_plugin::Subscription"><span class="n"><span class="pre">Subscription</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">subscribe</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">topic</span></span>, <a class="reference internal" href="#_CPPv4N9rb_plugin12RBPluginCall11SubCallbackE" title="rb_plugin::RBPluginCall::SubCallback"><span class="n"><span class="pre">SubCallback</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">cb</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N9rb_plugin12RBPluginCall9subscribeERKNSt6stringE11SubCallback" title="Link to this definition">#</a><br /></dt>
+<dd><p>plugin.py::subscribe. </p>
+<p>Scopes <code class="docutils literal notranslate"><span class="pre">topic</span></code> with <a class="reference internal" href="#classrb__plugin_1_1RBPluginCall_1ade657b7bd521d1b402eff1ca43d5a3e4"><span class="std std-ref">scoped()</span></a>. If this is the first local subscription for that topic and the gateway is connected, emits <code class="docutils literal notranslate"><span class="pre">&quot;sub&quot;</span></code>. Keep the returned <a class="reference internal" href="#classrb__plugin_1_1Subscription"><span class="std std-ref">Subscription</span></a> and pass it to unsubscribe(topic, sub) to remove only this subscription.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>topic</strong> – Topic to subscribe to. </p></li>
+<li><p><strong>cb</strong> – Callback invoked for matching messages.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p><a class="reference internal" href="#classrb__plugin_1_1Subscription"><span class="std std-ref">Subscription</span></a> handle. Keep it and pass it to <a class="reference internal" href="#classrb__plugin_1_1RBPluginCall_1ad3bf98de2cdfd654a01bbc962baf9281"><span class="std std-ref">unsubscribe()</span></a> to remove only this subscription. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N9rb_plugin12RBPluginCall11unsubscribeERKNSt8optionalINSt6stringEEERK12Subscription">
+<span id="_CPPv3N9rb_plugin12RBPluginCall11unsubscribeERKNSt8optionalINSt6stringEEERK12Subscription"></span><span id="_CPPv2N9rb_plugin12RBPluginCall11unsubscribeERKNSt8optionalINSt6stringEEERK12Subscription"></span><span id="rb_plugin::RBPluginCall::unsubscribe__std::optional:ss:CR.SubscriptionCR"></span><span class="target" id="classrb__plugin_1_1RBPluginCall_1ad3bf98de2cdfd654a01bbc962baf9281"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">unsubscribe</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">optional</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">topic</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">nullopt</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4N9rb_plugin12SubscriptionE" title="rb_plugin::Subscription"><span class="n"><span class="pre">Subscription</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">sub</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4N9rb_plugin12SubscriptionE" title="rb_plugin::Subscription"><span class="n"><span class="pre">Subscription</span></span></a><span class="p"><span class="pre">{</span></span><span class="p"><span class="pre">}</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N9rb_plugin12RBPluginCall11unsubscribeERKNSt8optionalINSt6stringEEERK12Subscription" title="Link to this definition">#</a><br /></dt>
+<dd><p>One-to-one equivalent of plugin.py::unsubscribe. </p>
+<p>Both arguments are optional. A valid <code class="docutils literal notranslate"><span class="pre">sub</span></code> removes only that subscription. Without a valid handle, this removes a topic or all subscriptions.</p>
+<p><ul class="simple">
+<li><p><code class="docutils literal notranslate"><a class="reference internal" href="#classrb__plugin_1_1RBPluginCall_1ad3bf98de2cdfd654a01bbc962baf9281"><span class="std std-ref"><span class="pre">unsubscribe()</span></span></a></code> -&gt; remove all subscriptions</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">unsubscribe</span></code>(“ui/event”) -&gt; remove all subscriptions on that topic</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">unsubscribe(std::nullopt,</span> <span class="pre">s)</span></code> -&gt; remove only handle s</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">unsubscribe</span></code>(“ui/event”, s) -&gt; remove s only if it belongs to that topic</p></li>
+</ul>
+</p>
+<p>Emits <code class="docutils literal notranslate"><span class="pre">&quot;unsub&quot;</span></code> for each topic that becomes empty. A topic-only unsubscribe also emits when that topic was not registered locally.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>topic</strong> – Optional topic filter. The topic is scoped with <a class="reference internal" href="#classrb__plugin_1_1RBPluginCall_1ade657b7bd521d1b402eff1ca43d5a3e4"><span class="std std-ref">scoped()</span></a>. </p></li>
+<li><p><strong>sub</strong> – Optional subscription handle to remove. </p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N9rb_plugin12RBPluginCall17unsubscribe_topicERKNSt6stringE">
+<span id="_CPPv3N9rb_plugin12RBPluginCall17unsubscribe_topicERKNSt6stringE"></span><span id="_CPPv2N9rb_plugin12RBPluginCall17unsubscribe_topicERKNSt6stringE"></span><span id="rb_plugin::RBPluginCall::unsubscribe_topic__ssCR"></span><span class="target" id="classrb__plugin_1_1RBPluginCall_1a2ca02e5db87c01757a0ad83e6eb6948b"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">unsubscribe_topic</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">topic</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N9rb_plugin12RBPluginCall17unsubscribe_topicERKNSt6stringE" title="Link to this definition">#</a><br /></dt>
+<dd><p>plugin.py::unsubscribe_topic, alias for <a class="reference internal" href="#classrb__plugin_1_1RBPluginCall_1ad3bf98de2cdfd654a01bbc962baf9281"><span class="std std-ref">unsubscribe()</span></a>. </p>
+<p>Removes every subscription on <code class="docutils literal notranslate"><span class="pre">topic</span></code>; the callback-less alias form.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>topic</strong> – Topic whose subscriptions should be removed. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N9rb_plugin12RBPluginCall5serveERKNSt6stringE12ServeHandler">
+<span id="_CPPv3N9rb_plugin12RBPluginCall5serveERKNSt6stringE12ServeHandler"></span><span id="_CPPv2N9rb_plugin12RBPluginCall5serveERKNSt6stringE12ServeHandler"></span><span id="rb_plugin::RBPluginCall::serve__ssCR.ServeHandler"></span><span class="target" id="classrb__plugin_1_1RBPluginCall_1acbf595dae7a2f408d9b65595fb126199"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">serve</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">keyexpr</span></span>, <a class="reference internal" href="#_CPPv4N9rb_plugin12RBPluginCall12ServeHandlerE" title="rb_plugin::RBPluginCall::ServeHandler"><span class="n"><span class="pre">ServeHandler</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">handler</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N9rb_plugin12RBPluginCall5serveERKNSt6stringE12ServeHandler" title="Link to this definition">#</a><br /></dt>
+<dd><p>plugin.py::serve register path. </p>
+<p>Scopes <code class="docutils literal notranslate"><span class="pre">keyexpr</span></code>. Each scoped key expression has one handler; registering again replaces the previous handler. If connected, emits <code class="docutils literal notranslate"><span class="pre">&quot;serve_register&quot;</span></code>.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>keyexpr</strong> – Key expression to serve. </p></li>
+<li><p><strong>handler</strong> – Handler invoked for matching calls. </p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N9rb_plugin12RBPluginCall7unserveERKNSt8optionalINSt6stringEEE">
+<span id="_CPPv3N9rb_plugin12RBPluginCall7unserveERKNSt8optionalINSt6stringEEE"></span><span id="_CPPv2N9rb_plugin12RBPluginCall7unserveERKNSt8optionalINSt6stringEEE"></span><span id="rb_plugin::RBPluginCall::unserve__std::optional:ss:CR"></span><span class="target" id="classrb__plugin_1_1RBPluginCall_1a130a975df91ba3d6c92bf5f134e1ee09"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">unserve</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">optional</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">keyexpr</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">nullopt</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N9rb_plugin12RBPluginCall7unserveERKNSt8optionalINSt6stringEEE" title="Link to this definition">#</a><br /></dt>
+<dd><p>plugin.py::unserve. </p>
+<p>If <code class="docutils literal notranslate"><span class="pre">keyexpr</span></code> is provided, unregisters only that key expression. Otherwise unregisters all served handlers. Emits <code class="docutils literal notranslate"><span class="pre">&quot;serve_unregister&quot;</span></code> for each removed item.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>keyexpr</strong> – Optional key expression to unregister. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N9rb_plugin12RBPluginCall19undeclare_queryableERKNSt8optionalINSt6stringEEE">
+<span id="_CPPv3N9rb_plugin12RBPluginCall19undeclare_queryableERKNSt8optionalINSt6stringEEE"></span><span id="_CPPv2N9rb_plugin12RBPluginCall19undeclare_queryableERKNSt8optionalINSt6stringEEE"></span><span id="rb_plugin::RBPluginCall::undeclare_queryable__std::optional:ss:CR"></span><span class="target" id="classrb__plugin_1_1RBPluginCall_1a0a1bc1a5dd43879a38a67b88c2d6239a"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">undeclare_queryable</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">optional</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">keyexpr</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">nullopt</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N9rb_plugin12RBPluginCall19undeclare_queryableERKNSt8optionalINSt6stringEEE" title="Link to this definition">#</a><br /></dt>
+<dd><p>plugin.py::undeclare_queryable. </p>
+<p>Alias for <a class="reference internal" href="#classrb__plugin_1_1RBPluginCall_1a130a975df91ba3d6c92bf5f134e1ee09"><span class="std std-ref">unserve()</span></a>.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>keyexpr</strong> – Optional key expression to unregister. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N9rb_plugin12RBPluginCall4callERKNSt6stringERKN8nlohmann4jsonEd">
+<span id="_CPPv3N9rb_plugin12RBPluginCall4callERKNSt6stringERKN8nlohmann4jsonEd"></span><span id="_CPPv2N9rb_plugin12RBPluginCall4callERKNSt6stringERKN8nlohmann4jsonEd"></span><span id="rb_plugin::RBPluginCall::call__ssCR.nlohmann::jsonCR.double"></span><span class="target" id="classrb__plugin_1_1RBPluginCall_1a6ab4b8a7ba29ea33a373605818db43ee"></span><span class="n"><span class="pre">nlohmann</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">json</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">call</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">keyexpr</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">nlohmann</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">json</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">payload</span></span>, <span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">timeout_sec</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N9rb_plugin12RBPluginCall4callERKNSt6stringERKN8nlohmann4jsonEd" title="Link to this definition">#</a><br /></dt>
+<dd><p>plugin.py::call action path. </p>
+<p>Scopes <code class="docutils literal notranslate"><span class="pre">keyexpr</span></code> and sends an action request. Waits up to <code class="docutils literal notranslate"><span class="pre">timeout_sec</span></code> for the ack and returns its first argument. If the ack has no arguments, returns JSON null.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>keyexpr</strong> – Key expression to call. </p></li>
+<li><p><strong>payload</strong> – Payload to send. </p></li>
+<li><p><strong>timeout_sec</strong> – Maximum time to wait for the gateway ack, in seconds.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Throws<span class="colon">:</span></dt>
+<dd class="field-even"><p><span><span class="cpp-expr sig sig-inline cpp"><a class="reference internal" href="#_CPPv4N9rb_plugin20RBPluginGatewayErrorE" title="rb_plugin::RBPluginGatewayError"><span class="n">RBPluginGatewayError</span></a></span></span> – If the gateway is disconnected or the ack does not arrive before <code class="docutils literal notranslate"><span class="pre">timeout_sec</span></code>. </p>
+</dd>
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>First ack argument, or JSON null if the ack is empty.</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N9rb_plugin12RBPluginCall6routerEv">
+<span id="_CPPv3N9rb_plugin12RBPluginCall6routerEv"></span><span id="_CPPv2N9rb_plugin12RBPluginCall6routerEv"></span><span id="rb_plugin::RBPluginCall::router"></span><span class="target" id="classrb__plugin_1_1RBPluginCall_1a3e68104338dfabbc584c9d57eb6f9bd1"></span><a class="reference internal" href="#_CPPv4N9rb_plugin12PluginRouterE" title="rb_plugin::PluginRouter"><span class="n"><span class="pre">PluginRouter</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="sig-name descname"><span class="n"><span class="pre">router</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N9rb_plugin12RBPluginCall6routerEv" title="Link to this definition">#</a><br /></dt>
+<dd><p>plugin.py::RBPluginCall.router. </p>
+<p>Helper for declaring external endpoints using MuscatRouter terms. Each <a class="reference internal" href="#classrb__plugin_1_1RBPluginCall"><span class="std std-ref">RBPluginCall</span></a> owns exactly one router, created in the constructor. C++ plugins use this directly.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Router helper for this plugin call instance. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK9rb_plugin12RBPluginCall10router_ptrEv">
+<span id="_CPPv3NK9rb_plugin12RBPluginCall10router_ptrEv"></span><span id="_CPPv2NK9rb_plugin12RBPluginCall10router_ptrEv"></span><span id="rb_plugin::RBPluginCall::router_ptrC"></span><span class="target" id="classrb__plugin_1_1RBPluginCall_1a39a92135e8be0896beda79e1adeaf080"></span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">shared_ptr</span></span><span class="p"><span class="pre">&lt;</span></span><a class="reference internal" href="#_CPPv4N9rb_plugin12PluginRouterE" title="rb_plugin::PluginRouter"><span class="n"><span class="pre">PluginRouter</span></span></a><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="sig-name descname"><span class="n"><span class="pre">router_ptr</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK9rb_plugin12RBPluginCall10router_ptrEv" title="Link to this definition">#</a><br /></dt>
+<dd><p>Binding-only shared_ptr accessor for <a class="reference internal" href="#classrb__plugin_1_1RBPluginCall_1a3e68104338dfabbc584c9d57eb6f9bd1"><span class="std std-ref">router()</span></a>. </p>
+<p>The binding needs a shared_ptr to deduplicate the Python wrapper object. </p>
+</dd></dl>
+
+</div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-static-functions">Public Static Functions</p>
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N9rb_plugin12RBPluginCall17resolve_plugin_idERKNSt8optionalINSt6stringEEE">
+<span id="_CPPv3N9rb_plugin12RBPluginCall17resolve_plugin_idERKNSt8optionalINSt6stringEEE"></span><span id="_CPPv2N9rb_plugin12RBPluginCall17resolve_plugin_idERKNSt8optionalINSt6stringEEE"></span><span id="rb_plugin::RBPluginCall::resolve_plugin_id__std::optional:ss:CR"></span><span class="target" id="classrb__plugin_1_1RBPluginCall_1a9cb9338dfb476a1368f5c89f83a2a8ce"></span><span class="k"><span class="pre">static</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">resolve_plugin_id</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">optional</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">plugin_id</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N9rb_plugin12RBPluginCall17resolve_plugin_idERKNSt8optionalINSt6stringEEE" title="Link to this definition">#</a><br /></dt>
+<dd><p>plugin.py::_resolve_plugin_id. </p>
+<p>Resolves in explicit argument &gt; RB_PLUGIN_ID &gt; PLUGIN_ID order, then strips leading and trailing slashes.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>plugin_id</strong> – Optional explicit plugin id.</p>
+</dd>
+<dt class="field-even">Throws<span class="colon">:</span></dt>
+<dd class="field-even"><p><span><span class="cpp-expr sig sig-inline cpp"><span class="n">std</span><span class="p">::</span><span class="n">invalid_argument</span></span></span> – If no non-empty plugin id is available. </p>
+</dd>
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Resolved plugin id without leading or trailing slashes.</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N9rb_plugin12RBPluginCall12get_instanceERKNSt6stringE">
+<span id="_CPPv3N9rb_plugin12RBPluginCall12get_instanceERKNSt6stringE"></span><span id="_CPPv2N9rb_plugin12RBPluginCall12get_instanceERKNSt6stringE"></span><span id="rb_plugin::RBPluginCall::get_instance__ssCR"></span><span class="target" id="classrb__plugin_1_1RBPluginCall_1a4c676d1e9510300455ebcd16d19440f5"></span><span class="k"><span class="pre">static</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">shared_ptr</span></span><span class="p"><span class="pre">&lt;</span></span><a class="reference internal" href="#_CPPv4N9rb_plugin12RBPluginCallE" title="rb_plugin::RBPluginCall"><span class="n"><span class="pre">RBPluginCall</span></span></a><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">get_instance</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">plugin_id</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N9rb_plugin12RBPluginCall12get_instanceERKNSt6stringE" title="Link to this definition">#</a><br /></dt>
+<dd><p>Returns the process-global singleton keyed by (getpid(), plugin_id). </p>
+<p>Equivalent to plugin.py::_instances[(pid, plugin_id)]. <code class="docutils literal notranslate"><span class="pre">plugin_id</span></code> must already be resolved and slash-stripped.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>plugin_id</strong> – Resolved plugin id.</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Shared <a class="reference internal" href="#classrb__plugin_1_1RBPluginCall"><span class="std std-ref">RBPluginCall</span></a> instance for this process and plugin id. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N9rb_plugin12RBPluginCall12shutdown_allEv">
+<span id="_CPPv3N9rb_plugin12RBPluginCall12shutdown_allEv"></span><span id="_CPPv2N9rb_plugin12RBPluginCall12shutdown_allEv"></span><span id="rb_plugin::RBPluginCall::shutdown_all"></span><span class="target" id="classrb__plugin_1_1RBPluginCall_1ac660fd4d72f3c903e24585fe61bc72fb"></span><span class="k"><span class="pre">static</span></span><span class="w"> </span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">shutdown_all</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N9rb_plugin12RBPluginCall12shutdown_allEv" title="Link to this definition">#</a><br /></dt>
+<dd><p>Releases callbacks that may capture py::object before interpreter shutdown. </p>
+<p>Called by the binding from atexit. After this call, existing instances no longer invoke Python callbacks. </p>
+</dd></dl>
+
+</div>
+</dd></dl>
+
+<dl class="cpp class">
+<dt class="sig sig-object cpp" id="_CPPv4N9rb_plugin20PluginProgramContextE">
+<span id="_CPPv3N9rb_plugin20PluginProgramContextE"></span><span id="_CPPv2N9rb_plugin20PluginProgramContextE"></span><span id="rb_plugin::PluginProgramContext"></span><span class="target" id="classrb__plugin_1_1PluginProgramContext"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">PluginProgramContext</span></span></span><a class="headerlink" href="#_CPPv4N9rb_plugin20PluginProgramContextE" title="Link to this definition">#</a><br /></dt>
+<dd><p>Plugin-side context for executor control and variables. </p>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-types">Public Types</p>
+<dl class="cpp type">
+<dt class="sig sig-object cpp" id="_CPPv4N9rb_plugin20PluginProgramContext14BlockingRunnerE">
+<span id="_CPPv3N9rb_plugin20PluginProgramContext14BlockingRunnerE"></span><span id="_CPPv2N9rb_plugin20PluginProgramContext14BlockingRunnerE"></span><span class="target" id="classrb__plugin_1_1PluginProgramContext_1a5481f9c75cdc0b8255b3221f3d9937f5"></span><span class="k"><span class="pre">using</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">BlockingRunner</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">function</span></span><span class="p"><span class="pre">&lt;</span></span><span class="kt"><span class="pre">void</span></span><span class="p"><span class="pre">(</span></span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">function</span></span><span class="p"><span class="pre">&lt;</span></span><span class="kt"><span class="pre">void</span></span><span class="p"><span class="pre">(</span></span><span class="p"><span class="pre">)</span></span><span class="p"><span class="pre">&gt;</span></span><span class="p"><span class="pre">&amp;</span></span><span class="p"><span class="pre">)</span></span><span class="p"><span class="pre">&gt;</span></span><a class="headerlink" href="#_CPPv4N9rb_plugin20PluginProgramContext14BlockingRunnerE" title="Link to this definition">#</a><br /></dt>
+<dd><p>Optional runner used to execute blocking cleanup. </p>
+<p>C++ plugins may leave this unset; cleanup then runs directly. </p>
+</dd></dl>
+
+</div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-functions">Public Functions</p>
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N9rb_plugin20PluginProgramContext19set_execute_handlerE14ExecuteHandler">
+<span id="_CPPv3N9rb_plugin20PluginProgramContext19set_execute_handlerE14ExecuteHandler"></span><span id="_CPPv2N9rb_plugin20PluginProgramContext19set_execute_handlerE14ExecuteHandler"></span><span id="rb_plugin::PluginProgramContext::set_execute_handler__ExecuteHandler"></span><span class="target" id="classrb__plugin_1_1PluginProgramContext_1aa85047af3786554316ca703cf44b8dd7"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">set_execute_handler</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">ExecuteHandler</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">h</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N9rb_plugin20PluginProgramContext19set_execute_handlerE14ExecuteHandler" title="Link to this definition">#</a><br /></dt>
+<dd><p>Sets the handler invoked for each plugin execute request. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N9rb_plugin20PluginProgramContext24set_state_change_handlerE18StateChangeHandler">
+<span id="_CPPv3N9rb_plugin20PluginProgramContext24set_state_change_handlerE18StateChangeHandler"></span><span id="_CPPv2N9rb_plugin20PluginProgramContext24set_state_change_handlerE18StateChangeHandler"></span><span id="rb_plugin::PluginProgramContext::set_state_change_handler__StateChangeHandler"></span><span class="target" id="classrb__plugin_1_1PluginProgramContext_1a7a19a7612cbfc35ddb982dd050aa5ed4"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">set_state_change_handler</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">StateChangeHandler</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">h</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N9rb_plugin20PluginProgramContext24set_state_change_handlerE18StateChangeHandler" title="Link to this definition">#</a><br /></dt>
+<dd><p>Sets an optional callback invoked when a robot executor state changes. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N9rb_plugin20PluginProgramContext19set_blocking_runnerE14BlockingRunner">
+<span id="_CPPv3N9rb_plugin20PluginProgramContext19set_blocking_runnerE14BlockingRunner"></span><span id="_CPPv2N9rb_plugin20PluginProgramContext19set_blocking_runnerE14BlockingRunner"></span><span id="rb_plugin::PluginProgramContext::set_blocking_runner__BlockingRunner"></span><span class="target" id="classrb__plugin_1_1PluginProgramContext_1a9ffb97f0e8dad1f6bc57ee15a632e484"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">set_blocking_runner</span></span></span><span class="sig-paren">(</span><a class="reference internal" href="#_CPPv4N9rb_plugin20PluginProgramContext14BlockingRunnerE" title="rb_plugin::PluginProgramContext::BlockingRunner"><span class="n"><span class="pre">BlockingRunner</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">r</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N9rb_plugin20PluginProgramContext19set_blocking_runnerE14BlockingRunner" title="Link to this definition">#</a><br /></dt>
+<dd><p>Sets an optional runner for blocking cleanup. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N9rb_plugin20PluginProgramContext8shutdownEv">
+<span id="_CPPv3N9rb_plugin20PluginProgramContext8shutdownEv"></span><span id="_CPPv2N9rb_plugin20PluginProgramContext8shutdownEv"></span><span id="rb_plugin::PluginProgramContext::shutdown"></span><span class="target" id="classrb__plugin_1_1PluginProgramContext_1ae56a904bcef3cc2134bb1a17dbc2dd47"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">shutdown</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N9rb_plugin20PluginProgramContext8shutdownEv" title="Link to this definition">#</a><br /></dt>
+<dd><p>Stops callbacks, undeclares zenoh handles, and joins an active execute handler. </p>
+<p>Idempotent; safe to call from both wrapper cleanup and the destructor. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK9rb_plugin20PluginProgramContext8stoppingEv">
+<span id="_CPPv3NK9rb_plugin20PluginProgramContext8stoppingEv"></span><span id="_CPPv2NK9rb_plugin20PluginProgramContext8stoppingEv"></span><span id="rb_plugin::PluginProgramContext::stoppingC"></span><span class="target" id="classrb__plugin_1_1PluginProgramContext_1a44a5bf3ad7e2202d5f2097224c28ea00"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">stopping</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK9rb_plugin20PluginProgramContext8stoppingEv" title="Link to this definition">#</a><br /></dt>
+<dd><p>Returns whether shutdown/destruction has started. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N9rb_plugin20PluginProgramContext12send_controlERKNSt6stringERK4json">
+<span id="_CPPv3N9rb_plugin20PluginProgramContext12send_controlERKNSt6stringERK4json"></span><span id="_CPPv2N9rb_plugin20PluginProgramContext12send_controlERKNSt6stringERK4json"></span><span id="rb_plugin::PluginProgramContext::send_control__ssCR.jsonCR"></span><span class="target" id="classrb__plugin_1_1PluginProgramContext_1abb00bce20ec5a5e42554c986691f0047"></span><span class="n"><span class="pre">json</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">send_control</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">action</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">json</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">extra</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="n"><span class="pre">json</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">object</span></span><span class="p"><span class="pre">(</span></span><span class="p"><span class="pre">)</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N9rb_plugin20PluginProgramContext12send_controlERKNSt6stringERK4json" title="Link to this definition">#</a><br /></dt>
+<dd><p>Sends a control action to the current program execution. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N9rb_plugin20PluginProgramContext4doneEv">
+<span id="_CPPv3N9rb_plugin20PluginProgramContext4doneEv"></span><span id="_CPPv2N9rb_plugin20PluginProgramContext4doneEv"></span><span id="rb_plugin::PluginProgramContext::done"></span><span class="target" id="classrb__plugin_1_1PluginProgramContext_1a5001fbc0261bdd5e1037d85d4a0ed6d9"></span><span class="n"><span class="pre">json</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">done</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N9rb_plugin20PluginProgramContext4doneEv" title="Link to this definition">#</a><br /></dt>
+<dd><p>Reports that the current plugin execution is done. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N9rb_plugin20PluginProgramContext5pauseEv">
+<span id="_CPPv3N9rb_plugin20PluginProgramContext5pauseEv"></span><span id="_CPPv2N9rb_plugin20PluginProgramContext5pauseEv"></span><span id="rb_plugin::PluginProgramContext::pause"></span><span class="target" id="classrb__plugin_1_1PluginProgramContext_1a7464b6709560f060f41ec93855730f31"></span><span class="n"><span class="pre">json</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">pause</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N9rb_plugin20PluginProgramContext5pauseEv" title="Link to this definition">#</a><br /></dt>
+<dd><p>Requests pause for the current plugin execution. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N9rb_plugin20PluginProgramContext4stopEv">
+<span id="_CPPv3N9rb_plugin20PluginProgramContext4stopEv"></span><span id="_CPPv2N9rb_plugin20PluginProgramContext4stopEv"></span><span id="rb_plugin::PluginProgramContext::stop"></span><span class="target" id="classrb__plugin_1_1PluginProgramContext_1a4e0a803edb7dfdcfc087c45eff5ac800"></span><span class="n"><span class="pre">json</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">stop</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N9rb_plugin20PluginProgramContext4stopEv" title="Link to this definition">#</a><br /></dt>
+<dd><p>Requests stop for the current plugin execution. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N9rb_plugin20PluginProgramContext23query_variable_endpointERKNSt6stringERKNSt6stringERKNSt8optionalINSt6stringEEERKNSt8optionalINSt6stringEEERK4json">
+<span id="_CPPv3N9rb_plugin20PluginProgramContext23query_variable_endpointERKNSt6stringERKNSt6stringERKNSt8optionalINSt6stringEEERKNSt8optionalINSt6stringEEERK4json"></span><span id="_CPPv2N9rb_plugin20PluginProgramContext23query_variable_endpointERKNSt6stringERKNSt6stringERKNSt8optionalINSt6stringEEERKNSt8optionalINSt6stringEEERK4json"></span><span id="rb_plugin::PluginProgramContext::query_variable_endpoint__ssCR.ssCR.std::optional:ss:CR.std::optional:ss:CR.jsonCR"></span><span class="target" id="classrb__plugin_1_1PluginProgramContext_1acc888b53c32140c195603cadb7e0561f"></span><span class="n"><span class="pre">json</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">query_variable_endpoint</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">action</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">name</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">optional</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">robot_model</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">optional</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">plugin_id</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">json</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">value</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="n"><span class="pre">json</span></span><span class="p"><span class="pre">(</span></span><span class="p"><span class="pre">)</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N9rb_plugin20PluginProgramContext23query_variable_endpointERKNSt6stringERKNSt6stringERKNSt8optionalINSt6stringEEERKNSt8optionalINSt6stringEEERK4json" title="Link to this definition">#</a><br /></dt>
+<dd><p>Queries the always-on executor variable endpoint. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N9rb_plugin20PluginProgramContext12get_variableERKNSt6stringERKNSt8optionalINSt6stringEEERKNSt8optionalINSt6stringEEE">
+<span id="_CPPv3N9rb_plugin20PluginProgramContext12get_variableERKNSt6stringERKNSt8optionalINSt6stringEEERKNSt8optionalINSt6stringEEE"></span><span id="_CPPv2N9rb_plugin20PluginProgramContext12get_variableERKNSt6stringERKNSt8optionalINSt6stringEEERKNSt8optionalINSt6stringEEE"></span><span id="rb_plugin::PluginProgramContext::get_variable__ssCR.std::optional:ss:CR.std::optional:ss:CR"></span><span class="target" id="classrb__plugin_1_1PluginProgramContext_1a9d089d1e727d3a13c1c160b009eb17cd"></span><span class="n"><span class="pre">json</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">get_variable</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">name</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">optional</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">robot_model</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">nullopt</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">optional</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">plugin_id</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">nullopt</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N9rb_plugin20PluginProgramContext12get_variableERKNSt6stringERKNSt8optionalINSt6stringEEERKNSt8optionalINSt6stringEEE" title="Link to this definition">#</a><br /></dt>
+<dd><p>Gets a program variable. </p>
+<p>During execute handling, unqualified calls use the current control topic. Outside execute handling, or when robot/plugin is specified, the always-on executor variable endpoint is used. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N9rb_plugin20PluginProgramContext12set_variableERKNSt6stringERK4json">
+<span id="_CPPv3N9rb_plugin20PluginProgramContext12set_variableERKNSt6stringERK4json"></span><span id="_CPPv2N9rb_plugin20PluginProgramContext12set_variableERKNSt6stringERK4json"></span><span id="rb_plugin::PluginProgramContext::set_variable__ssCR.jsonCR"></span><span class="target" id="classrb__plugin_1_1PluginProgramContext_1afba621e7732ea9c2097ed600fa8ca062"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">set_variable</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">name</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">json</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">value</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N9rb_plugin20PluginProgramContext12set_variableERKNSt6stringERK4json" title="Link to this definition">#</a><br /></dt>
+<dd><p>Sets a program variable for this plugin. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N9rb_plugin20PluginProgramContext10check_stopERKNSt8optionalINSt6stringEEE">
+<span id="_CPPv3N9rb_plugin20PluginProgramContext10check_stopERKNSt8optionalINSt6stringEEE"></span><span id="_CPPv2N9rb_plugin20PluginProgramContext10check_stopERKNSt8optionalINSt6stringEEE"></span><span id="rb_plugin::PluginProgramContext::check_stop__std::optional:ss:CR"></span><span class="target" id="classrb__plugin_1_1PluginProgramContext_1a4598df42d7339f4d1a22a74a4b909e48"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">check_stop</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">optional</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">robot_model</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">nullopt</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N9rb_plugin20PluginProgramContext10check_stopERKNSt8optionalINSt6stringEEE" title="Link to this definition">#</a><br /></dt>
+<dd><p>Blocks while paused and throws <a class="reference internal" href="#structrb__plugin_1_1PluginStopped"><span class="std std-ref">PluginStopped</span></a> if the program stops. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N9rb_plugin20PluginProgramContext5startEv">
+<span id="_CPPv3N9rb_plugin20PluginProgramContext5startEv"></span><span id="_CPPv2N9rb_plugin20PluginProgramContext5startEv"></span><span id="rb_plugin::PluginProgramContext::start"></span><span class="target" id="classrb__plugin_1_1PluginProgramContext_1a8c084a4a8596fa3b3de0193edfb5e2b5"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">start</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N9rb_plugin20PluginProgramContext5startEv" title="Link to this definition">#</a><br /></dt>
+<dd><p>Registers the executor-state subscriber and execute queryable. </p>
+<p>Executor state is also subscribed on the plugin gateway topic <code class="docutils literal notranslate"><span class="pre">/muscat/executor/state</span></code> (JSON), which common uses instead of zenoh when IS_DEV=true. The execute handler must be set before calling this. </p>
+</dd></dl>
+
+</div>
+</dd></dl>
+
+</section>
+<section id="types">
+<h2>Types<a class="headerlink" href="#types" title="Link to this heading">#</a></h2>
+<dl class="cpp class">
+<dt class="sig sig-object cpp" id="_CPPv4N9rb_plugin12SubscriptionE">
+<span id="_CPPv3N9rb_plugin12SubscriptionE"></span><span id="_CPPv2N9rb_plugin12SubscriptionE"></span><span id="rb_plugin::Subscription"></span><span class="target" id="classrb__plugin_1_1Subscription"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">Subscription</span></span></span><a class="headerlink" href="#_CPPv4N9rb_plugin12SubscriptionE" title="Link to this definition">#</a><br /></dt>
+<dd><p>Handle returned by subscribe(). </p>
+<p>Copyable value type around a globally unique token. This is not RAII: destroying it does not unsubscribe. Pass it to RBPluginCall::unsubscribe(topic, sub) to remove the subscription.</p>
+<p>This replaces the plugin.py pattern of passing the callback function back to unsubscribe. The token is meaningful only for the <a class="reference internal" href="#classrb__plugin_1_1RBPluginCall"><span class="std std-ref">RBPluginCall</span></a> instance that created it; token() is exposed for bindings. </p>
+</dd></dl>
+
+<dl class="cpp class">
+<dt class="sig sig-object cpp" id="_CPPv4N9rb_plugin12PluginRouterE">
+<span id="_CPPv3N9rb_plugin12PluginRouterE"></span><span id="_CPPv2N9rb_plugin12PluginRouterE"></span><span id="rb_plugin::PluginRouter"></span><span class="target" id="classrb__plugin_1_1PluginRouter"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">PluginRouter</span></span></span><a class="headerlink" href="#_CPPv4N9rb_plugin12PluginRouterE" title="Link to this definition">#</a><br /></dt>
+<dd><p>One-to-one C++ core equivalent of plugin.py::PluginRouter. </p>
+<p><a class="reference internal" href="#classrb__plugin_1_1RBPluginCall"><span class="std std-ref">RBPluginCall</span></a> adds the plugin_id prefix, so this class only deals with relative paths/topics. The public API intentionally matches plugin.py: <a class="reference internal" href="#classrb__plugin_1_1PluginRouter_1a219b9533bab7764394b43f8e7b880684"><span class="std std-ref">on()</span></a>, <a class="reference internal" href="#classrb__plugin_1_1PluginRouter_1a15938f2eccf1fb462d166a710f33ecbc"><span class="std std-ref">subscribe()</span></a>, and <a class="reference internal" href="#classrb__plugin_1_1PluginRouter_1a005cf0a8cb2a707dc9b64e0522770a08"><span class="std std-ref">emit()</span></a>. </p>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-types">Public Types</p>
+<dl class="cpp type">
+<dt class="sig sig-object cpp" id="_CPPv4N9rb_plugin12PluginRouter12RouteHandlerE">
+<span id="_CPPv3N9rb_plugin12PluginRouter12RouteHandlerE"></span><span id="_CPPv2N9rb_plugin12PluginRouter12RouteHandlerE"></span><span class="target" id="classrb__plugin_1_1PluginRouter_1a87688b09b1604aacf852c017c910779b"></span><span class="k"><span class="pre">using</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">RouteHandler</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">function</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">nlohmann</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">json</span></span><span class="p"><span class="pre">(</span></span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">nlohmann</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">json</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n"><span class="pre">payload</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">nlohmann</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">json</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n"><span class="pre">meta</span></span><span class="p"><span class="pre">)</span></span><span class="p"><span class="pre">&gt;</span></span><a class="headerlink" href="#_CPPv4N9rb_plugin12PluginRouter12RouteHandlerE" title="Link to this definition">#</a><br /></dt>
+<dd><p>Route handler. </p>
+<p>(payload, meta) -&gt; reply. Called only after the transport gate passes. Throw <a class="reference internal" href="#classrb__plugin_1_1PluginRouteError"><span class="std std-ref">PluginRouteError</span></a> to choose the external response status.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Param payload<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Request payload. </p>
+</dd>
+<dt class="field-even">Param meta<span class="colon">:</span></dt>
+<dd class="field-even"><p>Request metadata, including transport and principal when supplied by the gateway.</p>
+</dd>
+<dt class="field-odd">Return<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Reply payload. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp type">
+<dt class="sig sig-object cpp" id="_CPPv4N9rb_plugin12PluginRouter12EventHandlerE">
+<span id="_CPPv3N9rb_plugin12PluginRouter12EventHandlerE"></span><span id="_CPPv2N9rb_plugin12PluginRouter12EventHandlerE"></span><span class="target" id="classrb__plugin_1_1PluginRouter_1a33b9a4a33eafc56f5ddc2dea2a842ee9"></span><span class="k"><span class="pre">using</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">EventHandler</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">function</span></span><span class="p"><span class="pre">&lt;</span></span><span class="kt"><span class="pre">void</span></span><span class="p"><span class="pre">(</span></span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">nlohmann</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">json</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n"><span class="pre">payload</span></span><span class="p"><span class="pre">)</span></span><span class="p"><span class="pre">&gt;</span></span><a class="headerlink" href="#_CPPv4N9rb_plugin12PluginRouter12EventHandlerE" title="Link to this definition">#</a><br /></dt>
+<dd><p>Event handler. </p>
+<p>Receives only payload. Called only after the transport gate passes.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Param payload<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Event payload. </p>
+</dd>
+</dl>
+</dd></dl>
+
+</div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-functions">Public Functions</p>
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N9rb_plugin12PluginRouter2onERKNSt6stringE12RouteHandlerRKNSt8optionalINSt6vectorINSt6stringEEEEE">
+<span id="_CPPv3N9rb_plugin12PluginRouter2onERKNSt6stringE12RouteHandlerRKNSt8optionalINSt6vectorINSt6stringEEEEE"></span><span id="_CPPv2N9rb_plugin12PluginRouter2onERKNSt6stringE12RouteHandlerRKNSt8optionalINSt6vectorINSt6stringEEEEE"></span><span id="rb_plugin::PluginRouter::on__ssCR.RouteHandler.std::optional:std::vector:ss::CR"></span><span class="target" id="classrb__plugin_1_1PluginRouter_1a219b9533bab7764394b43f8e7b880684"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">on</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">path</span></span>, <a class="reference internal" href="#_CPPv4N9rb_plugin12PluginRouter12RouteHandlerE" title="rb_plugin::PluginRouter::RouteHandler"><span class="n"><span class="pre">RouteHandler</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">handler</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">optional</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">vector</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="p"><span class="pre">&gt;</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">explicit_routes</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">nullopt</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N9rb_plugin12PluginRouter2onERKNSt6stringE12RouteHandlerRKNSt8optionalINSt6vectorINSt6stringEEEEE" title="Link to this definition">#</a><br /></dt>
+<dd><p>plugin.py::PluginRouter.on. </p>
+<p>Strips “/” from <code class="docutils literal notranslate"><span class="pre">path</span></code>, checks duplicates and <code class="docutils literal notranslate"><span class="pre">explicit_routes</span></code>, then registers <code class="docutils literal notranslate"><span class="pre">{plugin_id}/{path}</span></code> as a queryable. Empty/duplicate paths and unknown transports raise std::invalid_argument (ValueError in the binding).</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>path</strong> – Route path relative to the plugin id. </p></li>
+<li><p><strong>handler</strong> – Handler invoked for accepted calls. </p></li>
+<li><p><strong>explicit_routes</strong> – Optional list of allowed transports: <code class="docutils literal notranslate"><span class="pre">api</span></code>, <code class="docutils literal notranslate"><span class="pre">socket</span></code>, <code class="docutils literal notranslate"><span class="pre">tcp</span></code>, <code class="docutils literal notranslate"><span class="pre">mqtt</span></code>, or <code class="docutils literal notranslate"><span class="pre">webrtc</span></code>.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Throws<span class="colon">:</span></dt>
+<dd class="field-even"><p><span><span class="cpp-expr sig sig-inline cpp"><span class="n">std</span><span class="p">::</span><span class="n">invalid_argument</span></span></span> – If <code class="docutils literal notranslate"><span class="pre">path</span></code> is empty, duplicated, or an unknown transport is listed. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N9rb_plugin12PluginRouter9subscribeERKNSt6stringE12EventHandlerRKNSt8optionalINSt6vectorINSt6stringEEEEE">
+<span id="_CPPv3N9rb_plugin12PluginRouter9subscribeERKNSt6stringE12EventHandlerRKNSt8optionalINSt6vectorINSt6stringEEEEE"></span><span id="_CPPv2N9rb_plugin12PluginRouter9subscribeERKNSt6stringE12EventHandlerRKNSt8optionalINSt6vectorINSt6stringEEEEE"></span><span id="rb_plugin::PluginRouter::subscribe__ssCR.EventHandler.std::optional:std::vector:ss::CR"></span><span class="target" id="classrb__plugin_1_1PluginRouter_1a15938f2eccf1fb462d166a710f33ecbc"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">subscribe</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">topic</span></span>, <a class="reference internal" href="#_CPPv4N9rb_plugin12PluginRouter12EventHandlerE" title="rb_plugin::PluginRouter::EventHandler"><span class="n"><span class="pre">EventHandler</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">handler</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">optional</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">vector</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="p"><span class="pre">&gt;</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">explicit_events</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">nullopt</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N9rb_plugin12PluginRouter9subscribeERKNSt6stringE12EventHandlerRKNSt8optionalINSt6vectorINSt6stringEEEEE" title="Link to this definition">#</a><br /></dt>
+<dd><p>plugin.py::PluginRouter.subscribe. </p>
+<p>Subscribes to the <code class="docutils literal notranslate"><span class="pre">{plugin_id}/{topic}</span></code> room. Strips “/” from <code class="docutils literal notranslate"><span class="pre">topic</span></code> and checks duplicates plus <code class="docutils literal notranslate"><span class="pre">explicit_events</span></code>.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>topic</strong> – Event topic relative to the plugin id. </p></li>
+<li><p><strong>handler</strong> – Handler invoked for accepted events. </p></li>
+<li><p><strong>explicit_events</strong> – Optional list of allowed transports: <code class="docutils literal notranslate"><span class="pre">api</span></code>, <code class="docutils literal notranslate"><span class="pre">socket</span></code>, <code class="docutils literal notranslate"><span class="pre">tcp</span></code>, <code class="docutils literal notranslate"><span class="pre">mqtt</span></code>, or <code class="docutils literal notranslate"><span class="pre">webrtc</span></code>.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Throws<span class="colon">:</span></dt>
+<dd class="field-even"><p><span><span class="cpp-expr sig sig-inline cpp"><span class="n">std</span><span class="p">::</span><span class="n">invalid_argument</span></span></span> – If <code class="docutils literal notranslate"><span class="pre">topic</span></code> is empty, duplicated, or an unknown transport is listed. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N9rb_plugin12PluginRouter4emitERKNSt6stringERKN8nlohmann4jsonE">
+<span id="_CPPv3N9rb_plugin12PluginRouter4emitERKNSt6stringERKN8nlohmann4jsonE"></span><span id="_CPPv2N9rb_plugin12PluginRouter4emitERKNSt6stringERKN8nlohmann4jsonE"></span><span id="rb_plugin::PluginRouter::emit__ssCR.nlohmann::jsonCR"></span><span class="target" id="classrb__plugin_1_1PluginRouter_1a005cf0a8cb2a707dc9b64e0522770a08"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">emit</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">topic</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">nlohmann</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">json</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">payload</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N9rb_plugin12PluginRouter4emitERKNSt6stringERKN8nlohmann4jsonE" title="Link to this definition">#</a><br /></dt>
+<dd><p>plugin.py::PluginRouter.emit. </p>
+<p>Publishes through <code class="docutils literal notranslate"><span class="pre">__muscat__/emit</span></code>. External clients subscribe to <code class="docutils literal notranslate"><span class="pre">common/plugin/{id}/{topic}</span></code>. Like publish/call, payload is always explicit; pass <code class="docutils literal notranslate"><span class="pre">nlohmann::json(nullptr)</span></code> when there is no payload.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>topic</strong> – Event topic relative to the plugin id. </p></li>
+<li><p><strong>payload</strong> – Event payload. </p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+</div>
+</dd></dl>
+
+</section>
+<section id="exceptions">
+<h2>Exceptions<a class="headerlink" href="#exceptions" title="Link to this heading">#</a></h2>
+<dl class="cpp class">
+<dt class="sig sig-object cpp" id="_CPPv4N9rb_plugin20RBPluginGatewayErrorE">
+<span id="_CPPv3N9rb_plugin20RBPluginGatewayErrorE"></span><span id="_CPPv2N9rb_plugin20RBPluginGatewayErrorE"></span><span id="rb_plugin::RBPluginGatewayError"></span><span class="target" id="classrb__plugin_1_1RBPluginGatewayError"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">RBPluginGatewayError</span></span></span><span class="w"> </span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="k"><span class="pre">public</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">runtime_error</span></span><a class="headerlink" href="#_CPPv4N9rb_plugin20RBPluginGatewayErrorE" title="Link to this definition">#</a><br /></dt>
+<dd><p>plugin.py::RBPluginGatewayError. </p>
+<p>Thrown when a plugin gateway call or emit operation fails. </p>
+</dd></dl>
+
+<dl class="cpp class">
+<dt class="sig sig-object cpp" id="_CPPv4N9rb_plugin16PluginRouteErrorE">
+<span id="_CPPv3N9rb_plugin16PluginRouteErrorE"></span><span id="_CPPv2N9rb_plugin16PluginRouteErrorE"></span><span id="rb_plugin::PluginRouteError"></span><span class="target" id="classrb__plugin_1_1PluginRouteError"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">PluginRouteError</span></span></span><span class="w"> </span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="k"><span class="pre">public</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">runtime_error</span></span><a class="headerlink" href="#_CPPv4N9rb_plugin16PluginRouteErrorE" title="Link to this definition">#</a><br /></dt>
+<dd><p>plugin.py::PluginRouteError. </p>
+<p>Throw this from a serve handler to choose the external response status code and message. </p>
+</dd></dl>
+
+<dl class="cpp struct">
+<dt class="sig sig-object cpp" id="_CPPv4N9rb_plugin13PluginStoppedE">
+<span id="_CPPv3N9rb_plugin13PluginStoppedE"></span><span id="_CPPv2N9rb_plugin13PluginStoppedE"></span><span id="rb_plugin::PluginStopped"></span><span class="target" id="structrb__plugin_1_1PluginStopped"></span><span class="k"><span class="pre">struct</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">PluginStopped</span></span></span><span class="w"> </span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="k"><span class="pre">public</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">runtime_error</span></span><a class="headerlink" href="#_CPPv4N9rb_plugin13PluginStoppedE" title="Link to this definition">#</a><br /></dt>
+<dd><p>Thrown by check_stop() when the current program is stopped. </p>
+<p>The Python wrapper translates this to asyncio.CancelledError. </p>
+</dd></dl>
+
+</section>
+</section>
+
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="cpp.program.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Program</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="cpp.types.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Argument Types</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+<div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> On this page
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#sdk">SDK</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N9rb_plugin12RBPluginCallE"><code class="docutils literal notranslate"><span class="pre">rb_plugin::RBPluginCall</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N9rb_plugin12RBPluginCall11SubCallbackE"><code class="docutils literal notranslate"><span class="pre">SubCallback</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N9rb_plugin12RBPluginCall12ServeHandlerE"><code class="docutils literal notranslate"><span class="pre">ServeHandler</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK9rb_plugin12RBPluginCall8data_dirEv"><code class="docutils literal notranslate"><span class="pre">data_dir()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK9rb_plugin12RBPluginCall6scopedERKNSt6stringE"><code class="docutils literal notranslate"><span class="pre">scoped()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK9rb_plugin12RBPluginCall9connectedEv"><code class="docutils literal notranslate"><span class="pre">connected()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N9rb_plugin12RBPluginCall7publishERKNSt6stringERKN8nlohmann4jsonE"><code class="docutils literal notranslate"><span class="pre">publish()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N9rb_plugin12RBPluginCall9subscribeERKNSt6stringE11SubCallback"><code class="docutils literal notranslate"><span class="pre">subscribe()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N9rb_plugin12RBPluginCall11unsubscribeERKNSt8optionalINSt6stringEEERK12Subscription"><code class="docutils literal notranslate"><span class="pre">unsubscribe()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N9rb_plugin12RBPluginCall17unsubscribe_topicERKNSt6stringE"><code class="docutils literal notranslate"><span class="pre">unsubscribe_topic()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N9rb_plugin12RBPluginCall5serveERKNSt6stringE12ServeHandler"><code class="docutils literal notranslate"><span class="pre">serve()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N9rb_plugin12RBPluginCall7unserveERKNSt8optionalINSt6stringEEE"><code class="docutils literal notranslate"><span class="pre">unserve()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N9rb_plugin12RBPluginCall19undeclare_queryableERKNSt8optionalINSt6stringEEE"><code class="docutils literal notranslate"><span class="pre">undeclare_queryable()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N9rb_plugin12RBPluginCall4callERKNSt6stringERKN8nlohmann4jsonEd"><code class="docutils literal notranslate"><span class="pre">call()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N9rb_plugin12RBPluginCall6routerEv"><code class="docutils literal notranslate"><span class="pre">router()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK9rb_plugin12RBPluginCall10router_ptrEv"><code class="docutils literal notranslate"><span class="pre">router_ptr()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N9rb_plugin12RBPluginCall17resolve_plugin_idERKNSt8optionalINSt6stringEEE"><code class="docutils literal notranslate"><span class="pre">resolve_plugin_id()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N9rb_plugin12RBPluginCall12get_instanceERKNSt6stringE"><code class="docutils literal notranslate"><span class="pre">get_instance()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N9rb_plugin12RBPluginCall12shutdown_allEv"><code class="docutils literal notranslate"><span class="pre">shutdown_all()</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N9rb_plugin20PluginProgramContextE"><code class="docutils literal notranslate"><span class="pre">rb_plugin::PluginProgramContext</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N9rb_plugin20PluginProgramContext14BlockingRunnerE"><code class="docutils literal notranslate"><span class="pre">BlockingRunner</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N9rb_plugin20PluginProgramContext19set_execute_handlerE14ExecuteHandler"><code class="docutils literal notranslate"><span class="pre">set_execute_handler()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N9rb_plugin20PluginProgramContext24set_state_change_handlerE18StateChangeHandler"><code class="docutils literal notranslate"><span class="pre">set_state_change_handler()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N9rb_plugin20PluginProgramContext19set_blocking_runnerE14BlockingRunner"><code class="docutils literal notranslate"><span class="pre">set_blocking_runner()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N9rb_plugin20PluginProgramContext8shutdownEv"><code class="docutils literal notranslate"><span class="pre">shutdown()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK9rb_plugin20PluginProgramContext8stoppingEv"><code class="docutils literal notranslate"><span class="pre">stopping()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N9rb_plugin20PluginProgramContext12send_controlERKNSt6stringERK4json"><code class="docutils literal notranslate"><span class="pre">send_control()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N9rb_plugin20PluginProgramContext4doneEv"><code class="docutils literal notranslate"><span class="pre">done()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N9rb_plugin20PluginProgramContext5pauseEv"><code class="docutils literal notranslate"><span class="pre">pause()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N9rb_plugin20PluginProgramContext4stopEv"><code class="docutils literal notranslate"><span class="pre">stop()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N9rb_plugin20PluginProgramContext23query_variable_endpointERKNSt6stringERKNSt6stringERKNSt8optionalINSt6stringEEERKNSt8optionalINSt6stringEEERK4json"><code class="docutils literal notranslate"><span class="pre">query_variable_endpoint()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N9rb_plugin20PluginProgramContext12get_variableERKNSt6stringERKNSt8optionalINSt6stringEEERKNSt8optionalINSt6stringEEE"><code class="docutils literal notranslate"><span class="pre">get_variable()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N9rb_plugin20PluginProgramContext12set_variableERKNSt6stringERK4json"><code class="docutils literal notranslate"><span class="pre">set_variable()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N9rb_plugin20PluginProgramContext10check_stopERKNSt8optionalINSt6stringEEE"><code class="docutils literal notranslate"><span class="pre">check_stop()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N9rb_plugin20PluginProgramContext5startEv"><code class="docutils literal notranslate"><span class="pre">start()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#types">Types</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N9rb_plugin12SubscriptionE"><code class="docutils literal notranslate"><span class="pre">rb_plugin::Subscription</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N9rb_plugin12PluginRouterE"><code class="docutils literal notranslate"><span class="pre">rb_plugin::PluginRouter</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N9rb_plugin12PluginRouter12RouteHandlerE"><code class="docutils literal notranslate"><span class="pre">RouteHandler</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N9rb_plugin12PluginRouter12EventHandlerE"><code class="docutils literal notranslate"><span class="pre">EventHandler</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N9rb_plugin12PluginRouter2onERKNSt6stringE12RouteHandlerRKNSt8optionalINSt6vectorINSt6stringEEEEE"><code class="docutils literal notranslate"><span class="pre">on()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N9rb_plugin12PluginRouter9subscribeERKNSt6stringE12EventHandlerRKNSt8optionalINSt6vectorINSt6stringEEEEE"><code class="docutils literal notranslate"><span class="pre">subscribe()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N9rb_plugin12PluginRouter4emitERKNSt6stringERKN8nlohmann4jsonE"><code class="docutils literal notranslate"><span class="pre">emit()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exceptions">Exceptions</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N9rb_plugin20RBPluginGatewayErrorE"><code class="docutils literal notranslate"><span class="pre">rb_plugin::RBPluginGatewayError</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N9rb_plugin16PluginRouteErrorE"><code class="docutils literal notranslate"><span class="pre">rb_plugin::PluginRouteError</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N9rb_plugin13PluginStoppedE"><code class="docutils literal notranslate"><span class="pre">rb_plugin::PluginStopped</span></code></a></li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+  <div class="sidebar-secondary-item">
+
+  <div class="tocsection sourcelink">
+    <a href="../_sources/api/cpp.plugin.rst.txt">
+      <i class="fa-solid fa-file-lines"></i> Show Source
+    </a>
+  </div>
+</div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2026, Rainbow Robotics.
+      <br/>
+    
+  </p>
+</div>
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
+    <br/>
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+<p class="theme-version">
+  <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.21.0.
+</p></div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

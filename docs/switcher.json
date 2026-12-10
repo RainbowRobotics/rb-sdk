@@ -1,0 +1,38 @@
+[
+  {
+    "name": "0.12.7 (stable)",
+    "version": "0.12.7",
+    "url": "https://rainbowrobotics.github.io/rb-sdk/docs/latest/",
+    "preferred": true
+  },
+  {
+    "name": "0.12.6",
+    "version": "0.12.6",
+    "url": "https://rainbowrobotics.github.io/rb-sdk/docs/0.12.6/"
+  },
+  {
+    "name": "0.12.5",
+    "version": "0.12.5",
+    "url": "https://rainbowrobotics.github.io/rb-sdk/docs/0.12.5/"
+  },
+  {
+    "name": "0.12.4",
+    "version": "0.12.4",
+    "url": "https://rainbowrobotics.github.io/rb-sdk/docs/0.12.4/"
+  },
+  {
+    "name": "0.12.3",
+    "version": "0.12.3",
+    "url": "https://rainbowrobotics.github.io/rb-sdk/docs/0.12.3/"
+  },
+  {
+    "name": "dev (0.11.8.dev1)",
+    "version": "0.11.8.dev1",
+    "url": "https://rainbowrobotics.github.io/rb-sdk/docs/dev/"
+  },
+  {
+    "name": "0.1.4.dev1",
+    "version": "0.1.4.dev1",
+    "url": "https://rainbowrobotics.github.io/rb-sdk/docs/0.1.4.dev1/"
+  }
+]

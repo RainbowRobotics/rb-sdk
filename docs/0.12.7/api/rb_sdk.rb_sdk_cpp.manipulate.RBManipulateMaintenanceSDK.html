@@ -1,0 +1,1527 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>sdk.maintenance &#8212; rb-sdk 0.12.7 documentation</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../_static/styles/theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../_static/scripts/fontawesome.js?digest=cb8930eaaf36d9849b67"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67" />
+
+    <script src="../_static/documentation_options.js?v=aa45213c"></script>
+    <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'api/rb_sdk.rb_sdk_cpp.manipulate.RBManipulateMaintenanceSDK';</script>
+    <script>
+        DOCUMENTATION_OPTIONS.theme_version = '0.21.0';
+        DOCUMENTATION_OPTIONS.theme_switcher_json_url = 'https://rainbowrobotics.github.io/rb-sdk/docs/switcher.json';
+        DOCUMENTATION_OPTIONS.theme_switcher_version_match = '0.12.7';
+        DOCUMENTATION_OPTIONS.show_version_warning_banner =
+            true;
+        </script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="sdk.safety" href="rb_sdk.rb_sdk_cpp.manipulate.RBManipulateSafetySDK.html" />
+    <link rel="prev" title="sdk.service" href="rb_sdk.rb_sdk_cpp.manipulate.RBManipulateServiceSDK.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="0.12.7" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">rb-sdk 0.12.7 documentation</p>
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item current active">
+  <a class="nav-link nav-internal" href="python.html">
+    Python SDK
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="cpp.html">
+    C++ SDK
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="return_types.html">
+    FlatBuffers Types
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+<div class="version-switcher__container dropdown pst-js-only">
+  <button id="pst-version-switcher-button-2"
+    type="button"
+    class="version-switcher__button btn btn-sm dropdown-toggle"
+    data-bs-toggle="dropdown"
+    aria-haspopup="listbox"
+    aria-controls="pst-version-switcher-list-2"
+    aria-label="Version switcher list"
+  >
+    Choose version  <!-- this text may get changed later by javascript -->
+    <span class="caret"></span>
+  </button>
+  <div id="pst-version-switcher-list-2"
+    class="version-switcher__menu dropdown-menu list-group-flush py-0"
+    role="listbox" aria-labelledby="pst-version-switcher-button-2">
+    <!-- dropdown will be populated by javascript on page load -->
+  </div>
+</div></div>
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/RainbowRobotics/rb-sdk" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://pypi.org/project/rainbow-rb-sdk/" title="PyPI" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-python fa-lg" aria-hidden="true"></i><span class="visually-hidden">PyPI</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item current active">
+  <a class="nav-link nav-internal" href="python.html">
+    Python SDK
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="cpp.html">
+    C++ SDK
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="return_types.html">
+    FlatBuffers Types
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+<div class="version-switcher__container dropdown pst-js-only">
+  <button id="pst-version-switcher-button-3"
+    type="button"
+    class="version-switcher__button btn btn-sm dropdown-toggle"
+    data-bs-toggle="dropdown"
+    aria-haspopup="listbox"
+    aria-controls="pst-version-switcher-list-3"
+    aria-label="Version switcher list"
+  >
+    Choose version  <!-- this text may get changed later by javascript -->
+    <span class="caret"></span>
+  </button>
+  <div id="pst-version-switcher-list-3"
+    class="version-switcher__menu dropdown-menu list-group-flush py-0"
+    role="listbox" aria-labelledby="pst-version-switcher-button-3">
+    <!-- dropdown will be populated by javascript on page load -->
+  </div>
+</div></div>
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/RainbowRobotics/rb-sdk" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://pypi.org/project/rainbow-rb-sdk/" title="PyPI" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-python fa-lg" aria-hidden="true"></i><span class="visually-hidden">PyPI</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item pst-sidebar-collapse"><button id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
+  <svg class="pst-icon" role="img" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+    <path fill="currentColor" d="M3 15.5C2.36232 15.5 1.74874 15.2564 1.28478 14.8189C0.820828 14.3815 0.541576 13.7832 0.504167 13.1467L0.5 13L0.5 3C0.499965 2.36232 0.743605 1.74874 1.18107 1.28478C1.61854 0.820828 2.21676 0.541576 2.85333 0.504167L3 0.5L13 0.5C13.6377 0.499965 14.2513 0.743605 14.7152 1.18107C15.1792 1.61854 15.4584 2.21676 15.4958 2.85333L15.5 3L15.5 13C15.5 13.6377 15.2564 14.2513 14.8189 14.7152C14.3815 15.1792 13.7832 15.4584 13.1467 15.4958L13 15.5L3 15.5ZM3 13.8333L10.5 13.8333L10.5 2.16667L3 2.16667C2.79589 2.16669 2.59889 2.24163 2.44636 2.37726C2.29383 2.5129 2.19638 2.69979 2.1725 2.9025L2.16667 3L2.16667 13C2.16669 13.2041 2.24163 13.4011 2.37726 13.5536C2.5129 13.7062 2.69979 13.8036 2.9025 13.8275L3 13.8333ZM6.65583 10.325L6.5775 10.2558L4.91083 8.58917C4.76735 8.44567 4.68116 8.25476 4.66843 8.05223C4.65569 7.84971 4.71729 7.6495 4.84167 7.48917L4.91083 7.41083L6.5775 5.74417C6.72747 5.59471 6.9287 5.50794 7.14032 5.50148C7.35194 5.49502 7.55809 5.56935 7.7169 5.70937C7.8757 5.8494 7.97525 6.04463 7.99533 6.25539C8.01541 6.46616 7.95451 6.67667 7.825 6.84417L7.75583 6.9225L6.67917 8L7.75583 9.0775C7.89931 9.22099 7.98551 9.41191 7.99824 9.61443C8.01097 9.81695 7.94938 10.0172 7.825 10.1775L7.75583 10.2558C7.61234 10.3993 7.42142 10.4855 7.2189 10.4982C7.01638 10.511 6.81617 10.4494 6.65583 10.325Z"/>
+  </svg>
+  <span class="pst-collapse-sidebar-label">Collapse Sidebar</span>
+  <span class="pst-expand-sidebar-label">Expand Sidebar</span>
+</button></div>
+        <div class="sidebar-primary-item">
+
+<nav class="bd-docs-nav bd-links"
+     aria-label="Section Navigation">
+  <p class="bd-links__title" role="heading" aria-level="1">Section Navigation</p>
+  <div class="bd-toc-item navbar-nav"><ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.base.html">Base</a></li>
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.manipulate.html">Manipulate</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.manipulate.RBManipulateStateSDK.html">sdk.state</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.manipulate.RBManipulateProgramSDK.html">sdk.program</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.manipulate.RBManipulateMoveSDK.html">sdk.move</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.manipulate.RBManipulateConfigSDK.html">sdk.config</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.manipulate.RBManipulateIOSDK.html">sdk.io</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.manipulate.RBManipulateGetDataSDK.html">sdk.get_data</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.manipulate.RBManipulatePointSDK.html">sdk.point</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.manipulate.RBManipulateServiceSDK.html">sdk.service</a></li>
+<li class="toctree-l2 current active"><a class="current reference internal" href="#">sdk.maintenance</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.manipulate.RBManipulateSafetySDK.html">sdk.safety</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.manipulate.RBManipulateFlangeSDK.html">sdk.flange</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.manipulate.RBManipulateVisionSDK.html">sdk.vision</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.manipulate.types.html">Types</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.amr.html">AMR</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.amr.RBAmrAccessorySDK.html">sdk.accessory</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.amr.RBAmrCapabilitySDK.html">sdk.capability</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.amr.RBAmrControlSDK.html">sdk.control</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.amr.RBAmrFileSDK.html">sdk.file</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.amr.RBAmrLocalizationSDK.html">sdk.localization</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.amr.RBAmrMapSDK.html">sdk.map</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.amr.RBAmrMoveSDK.html">sdk.move</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.amr.RBAmrProgramSDK.html">sdk.program</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.amr.RBAmrSensorSDK.html">sdk.sensor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.amr.RBAmrSettingSDK.html">sdk.setting</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.amr.RBAmrStatusSDK.html">sdk.status</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.rby1.html">RBY1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.program.html">Program</a></li>
+<li class="toctree-l1"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.plugin_program_context.html">Plugin Program Context</a></li>
+<li class="toctree-l1"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.plugin_call.html">Plugin Call</a></li>
+<li class="toctree-l1"><a class="reference internal" href="rb_sdk.rb_sdk_cpp.exceptions.html">Exceptions</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Other Python modules</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="rb_sdk.amr_sdk.html">rb_sdk.amr_sdk package</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="rb_sdk.amr_sdk.schema.html">rb_sdk.amr_sdk.schema package</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1"><a class="reference internal" href="rb_sdk.base_sdk.html">rb_sdk.base_sdk package</a></li>
+<li class="toctree-l1"><a class="reference internal" href="rb_sdk.schema.html">rb_sdk.schema package</a></li>
+</ul>
+</div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-home"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="python.html" class="nav-link">Python SDK</a></li>
+    
+    
+    <li class="breadcrumb-item"><a href="rb_sdk.rb_sdk_cpp.manipulate.html" class="nav-link">Manipulate</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">sdk.maintenance</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section id="sdk-maintenance">
+<h1>sdk.maintenance<a class="headerlink" href="#sdk-maintenance" title="Link to this heading">#</a></h1>
+<p><code class="docutils literal notranslate"><span class="pre">sdk.maintenance</span></code> of <code class="xref py py-class docutils literal notranslate"><span class="pre">RBManipulateSDK</span></code> (<a class="reference internal" href="rb_sdk.rb_sdk_cpp.manipulate.html"><span class="doc">Manipulate</span></a>).</p>
+<dl class="py class">
+<dt class="sig sig-object py" id="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">rb_sdk.rb_sdk_cpp.</span></span><span class="sig-name descname"><span class="pre">RBManipulateMaintenanceSDK</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <a class="reference internal" href="rb_sdk.rb_sdk_cpp.base.html#rb_sdk.rb_sdk_cpp.RBBaseSDK" title="rb_sdk.rb_sdk_cpp.RBBaseSDK"><code class="xref py py-class docutils literal notranslate"><span class="pre">RBBaseSDK</span></code></a></p>
+<p>Also has every function of <a class="reference internal" href="rb_sdk.rb_sdk_cpp.base.html#rb_sdk.rb_sdk_cpp.RBBaseSDK" title="rb_sdk.rb_sdk_cpp.RBBaseSDK"><code class="xref py py-class docutils literal notranslate"><span class="pre">RBBaseSDK</span></code></a> (<code class="docutils literal notranslate"><span class="pre">connect()</span></code>, <code class="docutils literal notranslate"><span class="pre">log()</span></code>, …).</p>
+<p class="rubric">Functions</p>
+<div class="pst-scrollable-table-container"><table class="autosummary longtable table">
+<tbody>
+<tr class="row-odd"><td><p><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_force_eater_on" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_force_eater_on"><code class="xref py py-obj docutils literal notranslate"><span class="pre">call_force_eater_on</span></code></a></p></td>
+<td><p>Requests the cobot to force the bleeder on for a given duration.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_joint_bno_change" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_joint_bno_change"><code class="xref py py-obj docutils literal notranslate"><span class="pre">call_joint_bno_change</span></code></a></p></td>
+<td><p>Requests the cobot to change a joint board's board-number assignment.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_joint_brake" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_joint_brake"><code class="xref py py-obj docutils literal notranslate"><span class="pre">call_joint_brake</span></code></a></p></td>
+<td><p>Requests the cobot to set a joint board's brake state.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_joint_encoder_zero" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_joint_encoder_zero"><code class="xref py py-obj docutils literal notranslate"><span class="pre">call_joint_encoder_zero</span></code></a></p></td>
+<td><p>Requests the cobot to zero a joint board's encoder.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_joint_sensor_reset" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_joint_sensor_reset"><code class="xref py py-obj docutils literal notranslate"><span class="pre">call_joint_sensor_reset</span></code></a></p></td>
+<td><p>Requests the cobot to run a joint board's current-sensor calibration procedure.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_persist_joint_erase" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_persist_joint_erase"><code class="xref py py-obj docutils literal notranslate"><span class="pre">call_persist_joint_erase</span></code></a></p></td>
+<td><p>Erases the cobot's persisted last joint angle DB.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_reboot_pc" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_reboot_pc"><code class="xref py py-obj docutils literal notranslate"><span class="pre">call_reboot_pc</span></code></a></p></td>
+<td><p>Requests the cobot controller PC to reboot.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_send_can" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_send_can"><code class="xref py py-obj docutils literal notranslate"><span class="pre">call_send_can</span></code></a></p></td>
+<td><p>Sends a CAN message from the robot on the specified channel.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_shortcircuit_check" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_shortcircuit_check"><code class="xref py py-obj docutils literal notranslate"><span class="pre">call_shortcircuit_check</span></code></a></p></td>
+<td><p>Requests the cobot to run a short-circuit check.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_can_message_check" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_can_message_check"><code class="xref py py-obj docutils literal notranslate"><span class="pre">pop_can_message_check</span></code></a></p></td>
+<td><p>Requests the cobot to run a CAN message check and log/broadcast the result.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_joint_big_input" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_joint_big_input"><code class="xref py py-obj docutils literal notranslate"><span class="pre">pop_joint_big_input</span></code></a></p></td>
+<td><p>Requests the cobot to log/broadcast a joint board's big-error/input- error pulse thresholds.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_joint_dq_axis" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_joint_dq_axis"><code class="xref py py-obj docutils literal notranslate"><span class="pre">pop_joint_dq_axis</span></code></a></p></td>
+<td><p>Requests the cobot to log/broadcast a joint board's DQ-axis encoder values.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_joint_gain_cur" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_joint_gain_cur"><code class="xref py py-obj docutils literal notranslate"><span class="pre">pop_joint_gain_cur</span></code></a></p></td>
+<td><p>Requests the cobot to log/broadcast a joint board's current-loop gains.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_joint_gain_pos" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_joint_gain_pos"><code class="xref py py-obj docutils literal notranslate"><span class="pre">pop_joint_gain_pos</span></code></a></p></td>
+<td><p>Requests the cobot to log/broadcast a joint board's position-loop gains.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_joint_infos" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_joint_infos"><code class="xref py py-obj docutils literal notranslate"><span class="pre">pop_joint_infos</span></code></a></p></td>
+<td><p>Requests the cobot to log/broadcast a joint board's info.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_joint_jam_over" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_joint_jam_over"><code class="xref py py-obj docutils literal notranslate"><span class="pre">pop_joint_jam_over</span></code></a></p></td>
+<td><p>Requests the cobot to log/broadcast a joint board's jam/overcurrent error thresholds.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pub_send_can" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pub_send_can"><code class="xref py py-obj docutils literal notranslate"><span class="pre">pub_send_can</span></code></a></p></td>
+<td><p>Publishes a CAN message from the robot on the specified channel without waiting for a response.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.set_joint_big_input" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.set_joint_big_input"><code class="xref py py-obj docutils literal notranslate"><span class="pre">set_joint_big_input</span></code></a></p></td>
+<td><p>Requests the cobot to set a joint board's big-error/input-error pulse thresholds.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.set_joint_blind_error" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.set_joint_blind_error"><code class="xref py py-obj docutils literal notranslate"><span class="pre">set_joint_blind_error</span></code></a></p></td>
+<td><p>Requests the cobot to set a joint board's blind mode for big error and input error detection.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.set_joint_gain_cur" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.set_joint_gain_cur"><code class="xref py py-obj docutils literal notranslate"><span class="pre">set_joint_gain_cur</span></code></a></p></td>
+<td><p>Requests the cobot to set a joint board's current-loop gains.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.set_joint_gain_pos" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.set_joint_gain_pos"><code class="xref py py-obj docutils literal notranslate"><span class="pre">set_joint_gain_pos</span></code></a></p></td>
+<td><p>Requests the cobot to set a joint board's position-loop gains.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.set_joint_jam_over" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.set_joint_jam_over"><code class="xref py py-obj docutils literal notranslate"><span class="pre">set_joint_jam_over</span></code></a></p></td>
+<td><p>Requests the cobot to set a joint board's jam/overcurrent error thresholds.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<dl class="py method">
+<dt class="sig sig-object py" id="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_force_eater_on">
+<span class="sig-name descname"><span class="pre">call_force_eater_on</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK"><span class="pre">rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK</span></a></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">robot_model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">time_sec</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Response_FunctionsTD" title="rb_schemas.fbs_types.ipc.Response_FunctionsTD"><span class="pre">rb_schemas.fbs_types.ipc.Response_FunctionsTD</span></a></span></span><a class="headerlink" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_force_eater_on" title="Link to this definition">#</a></dt>
+<dd><p>Requests the cobot to force the bleeder on for a given duration.</p>
+<p>Forces the bleeder (regenerative-energy dissipation circuit) on
+regardless of its normal activation condition. The robot only reports
+success/failure of the request here.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>robot_model</strong> – Name of the robot model.</p></li>
+<li><p><strong>time_sec</strong> – Duration, in seconds, to keep the bleeder forced on.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>IPC::Response_FunctionsT containing only success/failure.</p>
+</dd>
+<dt class="field-odd">Raises<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>std::runtime_error</strong> – If the request fails or the result cannot be
+    retrieved.</p>
+</dd>
+</dl>
+<p class="rubric">Example</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">sdk</span> <span class="o">=</span> <span class="n">RBManipulateSDK</span><span class="p">()</span>
+<span class="n">sdk</span><span class="o">.</span><span class="n">maintenance</span><span class="o">.</span><span class="n">call_force_eater_on</span><span class="p">(</span><span class="n">robot_model</span><span class="o">=</span><span class="s2">&quot;C500920&quot;</span><span class="p">,</span> <span class="n">time_sec</span><span class="o">=</span><span class="mf">0.0</span><span class="p">)</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_joint_bno_change">
+<span class="sig-name descname"><span class="pre">call_joint_bno_change</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK"><span class="pre">rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK</span></a></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">robot_model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">channel_no</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">board_no</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">target_no</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Response_FunctionsTD" title="rb_schemas.fbs_types.ipc.Response_FunctionsTD"><span class="pre">rb_schemas.fbs_types.ipc.Response_FunctionsTD</span></a></span></span><a class="headerlink" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_joint_bno_change" title="Link to this definition">#</a></dt>
+<dd><p>Requests the cobot to change a joint board’s board-number assignment.</p>
+<p>Powers the robot on first if it isn’t already powered.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>robot_model</strong> – Name of the robot model.</p></li>
+<li><p><strong>channel_no</strong> – Channel the joint board is on.</p></li>
+<li><p><strong>board_no</strong> – Current joint board number. A negative value applies to
+every joint board.</p></li>
+<li><p><strong>target_no</strong> – New board number to assign.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>IPC::Response_FunctionsT containing the request result.</p>
+</dd>
+<dt class="field-odd">Raises<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>std::runtime_error</strong> – If the query fails, <code class="docutils literal notranslate"><span class="pre">board_no</span></code> is out of
+    range, or the result cannot be retrieved.</p>
+</dd>
+</dl>
+<p class="rubric">Example</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">sdk</span> <span class="o">=</span> <span class="n">RBManipulateSDK</span><span class="p">()</span>
+<span class="n">sdk</span><span class="o">.</span><span class="n">maintenance</span><span class="o">.</span><span class="n">call_joint_bno_change</span><span class="p">(</span>
+    <span class="n">robot_model</span><span class="o">=</span><span class="s2">&quot;C500920&quot;</span><span class="p">,</span>
+    <span class="n">channel_no</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+    <span class="n">board_no</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+    <span class="n">target_no</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_joint_brake">
+<span class="sig-name descname"><span class="pre">call_joint_brake</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK"><span class="pre">rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK</span></a></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">robot_model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">board_no</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">brake_optioin</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Response_FunctionsTD" title="rb_schemas.fbs_types.ipc.Response_FunctionsTD"><span class="pre">rb_schemas.fbs_types.ipc.Response_FunctionsTD</span></a></span></span><a class="headerlink" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_joint_brake" title="Link to this definition">#</a></dt>
+<dd><p>Requests the cobot to set a joint board’s brake state.</p>
+<p>If <code class="docutils literal notranslate"><span class="pre">brake_optioin</span></code> is 1 (Open, Hard) or 2 (Weak), this powers the
+robot on first if it isn’t already powered.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>robot_model</strong> – Name of the robot model.</p></li>
+<li><p><strong>board_no</strong> – Joint board number to control. A negative value applies
+to every joint board.</p></li>
+<li><p><strong>brake_optioin</strong> – Brake option: 0 (Close), 1 (Open, Hard), 2 (Weak),
+or 3 (Close only). (Parameter name matches the
+underlying wire field’s spelling, including its
+typo.)</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>IPC::Response_FunctionsT containing the request result.</p>
+</dd>
+<dt class="field-odd">Raises<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>std::runtime_error</strong> – If the query fails, <code class="docutils literal notranslate"><span class="pre">board_no</span></code> is out of
+    range, or the result cannot be retrieved.</p>
+</dd>
+</dl>
+<p class="rubric">Example</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">sdk</span> <span class="o">=</span> <span class="n">RBManipulateSDK</span><span class="p">()</span>
+<span class="n">sdk</span><span class="o">.</span><span class="n">maintenance</span><span class="o">.</span><span class="n">call_joint_brake</span><span class="p">(</span><span class="n">robot_model</span><span class="o">=</span><span class="s2">&quot;C500920&quot;</span><span class="p">,</span> <span class="n">board_no</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">brake_optioin</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_joint_encoder_zero">
+<span class="sig-name descname"><span class="pre">call_joint_encoder_zero</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK"><span class="pre">rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK</span></a></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">robot_model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">board_no</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Response_FunctionsTD" title="rb_schemas.fbs_types.ipc.Response_FunctionsTD"><span class="pre">rb_schemas.fbs_types.ipc.Response_FunctionsTD</span></a></span></span><a class="headerlink" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_joint_encoder_zero" title="Link to this definition">#</a></dt>
+<dd><p>Requests the cobot to zero a joint board’s encoder.</p>
+<p>Powers the robot on first if it isn’t already powered.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>robot_model</strong> – Name of the robot model.</p></li>
+<li><p><strong>board_no</strong> – Joint board number to zero. A negative value applies to
+every joint board.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>IPC::Response_FunctionsT containing the request result.</p>
+</dd>
+<dt class="field-odd">Raises<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>std::runtime_error</strong> – If the query fails, <code class="docutils literal notranslate"><span class="pre">board_no</span></code> is out of
+    range, or the result cannot be retrieved.</p>
+</dd>
+</dl>
+<p class="rubric">Example</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">sdk</span> <span class="o">=</span> <span class="n">RBManipulateSDK</span><span class="p">()</span>
+<span class="n">sdk</span><span class="o">.</span><span class="n">maintenance</span><span class="o">.</span><span class="n">call_joint_encoder_zero</span><span class="p">(</span><span class="n">robot_model</span><span class="o">=</span><span class="s2">&quot;C500920&quot;</span><span class="p">,</span> <span class="n">board_no</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_joint_sensor_reset">
+<span class="sig-name descname"><span class="pre">call_joint_sensor_reset</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK"><span class="pre">rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK</span></a></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">robot_model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">board_no</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Response_FunctionsTD" title="rb_schemas.fbs_types.ipc.Response_FunctionsTD"><span class="pre">rb_schemas.fbs_types.ipc.Response_FunctionsTD</span></a></span></span><a class="headerlink" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_joint_sensor_reset" title="Link to this definition">#</a></dt>
+<dd><p>Requests the cobot to run a joint board’s current-sensor calibration
+procedure.</p>
+<p>This is a multi-stage physical calibration, not an instant reset:
+cycles the brake and runs DQ-axis alignment (3 tries), DQ save (2
+tries), and current nulling (2 tries), with real delays between steps.
+Takes on the order of several seconds per joint. Powers the robot on
+first if it isn’t already powered.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>robot_model</strong> – Name of the robot model.</p></li>
+<li><p><strong>board_no</strong> – Joint board number to calibrate. A negative value
+applies to every joint board (multiplying the total
+time).</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>IPC::Response_FunctionsT containing the request result.</p>
+</dd>
+<dt class="field-odd">Raises<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>std::runtime_error</strong> – If the query fails, <code class="docutils literal notranslate"><span class="pre">board_no</span></code> is out of
+    range, or the result cannot be retrieved.</p>
+</dd>
+</dl>
+<p class="rubric">Example</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">sdk</span> <span class="o">=</span> <span class="n">RBManipulateSDK</span><span class="p">()</span>
+<span class="n">sdk</span><span class="o">.</span><span class="n">maintenance</span><span class="o">.</span><span class="n">call_joint_sensor_reset</span><span class="p">(</span><span class="n">robot_model</span><span class="o">=</span><span class="s2">&quot;C500920&quot;</span><span class="p">,</span> <span class="n">board_no</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_persist_joint_erase">
+<span class="sig-name descname"><span class="pre">call_persist_joint_erase</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK"><span class="pre">rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK</span></a></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">robot_model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">target_angle</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">float</span><span class="p"><span class="pre">]</span></span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Response_FunctionsTD" title="rb_schemas.fbs_types.ipc.Response_FunctionsTD"><span class="pre">rb_schemas.fbs_types.ipc.Response_FunctionsTD</span></a></span></span><a class="headerlink" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_persist_joint_erase" title="Link to this definition">#</a></dt>
+<dd><p>Erases the cobot’s persisted last joint angle DB.</p>
+<p>Clears the joint angles the robot has stored as its last known
+position for all joints at once, and resets the stored entries to
+<code class="docutils literal notranslate"><span class="pre">target_angle.</span></code></p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>robot_model</strong> – Name of the robot model.</p></li>
+<li><p><strong>target_angle</strong> – Joint angles, in degrees, to store in place of the
+erased values. One value per joint, covering every
+joint.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>IPC::Response_FunctionsT containing only success/failure.</p>
+</dd>
+<dt class="field-odd">Raises<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>std::runtime_error</strong> – If the erase request fails or the result
+    cannot be retrieved.</p>
+</dd>
+</dl>
+<p class="rubric">Example</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">sdk</span> <span class="o">=</span> <span class="n">RBManipulateSDK</span><span class="p">()</span>
+<span class="n">sdk</span><span class="o">.</span><span class="n">maintenance</span><span class="o">.</span><span class="n">call_persist_joint_erase</span><span class="p">(</span><span class="n">robot_model</span><span class="o">=</span><span class="s2">&quot;C500920&quot;</span><span class="p">,</span> <span class="n">target_angle</span><span class="o">=</span><span class="p">[</span><span class="o">...</span><span class="p">])</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_reboot_pc">
+<span class="sig-name descname"><span class="pre">call_reboot_pc</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK"><span class="pre">rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK</span></a></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">robot_model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">password</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Response_FunctionsTD" title="rb_schemas.fbs_types.ipc.Response_FunctionsTD"><span class="pre">rb_schemas.fbs_types.ipc.Response_FunctionsTD</span></a></span></span><a class="headerlink" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_reboot_pc" title="Link to this definition">#</a></dt>
+<dd><p>Requests the cobot controller PC to reboot.</p>
+<p>Sends a reboot command to the robot controller PC. A password is
+required to authorize this operation, since rebooting interrupts all
+running tasks and temporarily disconnects the controller. The SDK call
+only reports whether the reboot request was accepted — no additional
+data is returned through this call.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>robot_model</strong> – Name of the robot model.</p></li>
+<li><p><strong>password</strong> – Authorization password required to reboot the controller
+PC.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>IPC::Response_FunctionsT containing only success/failure — no
+additional payload.</p>
+</dd>
+<dt class="field-odd">Raises<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>std::runtime_error</strong> – If the request fails or the result cannot be
+    retrieved. An invalid <code class="docutils literal notranslate"><span class="pre">password</span></code> does not
+    raise an error.</p>
+</dd>
+</dl>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>The controller does not report a wrong <code class="docutils literal notranslate"><span class="pre">password</span></code> as an error:
+the request is silently ignored (no reboot happens) and the call
+still succeeds. Do not treat a successful response as proof that
+the reboot was performed.</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>A successful response means the reboot request was accepted, not
+that the reboot has completed. The connection to the controller
+will be lost while the PC restarts.</p>
+</div>
+<p class="rubric">Example</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">sdk</span> <span class="o">=</span> <span class="n">RBManipulateSDK</span><span class="p">()</span>
+<span class="n">sdk</span><span class="o">.</span><span class="n">maintenance</span><span class="o">.</span><span class="n">call_reboot_pc</span><span class="p">(</span><span class="n">robot_model</span><span class="o">=</span><span class="s2">&quot;C500920&quot;</span><span class="p">,</span> <span class="n">password</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_send_can">
+<span class="sig-name descname"><span class="pre">call_send_can</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK"><span class="pre">rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK</span></a></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">robot_model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">channel</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">id</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">dlc</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">d0</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">d1</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">d2</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">d3</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">d4</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">d5</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">d6</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">d7</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Response_FunctionsTD" title="rb_schemas.fbs_types.ipc.Response_FunctionsTD"><span class="pre">rb_schemas.fbs_types.ipc.Response_FunctionsTD</span></a></span></span><a class="headerlink" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_send_can" title="Link to this definition">#</a></dt>
+<dd><p>Sends a CAN message from the robot on the specified channel.</p>
+<p>Transmits a single CAN frame built from the given channel, CAN ID, DLC
+and data bytes.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>robot_model</strong> – Name of the robot model.</p></li>
+<li><p><strong>channel</strong> – CAN channel to send on. 0: Ch 0, 1: Ch 1.</p></li>
+<li><p><strong>id</strong> – CAN identifier of the message.</p></li>
+<li><p><strong>dlc</strong> – Data length code (number of data bytes), 0 to 8.</p></li>
+<li><p><strong>d0</strong> – Data byte 0 (0 to 255).</p></li>
+<li><p><strong>d1</strong> – Data byte 1 (0 to 255).</p></li>
+<li><p><strong>d2</strong> – Data byte 2 (0 to 255).</p></li>
+<li><p><strong>d3</strong> – Data byte 3 (0 to 255).</p></li>
+<li><p><strong>d4</strong> – Data byte 4 (0 to 255).</p></li>
+<li><p><strong>d5</strong> – Data byte 5 (0 to 255).</p></li>
+<li><p><strong>d6</strong> – Data byte 6 (0 to 255).</p></li>
+<li><p><strong>d7</strong> – Data byte 7 (0 to 255). Only the first <code class="docutils literal notranslate"><span class="pre">dlc</span></code> bytes (d0 to
+d(dlc-1)) are transmitted.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>IPC::Response_FunctionsT containing the result of the send request
+(success/failure).</p>
+</dd>
+<dt class="field-odd">Raises<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>std::runtime_error</strong> – If the send request fails or the result cannot
+    be retrieved.</p>
+</dd>
+</dl>
+<p class="rubric">Example</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">sdk</span> <span class="o">=</span> <span class="n">RBManipulateSDK</span><span class="p">()</span>
+<span class="n">sdk</span><span class="o">.</span><span class="n">maintenance</span><span class="o">.</span><span class="n">call_send_can</span><span class="p">(</span>
+    <span class="n">robot_model</span><span class="o">=</span><span class="s2">&quot;C500920&quot;</span><span class="p">,</span>
+    <span class="n">channel</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+    <span class="nb">id</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+    <span class="n">dlc</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+    <span class="n">d0</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+    <span class="n">d1</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+    <span class="n">d2</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+    <span class="n">d3</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+    <span class="n">d4</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+    <span class="n">d5</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+    <span class="n">d6</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+    <span class="n">d7</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_shortcircuit_check">
+<span class="sig-name descname"><span class="pre">call_shortcircuit_check</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK"><span class="pre">rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK</span></a></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">robot_model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Response_FunctionsTD" title="rb_schemas.fbs_types.ipc.Response_FunctionsTD"><span class="pre">rb_schemas.fbs_types.ipc.Response_FunctionsTD</span></a></span></span><a class="headerlink" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_shortcircuit_check" title="Link to this definition">#</a></dt>
+<dd><p>Requests the cobot to run a short-circuit check.</p>
+<p>The robot only reports success/failure of the request here. Detailed
+check results are not returned through the SDK call.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>robot_model</strong> – Name of the robot model.</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>IPC::Response_FunctionsT containing only success/failure — no
+short-circuit check payload.</p>
+</dd>
+<dt class="field-odd">Raises<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>std::runtime_error</strong> – If the check request fails or the result
+    cannot be retrieved.</p>
+</dd>
+</dl>
+<p class="rubric">Example</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">sdk</span> <span class="o">=</span> <span class="n">RBManipulateSDK</span><span class="p">()</span>
+<span class="n">sdk</span><span class="o">.</span><span class="n">maintenance</span><span class="o">.</span><span class="n">call_shortcircuit_check</span><span class="p">(</span><span class="n">robot_model</span><span class="o">=</span><span class="s2">&quot;C500920&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_can_message_check">
+<span class="sig-name descname"><span class="pre">pop_can_message_check</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK"><span class="pre">rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK</span></a></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">robot_model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">range_optoin</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Response_FunctionsTD" title="rb_schemas.fbs_types.ipc.Response_FunctionsTD"><span class="pre">rb_schemas.fbs_types.ipc.Response_FunctionsTD</span></a></span></span><a class="headerlink" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_can_message_check" title="Link to this definition">#</a></dt>
+<dd><p>Requests the cobot to run a CAN message check and log/broadcast the
+result.</p>
+<p>This does not return the check result through the SDK call — the robot
+only reports success/failure here. The actual result is logged and
+broadcast as a general message on the robot side (visible on the
+teach-pendant/UI, not returned to this caller).</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>0: Control box only</p></li>
+<li><p>1: Control box + robot</p></li>
+</ul>
+</div></blockquote>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>robot_model</strong> – Name of the robot model.</p></li>
+<li><p><strong>range_optoin</strong> – Scope of the CAN message check:</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>IPC::Response_FunctionsT containing only success/failure — no CAN
+message check payload.</p>
+</dd>
+<dt class="field-odd">Raises<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>std::runtime_error</strong> – If the check request fails or the result
+    cannot be retrieved.</p>
+</dd>
+</dl>
+<p class="rubric">Example</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">sdk</span> <span class="o">=</span> <span class="n">RBManipulateSDK</span><span class="p">()</span>
+<span class="n">sdk</span><span class="o">.</span><span class="n">maintenance</span><span class="o">.</span><span class="n">pop_can_message_check</span><span class="p">(</span><span class="n">robot_model</span><span class="o">=</span><span class="s2">&quot;C500920&quot;</span><span class="p">,</span> <span class="n">range_optoin</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_joint_big_input">
+<span class="sig-name descname"><span class="pre">pop_joint_big_input</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK"><span class="pre">rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK</span></a></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">robot_model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">board_no</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Response_FunctionsTD" title="rb_schemas.fbs_types.ipc.Response_FunctionsTD"><span class="pre">rb_schemas.fbs_types.ipc.Response_FunctionsTD</span></a></span></span><a class="headerlink" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_joint_big_input" title="Link to this definition">#</a></dt>
+<dd><p>Requests the cobot to log/broadcast a joint board’s big-error/input-
+error pulse thresholds.</p>
+<p>Counterpart to <code class="docutils literal notranslate"><span class="pre">set_joint_big_input,</span></code> but this does not return the
+threshold values through the SDK call — the robot only reports
+success/failure here. The actual values are logged and broadcast as a
+general message on the robot side (visible on the teach-pendant/UI,
+not returned to this caller). Also powers the robot on if it isn’t
+already.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>robot_model</strong> – Name of the robot model.</p></li>
+<li><p><strong>board_no</strong> – Joint board number to query. A negative value queries
+every joint board.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>IPC::Response_FunctionsT containing only success/failure — no
+threshold payload.</p>
+</dd>
+<dt class="field-odd">Raises<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>std::runtime_error</strong> – If the query fails, <code class="docutils literal notranslate"><span class="pre">board_no</span></code> is out of
+    range, or the result cannot be retrieved.</p>
+</dd>
+</dl>
+<p class="rubric">Example</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">sdk</span> <span class="o">=</span> <span class="n">RBManipulateSDK</span><span class="p">()</span>
+<span class="n">sdk</span><span class="o">.</span><span class="n">maintenance</span><span class="o">.</span><span class="n">pop_joint_big_input</span><span class="p">(</span><span class="n">robot_model</span><span class="o">=</span><span class="s2">&quot;C500920&quot;</span><span class="p">,</span> <span class="n">board_no</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_joint_dq_axis">
+<span class="sig-name descname"><span class="pre">pop_joint_dq_axis</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK"><span class="pre">rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK</span></a></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">robot_model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">board_no</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Response_FunctionsTD" title="rb_schemas.fbs_types.ipc.Response_FunctionsTD"><span class="pre">rb_schemas.fbs_types.ipc.Response_FunctionsTD</span></a></span></span><a class="headerlink" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_joint_dq_axis" title="Link to this definition">#</a></dt>
+<dd><p>Requests the cobot to log/broadcast a joint board’s DQ-axis encoder
+values.</p>
+<p>This does not return the DQ-axis encoder values through the SDK call —
+the robot only reports success/failure here. The actual values are
+logged and broadcast as a general message on the robot side (visible
+on the teach-pendant/UI, not returned to this caller). Also powers the
+robot on if it isn’t already.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>robot_model</strong> – Name of the robot model.</p></li>
+<li><p><strong>board_no</strong> – Joint board number to query. A negative value queries
+every joint board.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>IPC::Response_FunctionsT containing only success/failure — no DQ-
+axis encoder payload.</p>
+</dd>
+<dt class="field-odd">Raises<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>std::runtime_error</strong> – If the query fails, <code class="docutils literal notranslate"><span class="pre">board_no</span></code> is out of
+    range, or the result cannot be retrieved.</p>
+</dd>
+</dl>
+<p class="rubric">Example</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">sdk</span> <span class="o">=</span> <span class="n">RBManipulateSDK</span><span class="p">()</span>
+<span class="n">sdk</span><span class="o">.</span><span class="n">maintenance</span><span class="o">.</span><span class="n">pop_joint_dq_axis</span><span class="p">(</span><span class="n">robot_model</span><span class="o">=</span><span class="s2">&quot;C500920&quot;</span><span class="p">,</span> <span class="n">board_no</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_joint_gain_cur">
+<span class="sig-name descname"><span class="pre">pop_joint_gain_cur</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK"><span class="pre">rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK</span></a></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">robot_model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">board_no</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Response_FunctionsTD" title="rb_schemas.fbs_types.ipc.Response_FunctionsTD"><span class="pre">rb_schemas.fbs_types.ipc.Response_FunctionsTD</span></a></span></span><a class="headerlink" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_joint_gain_cur" title="Link to this definition">#</a></dt>
+<dd><p>Requests the cobot to log/broadcast a joint board’s current-loop
+gains.</p>
+<p>Counterpart to <code class="docutils literal notranslate"><span class="pre">set_joint_gain_cur,</span></code> but this does not return the
+gain values through the SDK call — the robot only reports
+success/failure here. The actual gains are logged and broadcast as a
+general message on the robot side (visible on the teach-pendant/UI,
+not returned to this caller). Also powers the robot on if it isn’t
+already.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>robot_model</strong> – Name of the robot model.</p></li>
+<li><p><strong>board_no</strong> – Joint board number to query. A negative value queries
+every joint board.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>IPC::Response_FunctionsT containing only success/failure — no gain
+payload.</p>
+</dd>
+<dt class="field-odd">Raises<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>std::runtime_error</strong> – If the query fails, <code class="docutils literal notranslate"><span class="pre">board_no</span></code> is out of
+    range, or the result cannot be retrieved.</p>
+</dd>
+</dl>
+<p class="rubric">Example</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">sdk</span> <span class="o">=</span> <span class="n">RBManipulateSDK</span><span class="p">()</span>
+<span class="n">sdk</span><span class="o">.</span><span class="n">maintenance</span><span class="o">.</span><span class="n">pop_joint_gain_cur</span><span class="p">(</span><span class="n">robot_model</span><span class="o">=</span><span class="s2">&quot;C500920&quot;</span><span class="p">,</span> <span class="n">board_no</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_joint_gain_pos">
+<span class="sig-name descname"><span class="pre">pop_joint_gain_pos</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK"><span class="pre">rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK</span></a></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">robot_model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">board_no</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Response_FunctionsTD" title="rb_schemas.fbs_types.ipc.Response_FunctionsTD"><span class="pre">rb_schemas.fbs_types.ipc.Response_FunctionsTD</span></a></span></span><a class="headerlink" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_joint_gain_pos" title="Link to this definition">#</a></dt>
+<dd><p>Requests the cobot to log/broadcast a joint board’s position-loop
+gains.</p>
+<p>Counterpart to <code class="docutils literal notranslate"><span class="pre">set_joint_gain_pos,</span></code> but this does not return the
+gain values through the SDK call — the robot only reports
+success/failure here. The actual gains are logged and broadcast as a
+general message on the robot side (visible on the teach-pendant/UI,
+not returned to this caller). Also powers the robot on if it isn’t
+already.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>robot_model</strong> – Name of the robot model.</p></li>
+<li><p><strong>board_no</strong> – Joint board number to query. A negative value queries
+every joint board.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>IPC::Response_FunctionsT containing only success/failure — no gain
+payload.</p>
+</dd>
+<dt class="field-odd">Raises<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>std::runtime_error</strong> – If the query fails, <code class="docutils literal notranslate"><span class="pre">board_no</span></code> is out of
+    range, or the result cannot be retrieved.</p>
+</dd>
+</dl>
+<p class="rubric">Example</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">sdk</span> <span class="o">=</span> <span class="n">RBManipulateSDK</span><span class="p">()</span>
+<span class="n">sdk</span><span class="o">.</span><span class="n">maintenance</span><span class="o">.</span><span class="n">pop_joint_gain_pos</span><span class="p">(</span><span class="n">robot_model</span><span class="o">=</span><span class="s2">&quot;C500920&quot;</span><span class="p">,</span> <span class="n">board_no</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_joint_infos">
+<span class="sig-name descname"><span class="pre">pop_joint_infos</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK"><span class="pre">rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK</span></a></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">robot_model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">board_no</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Response_FunctionsTD" title="rb_schemas.fbs_types.ipc.Response_FunctionsTD"><span class="pre">rb_schemas.fbs_types.ipc.Response_FunctionsTD</span></a></span></span><a class="headerlink" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_joint_infos" title="Link to this definition">#</a></dt>
+<dd><p>Requests the cobot to log/broadcast a joint board’s info.</p>
+<p>This does not return the joint info through the SDK call itself — the
+robot only reports success/failure here. The actual info is logged and
+broadcast as a general message on the robot side (visible on the
+teach-pendant/UI, not returned to this caller). Also powers the robot
+on if it isn’t already.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>robot_model</strong> – Name of the robot model.</p></li>
+<li><p><strong>board_no</strong> – Joint board number to query. A negative value queries
+every joint board.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>IPC::Response_FunctionsT containing only success/failure — no
+joint info payload.</p>
+</dd>
+<dt class="field-odd">Raises<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>std::runtime_error</strong> – If the query fails, <code class="docutils literal notranslate"><span class="pre">board_no</span></code> is out of
+    range, or the result cannot be retrieved.</p>
+</dd>
+</dl>
+<p class="rubric">Example</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">sdk</span> <span class="o">=</span> <span class="n">RBManipulateSDK</span><span class="p">()</span>
+<span class="n">sdk</span><span class="o">.</span><span class="n">maintenance</span><span class="o">.</span><span class="n">pop_joint_infos</span><span class="p">(</span><span class="n">robot_model</span><span class="o">=</span><span class="s2">&quot;C500920&quot;</span><span class="p">,</span> <span class="n">board_no</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_joint_jam_over">
+<span class="sig-name descname"><span class="pre">pop_joint_jam_over</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK"><span class="pre">rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK</span></a></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">robot_model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">board_no</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Response_FunctionsTD" title="rb_schemas.fbs_types.ipc.Response_FunctionsTD"><span class="pre">rb_schemas.fbs_types.ipc.Response_FunctionsTD</span></a></span></span><a class="headerlink" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_joint_jam_over" title="Link to this definition">#</a></dt>
+<dd><p>Requests the cobot to log/broadcast a joint board’s jam/overcurrent
+error thresholds.</p>
+<p>Counterpart to <code class="docutils literal notranslate"><span class="pre">set_joint_jam_over,</span></code> but this does not return the
+threshold values through the SDK call — the robot only reports
+success/failure here. The actual values are logged and broadcast as a
+general message on the robot side (visible on the teach-pendant/UI,
+not returned to this caller). Also powers the robot on if it isn’t
+already.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>robot_model</strong> – Name of the robot model.</p></li>
+<li><p><strong>board_no</strong> – Joint board number to query. A negative value queries
+every joint board.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>IPC::Response_FunctionsT containing only success/failure — no
+threshold payload.</p>
+</dd>
+<dt class="field-odd">Raises<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>std::runtime_error</strong> – If the query fails, <code class="docutils literal notranslate"><span class="pre">board_no</span></code> is out of
+    range, or the result cannot be retrieved.</p>
+</dd>
+</dl>
+<p class="rubric">Example</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">sdk</span> <span class="o">=</span> <span class="n">RBManipulateSDK</span><span class="p">()</span>
+<span class="n">sdk</span><span class="o">.</span><span class="n">maintenance</span><span class="o">.</span><span class="n">pop_joint_jam_over</span><span class="p">(</span><span class="n">robot_model</span><span class="o">=</span><span class="s2">&quot;C500920&quot;</span><span class="p">,</span> <span class="n">board_no</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pub_send_can">
+<span class="sig-name descname"><span class="pre">pub_send_can</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK"><span class="pre">rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK</span></a></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">robot_model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">channel</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">id</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">dlc</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">d0</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">d1</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">d2</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">d3</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">d4</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">d5</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">d6</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">d7</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pub_send_can" title="Link to this definition">#</a></dt>
+<dd><p>Publishes a CAN message from the robot on the specified channel
+without waiting for a response.</p>
+<p>Fire-and-forget counterpart to call_send_can(): builds and transmits a
+single CAN frame the same way, but publishes the request (real-time
+priority, dropped under congestion) instead of querying, and does not
+report failures back to the caller.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>robot_model</strong> – Name of the robot model.</p></li>
+<li><p><strong>channel</strong> – CAN channel to send on. 0: Ch 0, 1: Ch 1.</p></li>
+<li><p><strong>id</strong> – CAN identifier of the message.</p></li>
+<li><p><strong>dlc</strong> – Data length code (number of data bytes), 0 to 8.</p></li>
+<li><p><strong>d0</strong> – Data byte 0 (0 to 255).</p></li>
+<li><p><strong>d1</strong> – Data byte 1 (0 to 255).</p></li>
+<li><p><strong>d2</strong> – Data byte 2 (0 to 255).</p></li>
+<li><p><strong>d3</strong> – Data byte 3 (0 to 255).</p></li>
+<li><p><strong>d4</strong> – Data byte 4 (0 to 255).</p></li>
+<li><p><strong>d5</strong> – Data byte 5 (0 to 255).</p></li>
+<li><p><strong>d6</strong> – Data byte 6 (0 to 255).</p></li>
+<li><p><strong>d7</strong> – Data byte 7 (0 to 255). Only the first <code class="docutils literal notranslate"><span class="pre">dlc</span></code> bytes (d0 to
+d(dlc-1)) are transmitted.</p></li>
+</ul>
+</dd>
+</dl>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<p>call_send_can</p>
+</div>
+<p class="rubric">Example</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">sdk</span> <span class="o">=</span> <span class="n">RBManipulateSDK</span><span class="p">()</span>
+<span class="n">sdk</span><span class="o">.</span><span class="n">maintenance</span><span class="o">.</span><span class="n">pub_send_can</span><span class="p">(</span>
+    <span class="n">robot_model</span><span class="o">=</span><span class="s2">&quot;C500920&quot;</span><span class="p">,</span>
+    <span class="n">channel</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+    <span class="nb">id</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+    <span class="n">dlc</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+    <span class="n">d0</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+    <span class="n">d1</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+    <span class="n">d2</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+    <span class="n">d3</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+    <span class="n">d4</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+    <span class="n">d5</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+    <span class="n">d6</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+    <span class="n">d7</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.set_joint_big_input">
+<span class="sig-name descname"><span class="pre">set_joint_big_input</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK"><span class="pre">rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK</span></a></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">robot_model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">board_no</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">bigerr</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">inputerr</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Response_FunctionsTD" title="rb_schemas.fbs_types.ipc.Response_FunctionsTD"><span class="pre">rb_schemas.fbs_types.ipc.Response_FunctionsTD</span></a></span></span><a class="headerlink" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.set_joint_big_input" title="Link to this definition">#</a></dt>
+<dd><p>Requests the cobot to set a joint board’s big-error/input-error pulse
+thresholds.</p>
+<p>Powers the robot on first if it isn’t already powered.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>robot_model</strong> – Name of the robot model.</p></li>
+<li><p><strong>board_no</strong> – Joint board number to configure. A negative value
+applies to every joint board.</p></li>
+<li><p><strong>bigerr</strong> – Big-error pulse threshold.</p></li>
+<li><p><strong>inputerr</strong> – Input-error pulse threshold.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>IPC::Response_FunctionsT containing the request result.</p>
+</dd>
+<dt class="field-odd">Raises<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>std::runtime_error</strong> – If the query fails, <code class="docutils literal notranslate"><span class="pre">board_no</span></code> is out of
+    range, or the result cannot be retrieved.</p>
+</dd>
+</dl>
+<p class="rubric">Example</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">sdk</span> <span class="o">=</span> <span class="n">RBManipulateSDK</span><span class="p">()</span>
+<span class="n">sdk</span><span class="o">.</span><span class="n">maintenance</span><span class="o">.</span><span class="n">set_joint_big_input</span><span class="p">(</span>
+    <span class="n">robot_model</span><span class="o">=</span><span class="s2">&quot;C500920&quot;</span><span class="p">,</span>
+    <span class="n">board_no</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+    <span class="n">bigerr</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+    <span class="n">inputerr</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.set_joint_blind_error">
+<span class="sig-name descname"><span class="pre">set_joint_blind_error</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK"><span class="pre">rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK</span></a></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">robot_model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">board_no</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">blind_big_error</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">blind_inp_error</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Response_FunctionsTD" title="rb_schemas.fbs_types.ipc.Response_FunctionsTD"><span class="pre">rb_schemas.fbs_types.ipc.Response_FunctionsTD</span></a></span></span><a class="headerlink" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.set_joint_blind_error" title="Link to this definition">#</a></dt>
+<dd><p>Requests the cobot to set a joint board’s blind mode for big error and
+input error detection.</p>
+<p>Enables or disables blind mode for each error type on the specified
+joint board. While blind mode is on, the corresponding error is not
+detected (the error check is turned off).</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>robot_model</strong> – Name of the robot model.</p></li>
+<li><p><strong>board_no</strong> – Joint board number to configure (0–6). Pass -1 to apply
+to every joint board.</p></li>
+<li><p><strong>blind_big_error</strong> – Blind mode for big error detection. 0: Blind mode
+off (big error detection enabled), 1: Blind mode
+on (big error detection disabled).</p></li>
+<li><p><strong>blind_inp_error</strong> – Blind mode for input error detection. 0: Blind
+mode off (input error detection enabled), 1:
+Blind mode on (input error detection disabled).</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>IPC::Response_FunctionsT containing the request result.</p>
+</dd>
+<dt class="field-odd">Raises<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>std::runtime_error</strong> – If the query fails, <code class="docutils literal notranslate"><span class="pre">board_no</span></code> is out of
+    range, or the result cannot be retrieved.</p>
+</dd>
+</dl>
+<p class="rubric">Example</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">sdk</span> <span class="o">=</span> <span class="n">RBManipulateSDK</span><span class="p">()</span>
+<span class="n">sdk</span><span class="o">.</span><span class="n">maintenance</span><span class="o">.</span><span class="n">set_joint_blind_error</span><span class="p">(</span>
+    <span class="n">robot_model</span><span class="o">=</span><span class="s2">&quot;C500920&quot;</span><span class="p">,</span>
+    <span class="n">board_no</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+    <span class="n">blind_big_error</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+    <span class="n">blind_inp_error</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.set_joint_gain_cur">
+<span class="sig-name descname"><span class="pre">set_joint_gain_cur</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK"><span class="pre">rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK</span></a></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">robot_model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">board_no</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pgain</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">igain</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Response_FunctionsTD" title="rb_schemas.fbs_types.ipc.Response_FunctionsTD"><span class="pre">rb_schemas.fbs_types.ipc.Response_FunctionsTD</span></a></span></span><a class="headerlink" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.set_joint_gain_cur" title="Link to this definition">#</a></dt>
+<dd><p>Requests the cobot to set a joint board’s current-loop gains.</p>
+<p>Powers the robot on first if it isn’t already powered.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>robot_model</strong> – Name of the robot model.</p></li>
+<li><p><strong>board_no</strong> – Joint board number to configure. A negative value
+applies to every joint board.</p></li>
+<li><p><strong>pgain</strong> – Proportional gain of the current control loop.</p></li>
+<li><p><strong>igain</strong> – Integral gain of the current control loop.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>IPC::Response_FunctionsT containing the request result.</p>
+</dd>
+<dt class="field-odd">Raises<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>std::runtime_error</strong> – If the query fails, <code class="docutils literal notranslate"><span class="pre">board_no</span></code> is out of
+    range, or the result cannot be retrieved.</p>
+</dd>
+</dl>
+<p class="rubric">Example</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">sdk</span> <span class="o">=</span> <span class="n">RBManipulateSDK</span><span class="p">()</span>
+<span class="n">sdk</span><span class="o">.</span><span class="n">maintenance</span><span class="o">.</span><span class="n">set_joint_gain_cur</span><span class="p">(</span><span class="n">robot_model</span><span class="o">=</span><span class="s2">&quot;C500920&quot;</span><span class="p">,</span> <span class="n">board_no</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">pgain</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">igain</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.set_joint_gain_pos">
+<span class="sig-name descname"><span class="pre">set_joint_gain_pos</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK"><span class="pre">rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK</span></a></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">robot_model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">board_no</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pgain</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">igain</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">dgain</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Response_FunctionsTD" title="rb_schemas.fbs_types.ipc.Response_FunctionsTD"><span class="pre">rb_schemas.fbs_types.ipc.Response_FunctionsTD</span></a></span></span><a class="headerlink" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.set_joint_gain_pos" title="Link to this definition">#</a></dt>
+<dd><p>Requests the cobot to set a joint board’s position-loop gains.</p>
+<p>Powers the robot on first if it isn’t already powered.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>robot_model</strong> – Name of the robot model.</p></li>
+<li><p><strong>board_no</strong> – Joint board number to configure. A negative value
+applies to every joint board.</p></li>
+<li><p><strong>pgain</strong> – Proportional gain of the position control loop.</p></li>
+<li><p><strong>igain</strong> – Integral gain of the position control loop.</p></li>
+<li><p><strong>dgain</strong> – Derivative gain of the position control loop.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>IPC::Response_FunctionsT containing the request result.</p>
+</dd>
+<dt class="field-odd">Raises<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>std::runtime_error</strong> – If the query fails, <code class="docutils literal notranslate"><span class="pre">board_no</span></code> is out of
+    range, or the result cannot be retrieved.</p>
+</dd>
+</dl>
+<p class="rubric">Example</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">sdk</span> <span class="o">=</span> <span class="n">RBManipulateSDK</span><span class="p">()</span>
+<span class="n">sdk</span><span class="o">.</span><span class="n">maintenance</span><span class="o">.</span><span class="n">set_joint_gain_pos</span><span class="p">(</span>
+    <span class="n">robot_model</span><span class="o">=</span><span class="s2">&quot;C500920&quot;</span><span class="p">,</span>
+    <span class="n">board_no</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+    <span class="n">pgain</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+    <span class="n">igain</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+    <span class="n">dgain</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.set_joint_jam_over">
+<span class="sig-name descname"><span class="pre">set_joint_jam_over</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK" title="rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK"><span class="pre">rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK</span></a></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">robot_model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">board_no</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">jam_current</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">jam_time</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ovr_current</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ovr_time</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="return_types.html#rb_schemas.fbs_types.ipc.Response_FunctionsTD" title="rb_schemas.fbs_types.ipc.Response_FunctionsTD"><span class="pre">rb_schemas.fbs_types.ipc.Response_FunctionsTD</span></a></span></span><a class="headerlink" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.set_joint_jam_over" title="Link to this definition">#</a></dt>
+<dd><p>Requests the cobot to set a joint board’s jam/overcurrent error
+thresholds.</p>
+<p>Powers the robot on first if it isn’t already powered.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>robot_model</strong> – Name of the robot model.</p></li>
+<li><p><strong>board_no</strong> – Joint board number to configure. A negative value
+applies to every joint board.</p></li>
+<li><p><strong>jam_current</strong> – Jam-error current limit, in mA.</p></li>
+<li><p><strong>jam_time</strong> – Jam-error duration threshold, in units of 0.1s.</p></li>
+<li><p><strong>ovr_current</strong> – Overcurrent-error current limit, in mA.</p></li>
+<li><p><strong>ovr_time</strong> – Overcurrent-error duration threshold, in units of 0.1s</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>IPC::Response_FunctionsT containing the request result.</p>
+</dd>
+<dt class="field-odd">Raises<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>std::runtime_error</strong> – If the query fails, <code class="docutils literal notranslate"><span class="pre">board_no</span></code> is out of
+    range, or the result cannot be retrieved.</p>
+</dd>
+</dl>
+<p class="rubric">Example</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">sdk</span> <span class="o">=</span> <span class="n">RBManipulateSDK</span><span class="p">()</span>
+<span class="n">sdk</span><span class="o">.</span><span class="n">maintenance</span><span class="o">.</span><span class="n">set_joint_jam_over</span><span class="p">(</span>
+    <span class="n">robot_model</span><span class="o">=</span><span class="s2">&quot;C500920&quot;</span><span class="p">,</span>
+    <span class="n">board_no</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+    <span class="n">jam_current</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+    <span class="n">jam_time</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+    <span class="n">ovr_current</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+    <span class="n">ovr_time</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+</dd></dl>
+
+</dd></dl>
+
+</section>
+
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="rb_sdk.rb_sdk_cpp.manipulate.RBManipulateServiceSDK.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">sdk.service</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="rb_sdk.rb_sdk_cpp.manipulate.RBManipulateSafetySDK.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">sdk.safety</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+<div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> On this page
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK"><code class="docutils literal notranslate"><span class="pre">RBManipulateMaintenanceSDK</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_force_eater_on"><code class="docutils literal notranslate"><span class="pre">call_force_eater_on()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_joint_bno_change"><code class="docutils literal notranslate"><span class="pre">call_joint_bno_change()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_joint_brake"><code class="docutils literal notranslate"><span class="pre">call_joint_brake()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_joint_encoder_zero"><code class="docutils literal notranslate"><span class="pre">call_joint_encoder_zero()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_joint_sensor_reset"><code class="docutils literal notranslate"><span class="pre">call_joint_sensor_reset()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_persist_joint_erase"><code class="docutils literal notranslate"><span class="pre">call_persist_joint_erase()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_reboot_pc"><code class="docutils literal notranslate"><span class="pre">call_reboot_pc()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_send_can"><code class="docutils literal notranslate"><span class="pre">call_send_can()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_shortcircuit_check"><code class="docutils literal notranslate"><span class="pre">call_shortcircuit_check()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_can_message_check"><code class="docutils literal notranslate"><span class="pre">pop_can_message_check()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_joint_big_input"><code class="docutils literal notranslate"><span class="pre">pop_joint_big_input()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_joint_dq_axis"><code class="docutils literal notranslate"><span class="pre">pop_joint_dq_axis()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_joint_gain_cur"><code class="docutils literal notranslate"><span class="pre">pop_joint_gain_cur()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_joint_gain_pos"><code class="docutils literal notranslate"><span class="pre">pop_joint_gain_pos()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_joint_infos"><code class="docutils literal notranslate"><span class="pre">pop_joint_infos()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_joint_jam_over"><code class="docutils literal notranslate"><span class="pre">pop_joint_jam_over()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pub_send_can"><code class="docutils literal notranslate"><span class="pre">pub_send_can()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.set_joint_big_input"><code class="docutils literal notranslate"><span class="pre">set_joint_big_input()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.set_joint_blind_error"><code class="docutils literal notranslate"><span class="pre">set_joint_blind_error()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.set_joint_gain_cur"><code class="docutils literal notranslate"><span class="pre">set_joint_gain_cur()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.set_joint_gain_pos"><code class="docutils literal notranslate"><span class="pre">set_joint_gain_pos()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.set_joint_jam_over"><code class="docutils literal notranslate"><span class="pre">set_joint_jam_over()</span></code></a></li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+  <div class="sidebar-secondary-item">
+
+  <div class="tocsection sourcelink">
+    <a href="../_sources/api/rb_sdk.rb_sdk_cpp.manipulate.RBManipulateMaintenanceSDK.rst.txt">
+      <i class="fa-solid fa-file-lines"></i> Show Source
+    </a>
+  </div>
+</div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2026, Rainbow Robotics.
+      <br/>
+    
+  </p>
+</div>
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
+    <br/>
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+<p class="theme-version">
+  <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.21.0.
+</p></div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

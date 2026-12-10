@@ -1,0 +1,1279 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Program &#8212; rb-sdk 0.12.5 documentation</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../_static/styles/theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../_static/scripts/fontawesome.js?digest=cb8930eaaf36d9849b67"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67" />
+
+    <script src="../_static/documentation_options.js?v=39c52f4f"></script>
+    <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'api/cpp.program';</script>
+    <script>
+        DOCUMENTATION_OPTIONS.theme_version = '0.21.0';
+        DOCUMENTATION_OPTIONS.theme_switcher_json_url = 'https://rainbowrobotics.github.io/rb-sdk/docs/switcher.json';
+        DOCUMENTATION_OPTIONS.theme_switcher_version_match = '0.12.5';
+        DOCUMENTATION_OPTIONS.show_version_warning_banner =
+            true;
+        </script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Plugin" href="cpp.plugin.html" />
+    <link rel="prev" title="RBY1" href="cpp.rby1.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="0.12.5" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">rb-sdk 0.12.5 documentation</p>
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="python.html">
+    Python SDK
+  </a>
+</li>
+
+
+<li class="nav-item current active">
+  <a class="nav-link nav-internal" href="cpp.html">
+    C++ SDK
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="return_types.html">
+    FlatBuffers Types
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+<div class="version-switcher__container dropdown pst-js-only">
+  <button id="pst-version-switcher-button-2"
+    type="button"
+    class="version-switcher__button btn btn-sm dropdown-toggle"
+    data-bs-toggle="dropdown"
+    aria-haspopup="listbox"
+    aria-controls="pst-version-switcher-list-2"
+    aria-label="Version switcher list"
+  >
+    Choose version  <!-- this text may get changed later by javascript -->
+    <span class="caret"></span>
+  </button>
+  <div id="pst-version-switcher-list-2"
+    class="version-switcher__menu dropdown-menu list-group-flush py-0"
+    role="listbox" aria-labelledby="pst-version-switcher-button-2">
+    <!-- dropdown will be populated by javascript on page load -->
+  </div>
+</div></div>
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/RainbowRobotics/rb-sdk" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://pypi.org/project/rainbow-rb-sdk/" title="PyPI" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-python fa-lg" aria-hidden="true"></i><span class="visually-hidden">PyPI</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="python.html">
+    Python SDK
+  </a>
+</li>
+
+
+<li class="nav-item current active">
+  <a class="nav-link nav-internal" href="cpp.html">
+    C++ SDK
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="return_types.html">
+    FlatBuffers Types
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+<div class="version-switcher__container dropdown pst-js-only">
+  <button id="pst-version-switcher-button-3"
+    type="button"
+    class="version-switcher__button btn btn-sm dropdown-toggle"
+    data-bs-toggle="dropdown"
+    aria-haspopup="listbox"
+    aria-controls="pst-version-switcher-list-3"
+    aria-label="Version switcher list"
+  >
+    Choose version  <!-- this text may get changed later by javascript -->
+    <span class="caret"></span>
+  </button>
+  <div id="pst-version-switcher-list-3"
+    class="version-switcher__menu dropdown-menu list-group-flush py-0"
+    role="listbox" aria-labelledby="pst-version-switcher-button-3">
+    <!-- dropdown will be populated by javascript on page load -->
+  </div>
+</div></div>
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/RainbowRobotics/rb-sdk" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://pypi.org/project/rainbow-rb-sdk/" title="PyPI" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-python fa-lg" aria-hidden="true"></i><span class="visually-hidden">PyPI</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item pst-sidebar-collapse"><button id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
+  <svg class="pst-icon" role="img" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+    <path fill="currentColor" d="M3 15.5C2.36232 15.5 1.74874 15.2564 1.28478 14.8189C0.820828 14.3815 0.541576 13.7832 0.504167 13.1467L0.5 13L0.5 3C0.499965 2.36232 0.743605 1.74874 1.18107 1.28478C1.61854 0.820828 2.21676 0.541576 2.85333 0.504167L3 0.5L13 0.5C13.6377 0.499965 14.2513 0.743605 14.7152 1.18107C15.1792 1.61854 15.4584 2.21676 15.4958 2.85333L15.5 3L15.5 13C15.5 13.6377 15.2564 14.2513 14.8189 14.7152C14.3815 15.1792 13.7832 15.4584 13.1467 15.4958L13 15.5L3 15.5ZM3 13.8333L10.5 13.8333L10.5 2.16667L3 2.16667C2.79589 2.16669 2.59889 2.24163 2.44636 2.37726C2.29383 2.5129 2.19638 2.69979 2.1725 2.9025L2.16667 3L2.16667 13C2.16669 13.2041 2.24163 13.4011 2.37726 13.5536C2.5129 13.7062 2.69979 13.8036 2.9025 13.8275L3 13.8333ZM6.65583 10.325L6.5775 10.2558L4.91083 8.58917C4.76735 8.44567 4.68116 8.25476 4.66843 8.05223C4.65569 7.84971 4.71729 7.6495 4.84167 7.48917L4.91083 7.41083L6.5775 5.74417C6.72747 5.59471 6.9287 5.50794 7.14032 5.50148C7.35194 5.49502 7.55809 5.56935 7.7169 5.70937C7.8757 5.8494 7.97525 6.04463 7.99533 6.25539C8.01541 6.46616 7.95451 6.67667 7.825 6.84417L7.75583 6.9225L6.67917 8L7.75583 9.0775C7.89931 9.22099 7.98551 9.41191 7.99824 9.61443C8.01097 9.81695 7.94938 10.0172 7.825 10.1775L7.75583 10.2558C7.61234 10.3993 7.42142 10.4855 7.2189 10.4982C7.01638 10.511 6.81617 10.4494 6.65583 10.325Z"/>
+  </svg>
+  <span class="pst-collapse-sidebar-label">Collapse Sidebar</span>
+  <span class="pst-expand-sidebar-label">Expand Sidebar</span>
+</button></div>
+        <div class="sidebar-primary-item">
+
+<nav class="bd-docs-nav bd-links"
+     aria-label="Section Navigation">
+  <p class="bd-links__title" role="heading" aria-level="1">Section Navigation</p>
+  <div class="bd-toc-item navbar-nav"><ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="cpp.base.html">Base</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cpp.manipulate.html">Manipulate</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cpp.rby1.html">RBY1</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Program</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cpp.plugin.html">Plugin</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cpp.types.html">Argument Types</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cpp.internals.html">Internals</a></li>
+</ul>
+</div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-home"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="cpp.html" class="nav-link">C++ SDK</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">Program</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section id="program">
+<h1>Program<a class="headerlink" href="#program" title="Link to this heading">#</a></h1>
+<div class="highlight-cpp notranslate"><div class="highlight"><pre><span></span><span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;rainbow/rb_sdk/program/rb_program_sdk.hpp&gt;</span>
+</pre></div>
+</div>
+<section id="sdk">
+<h2>SDK<a class="headerlink" href="#sdk" title="Link to this heading">#</a></h2>
+<dl class="cpp class">
+<dt class="sig sig-object cpp" id="_CPPv412RBProgramSDK">
+<span id="_CPPv312RBProgramSDK"></span><span id="_CPPv212RBProgramSDK"></span><span id="RBProgramSDK"></span><span class="target" id="classRBProgramSDK"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">RBProgramSDK</span></span></span><span class="w"> </span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="k"><span class="pre">public</span></span><span class="w"> </span><a class="reference internal" href="cpp.base.html#_CPPv49RBBaseSDK" title="RBBaseSDK"><span class="n"><span class="pre">RBBaseSDK</span></span></a><a class="headerlink" href="#_CPPv412RBProgramSDK" title="Link to this definition">#</a><br /></dt>
+<dd><p>Program-level tools: logs, dialogs, waits, variables, and plugins. </p>
+<p>Includes program logs (log), pop-up dialogs and user input (alarm, alarm_or_halt, user_input, user_select, debug_variables), waits (simple_wait, wait), program variables and scripts (set_variables, make_script), stopping or pausing every running program (all_stop, all_pause), switching programs (change_program), protocol interface calls (interface), and running plugins (plugin_execute). Not the same as <a class="reference internal" href="cpp.manipulate.html#classRBManipulateSDK_1ac35dcdea50cee566c5d3287e3620dba0"><span class="std std-ref">RBManipulateSDK.program</span></a>, which controls the arm’s program flow.</p>
+<p>Create it like any SDK object. On the robot it works right away; on another computer call <a class="reference internal" href="cpp.base.html#classRBBaseSDK_1aa153fd99e76b8bbf70dee8899eaf4b5c"><span class="std std-ref">connect()</span></a> once first. Python keeps one object per process (constructing it again returns the same object); call <a class="reference internal" href="cpp.base.html#classRBBaseSDK_1a834d69b47dd651ab23de881488b9241d"><span class="std std-ref">close()</span></a> when done.</p>
+<p>Example: <div class="highlight-default notranslate"><div class="highlight"><pre><span></span>#include &lt;rainbow/rb_sdk/program/rb_program_sdk.hpp&gt;
+
+RBProgramSDK prog;
+prog.log(&quot;pick done&quot;, &quot;C500920&quot;, &quot;INFO&quot;);
+prog.alarm(&quot;Check part&quot;, &quot;Part missing on tray 2&quot;, &quot;C500920&quot;);
+auto inputs = prog.get_digital_input(&quot;C500920&quot;);  // empty if the robot is not running
+if (inputs &amp;&amp; !inputs-&gt;empty() &amp;&amp; (*inputs)[0] == 1)  // digital input 0 is on
+  prog.log(&quot;sensor 0 on&quot;, &quot;C500920&quot;, &quot;INFO&quot;);
+</pre></div>
+</div>
+</p>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-functions">Public Functions</p>
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N12RBProgramSDK3logERKNSt6stringERKNSt6stringERKNSt6stringEb18FlowManagerArgsPtr">
+<span id="_CPPv3N12RBProgramSDK3logERKNSt6stringERKNSt6stringERKNSt6stringEb18FlowManagerArgsPtr"></span><span id="_CPPv2N12RBProgramSDK3logERKNSt6stringERKNSt6stringERKNSt6stringEb18FlowManagerArgsPtr"></span><span id="RBProgramSDK::log__ssCR.ssCR.ssCR.b.FlowManagerArgsPtr"></span><span class="target" id="classRBProgramSDK_1a1b7f62173530ce96de253108dcb5ef75"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">log</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">content</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">robot_model</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">level</span></span>, <span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">disable_db</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">false</span></span>, <a class="reference internal" href="cpp.base.html#_CPPv418FlowManagerArgsPtr" title="FlowManagerArgsPtr"><span class="n"><span class="pre">FlowManagerArgsPtr</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">flow_manager_args</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">nullptr</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N12RBProgramSDK3logERKNSt6stringERKNSt6stringERKNSt6stringEb18FlowManagerArgsPtr" title="Link to this definition">#</a><br /></dt>
+<dd><p>Emits a program log entry.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>content</strong> – Log message content. </p></li>
+<li><p><strong>robot_model</strong> – Name of the robot model this log entry is associated with. </p></li>
+<li><p><strong>level</strong> – Log level (“INFO”, “WARNING”, “ERROR”, “USER”, “DEBUG”, or “GENERAL”). </p></li>
+<li><p><strong>disable_db</strong> – Unused (kept for parity with the Python original, which also never reads this parameter). </p></li>
+<li><p><strong>flow_manager_args</strong> – Internal; used by the program runner. Leave unset. </p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N12RBProgramSDK7get_rpcERKNSt6stringE">
+<span id="_CPPv3N12RBProgramSDK7get_rpcERKNSt6stringE"></span><span id="_CPPv2N12RBProgramSDK7get_rpcERKNSt6stringE"></span><span id="RBProgramSDK::get_rpc__ssCR"></span><span class="target" id="classRBProgramSDK_1aa4c65e7976a8e0a7c863520ceb5c104e"></span><span class="n"><span class="pre">RpcManager</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="sig-name descname"><span class="n"><span class="pre">get_rpc</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">module_name</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N12RBProgramSDK7get_rpcERKNSt6stringE" title="Link to this definition">#</a><br /></dt>
+<dd><p>Returns the RpcManager registered for <code class="docutils literal notranslate"><span class="pre">module_name</span></code>, creating it on first use.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>module_name</strong> – Task id used as the RpcManager cache key. </p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>The RpcManager instance for <code class="docutils literal notranslate"><span class="pre">module_name</span></code>, owned by rpc_managers_. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N12RBProgramSDK13set_variablesERKN8nlohmann4jsonE18FlowManagerArgsPtr">
+<span id="_CPPv3N12RBProgramSDK13set_variablesERKN8nlohmann4jsonE18FlowManagerArgsPtr"></span><span id="_CPPv2N12RBProgramSDK13set_variablesERKN8nlohmann4jsonE18FlowManagerArgsPtr"></span><span id="RBProgramSDK::set_variables__nlohmann::jsonCR.FlowManagerArgsPtr"></span><span class="target" id="classRBProgramSDK_1a995a2328c65cf01a360fa3f9b74ddec4"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">set_variables</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">nlohmann</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">json</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">variables</span></span>, <a class="reference internal" href="cpp.base.html#_CPPv418FlowManagerArgsPtr" title="FlowManagerArgsPtr"><span class="n"><span class="pre">FlowManagerArgsPtr</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">flow_manager_args</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">nullptr</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N12RBProgramSDK13set_variablesERKN8nlohmann4jsonE18FlowManagerArgsPtr" title="Link to this definition">#</a><br /></dt>
+<dd><p>Initializes local task variables from their configured init values.</p>
+<p>Used by the program runner; called directly it returns immediately without touching <code class="docutils literal notranslate"><span class="pre">variables</span></code>.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>variables</strong> – List of variable definition dicts, each carrying an “init_value” key, in the same order as the task’s declared variables. </p></li>
+<li><p><strong>flow_manager_args</strong> – Internal; used by the program runner. Leave unset. </p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N12RBProgramSDK11make_scriptERKNSt6stringENSt8optionalINSt6stringEEE18FlowManagerArgsPtr">
+<span id="_CPPv3N12RBProgramSDK11make_scriptERKNSt6stringENSt8optionalINSt6stringEEE18FlowManagerArgsPtr"></span><span id="_CPPv2N12RBProgramSDK11make_scriptERKNSt6stringENSt8optionalINSt6stringEEE18FlowManagerArgsPtr"></span><span id="RBProgramSDK::make_script__ssCR.std::optional:ss:.FlowManagerArgsPtr"></span><span class="target" id="classRBProgramSDK_1a30aeee4a39dd955d06c80e2cabb08830"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">make_script</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">mode</span></span>, <span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">optional</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">contents</span></span>, <a class="reference internal" href="cpp.base.html#_CPPv418FlowManagerArgsPtr" title="FlowManagerArgsPtr"><span class="n"><span class="pre">FlowManagerArgsPtr</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">flow_manager_args</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">nullptr</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N12RBProgramSDK11make_scriptERKNSt6stringENSt8optionalINSt6stringEEE18FlowManagerArgsPtr" title="Link to this definition">#</a><br /></dt>
+<dd><p>Runs a program script step, in either GENERAL or ADVANCED mode.</p>
+<p>Used by the program runner; called directly it returns immediately without running anything.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>mode</strong> – “GENERAL” or “ADVANCED”. </p></li>
+<li><p><strong>contents</strong> – ADVANCED-mode script source. Required when <code class="docutils literal notranslate"><span class="pre">mode</span></code> is “ADVANCED”. </p></li>
+<li><p><strong>flow_manager_args</strong> – Internal; used by the program runner. Leave unset.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Throws<span class="colon">:</span></dt>
+<dd class="field-even"><p><span><span class="cpp-expr sig sig-inline cpp"><span class="n">std</span><span class="p">::</span><span class="n">runtime_error</span></span></span> – If GENERAL mode is missing “general_contents”, or ADVANCED mode is missing <code class="docutils literal notranslate"><span class="pre">contents</span></code>. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N12RBProgramSDK11simple_waitEd18FlowManagerArgsPtr">
+<span id="_CPPv3N12RBProgramSDK11simple_waitEd18FlowManagerArgsPtr"></span><span id="_CPPv2N12RBProgramSDK11simple_waitEd18FlowManagerArgsPtr"></span><span id="RBProgramSDK::simple_wait__double.FlowManagerArgsPtr"></span><span class="target" id="classRBProgramSDK_1a7521e5dc0355ea398a2bb08009af3cd2"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">simple_wait</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">second</span></span>, <a class="reference internal" href="cpp.base.html#_CPPv418FlowManagerArgsPtr" title="FlowManagerArgsPtr"><span class="n"><span class="pre">FlowManagerArgsPtr</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">flow_manager_args</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">nullptr</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N12RBProgramSDK11simple_waitEd18FlowManagerArgsPtr" title="Link to this definition">#</a><br /></dt>
+<dd><p>Blocks the calling thread for <code class="docutils literal notranslate"><span class="pre">second</span></code> seconds.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>second</strong> – Seconds to wait. Must be greater than 0. </p></li>
+<li><p><strong>flow_manager_args</strong> – Internal; used by the program runner. Leave unset.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Throws<span class="colon">:</span></dt>
+<dd class="field-even"><p><span><span class="cpp-expr sig sig-inline cpp"><span class="n">std</span><span class="p">::</span><span class="n">runtime_error</span></span></span> – If <code class="docutils literal notranslate"><span class="pre">second</span></code> &lt;= 0. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N12RBProgramSDK9all_pauseE18FlowManagerArgsPtr">
+<span id="_CPPv3N12RBProgramSDK9all_pauseE18FlowManagerArgsPtr"></span><span id="_CPPv2N12RBProgramSDK9all_pauseE18FlowManagerArgsPtr"></span><span id="RBProgramSDK::all_pause__FlowManagerArgsPtr"></span><span class="target" id="classRBProgramSDK_1afed33cd562fa24a11a970cdf6fed79f1"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">all_pause</span></span></span><span class="sig-paren">(</span><a class="reference internal" href="cpp.base.html#_CPPv418FlowManagerArgsPtr" title="FlowManagerArgsPtr"><span class="n"><span class="pre">FlowManagerArgsPtr</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">flow_manager_args</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">nullptr</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N12RBProgramSDK9all_pauseE18FlowManagerArgsPtr" title="Link to this definition">#</a><br /></dt>
+<dd><p>Pauses every running program process on this robot.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>flow_manager_args</strong> – Internal; used by the program runner. Leave unset. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N12RBProgramSDK8all_stopE18FlowManagerArgsPtr">
+<span id="_CPPv3N12RBProgramSDK8all_stopE18FlowManagerArgsPtr"></span><span id="_CPPv2N12RBProgramSDK8all_stopE18FlowManagerArgsPtr"></span><span id="RBProgramSDK::all_stop__FlowManagerArgsPtr"></span><span class="target" id="classRBProgramSDK_1a57b022f5615ee2fe8f28e76d9c3f6bd0"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">all_stop</span></span></span><span class="sig-paren">(</span><a class="reference internal" href="cpp.base.html#_CPPv418FlowManagerArgsPtr" title="FlowManagerArgsPtr"><span class="n"><span class="pre">FlowManagerArgsPtr</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">flow_manager_args</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">nullptr</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N12RBProgramSDK8all_stopE18FlowManagerArgsPtr" title="Link to this definition">#</a><br /></dt>
+<dd><p>Stops every running program process on this robot.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>flow_manager_args</strong> – Internal; used by the program runner. Leave unset. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N12RBProgramSDK20program_flow_controlERKNSt6stringERKNSt6stringE18FlowManagerArgsPtr">
+<span id="_CPPv3N12RBProgramSDK20program_flow_controlERKNSt6stringERKNSt6stringE18FlowManagerArgsPtr"></span><span id="_CPPv2N12RBProgramSDK20program_flow_controlERKNSt6stringERKNSt6stringE18FlowManagerArgsPtr"></span><span id="RBProgramSDK::program_flow_control__ssCR.ssCR.FlowManagerArgsPtr"></span><span class="target" id="classRBProgramSDK_1a2dde39162321a4120c809c1cca5e419a"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">program_flow_control</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">robot_model</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">option</span></span>, <a class="reference internal" href="cpp.base.html#_CPPv418FlowManagerArgsPtr" title="FlowManagerArgsPtr"><span class="n"><span class="pre">FlowManagerArgsPtr</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">flow_manager_args</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">nullptr</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N12RBProgramSDK20program_flow_controlERKNSt6stringERKNSt6stringE18FlowManagerArgsPtr" title="Link to this definition">#</a><br /></dt>
+<dd><p>Pauses, stops, or resumes running programs.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>robot_model</strong> – Name of the robot model whose programs “PAUSE”, “STOP” and “RESUME” act on. </p></li>
+<li><p><strong>option</strong> – “ALL_PAUSE”, “ALL_STOP” or “ALL_RESUME” act on every robot’s programs; “PAUSE”, “STOP” or “RESUME” act only on <code class="docutils literal notranslate"><span class="pre">robot_model's</span></code>. A pause also pauses the calling step, which returns once it is resumed. </p></li>
+<li><p><strong>flow_manager_args</strong> – Internal; used by the program runner. Leave unset.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Throws<span class="colon">:</span></dt>
+<dd class="field-even"><p><span><span class="cpp-expr sig sig-inline cpp"><span class="n">std</span><span class="p">::</span><span class="n">invalid_argument</span></span></span> – If <code class="docutils literal notranslate"><span class="pre">option</span></code> is none of the above, or <code class="docutils literal notranslate"><span class="pre">robot_model</span></code> is empty for a single-robot option. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N12RBProgramSDK5alarmERKNSt6stringERKNSt6stringERKNSt6stringE18FlowManagerArgsPtr">
+<span id="_CPPv3N12RBProgramSDK5alarmERKNSt6stringERKNSt6stringERKNSt6stringE18FlowManagerArgsPtr"></span><span id="_CPPv2N12RBProgramSDK5alarmERKNSt6stringERKNSt6stringERKNSt6stringE18FlowManagerArgsPtr"></span><span id="RBProgramSDK::alarm__ssCR.ssCR.ssCR.FlowManagerArgsPtr"></span><span class="target" id="classRBProgramSDK_1a1590bab391a8e67f1afa0ec4266ff75d"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">alarm</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">title</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">content</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">robot_model</span></span>, <a class="reference internal" href="cpp.base.html#_CPPv418FlowManagerArgsPtr" title="FlowManagerArgsPtr"><span class="n"><span class="pre">FlowManagerArgsPtr</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">flow_manager_args</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">nullptr</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N12RBProgramSDK5alarmERKNSt6stringERKNSt6stringERKNSt6stringE18FlowManagerArgsPtr" title="Link to this definition">#</a><br /></dt>
+<dd><p>Publishes a program dialog alarm.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>title</strong> – Dialog title. Falls back to “No Title” when empty. </p></li>
+<li><p><strong>content</strong> – Dialog content. </p></li>
+<li><p><strong>robot_model</strong> – Name of the robot model. </p></li>
+<li><p><strong>flow_manager_args</strong> – Internal; used by the program runner. Leave unset. </p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N12RBProgramSDK13alarm_or_haltERKNSt6stringERKNSt6stringEbbRKNSt6stringERKN8nlohmann4jsonERKN8nlohmann4jsonE18FlowManagerArgsPtrb">
+<span id="_CPPv3N12RBProgramSDK13alarm_or_haltERKNSt6stringERKNSt6stringEbbRKNSt6stringERKN8nlohmann4jsonERKN8nlohmann4jsonE18FlowManagerArgsPtrb"></span><span id="_CPPv2N12RBProgramSDK13alarm_or_haltERKNSt6stringERKNSt6stringEbbRKNSt6stringERKN8nlohmann4jsonERKN8nlohmann4jsonE18FlowManagerArgsPtrb"></span><span id="RBProgramSDK::alarm_or_halt__ssCR.ssCR.b.b.ssCR.nlohmann::jsonCR.nlohmann::jsonCR.FlowManagerArgsPtr.b"></span><span class="target" id="classRBProgramSDK_1acd01acede3dcb460e4823a55abf042a2"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">alarm_or_halt</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">robot_model</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">option</span></span>, <span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">save_log</span></span>, <span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">is_only_at_ui</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">pause_option</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">nlohmann</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">json</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">title</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">nlohmann</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">json</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">content</span></span>, <a class="reference internal" href="cpp.base.html#_CPPv418FlowManagerArgsPtr" title="FlowManagerArgsPtr"><span class="n"><span class="pre">FlowManagerArgsPtr</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">flow_manager_args</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">nullptr</span></span>, <span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">is_only_ui_execution</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">false</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N12RBProgramSDK13alarm_or_haltERKNSt6stringERKNSt6stringEbbRKNSt6stringERKN8nlohmann4jsonERKN8nlohmann4jsonE18FlowManagerArgsPtrb" title="Link to this definition">#</a><br /></dt>
+<dd><p>Raises an alarm and/or halts execution, depending on <code class="docutils literal notranslate"><span class="pre">option</span></code>.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Called directly, only “ALARM” (publish the dialog) and <code class="docutils literal notranslate"><span class="pre">save_log</span></code> take effect; the halt and pause options act on a running program and do nothing here. </p>
+</div>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>robot_model</strong> – Name of the robot model. </p></li>
+<li><p><strong>option</strong> – “ALARM” (publish an alarm dialog), “HALT” (stop the step’s context), “FOLDER_HALT” (break out of the enclosing folder), or “SUB_PROGRAM_HALT” (halt the enclosing sub task). </p></li>
+<li><p><strong>save_log</strong> – If true, also emits a USER-level log entry with <code class="docutils literal notranslate"><span class="pre">content</span></code> (or <code class="docutils literal notranslate"><span class="pre">title</span></code> if <code class="docutils literal notranslate"><span class="pre">content</span></code> is None). </p></li>
+<li><p><strong>is_only_at_ui</strong> – If true, the call is skipped unless a Muscat UI client (including the robot’s kiosk screen) is connected. Ignored when called directly. </p></li>
+<li><p><strong>pause_option</strong> – “ALL” (pause every process) or “CURRENT” (pause only this context). Only consulted when <code class="docutils literal notranslate"><span class="pre">option</span></code> resolves to a pause. </p></li>
+<li><p><strong>title</strong> – Alarm dialog title (used when <code class="docutils literal notranslate"><span class="pre">option</span></code> is “ALARM”, and as the log fallback content when <code class="docutils literal notranslate"><span class="pre">save_log</span></code> is set and <code class="docutils literal notranslate"><span class="pre">content</span></code> is None). </p></li>
+<li><p><strong>content</strong> – Alarm dialog / log content. </p></li>
+<li><p><strong>flow_manager_args</strong> – Internal; used by the program runner. Leave unset. </p></li>
+<li><p><strong>is_only_ui_execution</strong> – If true, the call is skipped unless the program was started from the UI. Ignored when called directly.</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N12RBProgramSDK15debug_variablesERKNSt6stringERKNSt6stringEbRKN8nlohmann4jsonERKN8nlohmann4jsonERKNSt6stringE18FlowManagerArgsPtrb">
+<span id="_CPPv3N12RBProgramSDK15debug_variablesERKNSt6stringERKNSt6stringEbRKN8nlohmann4jsonERKN8nlohmann4jsonERKNSt6stringE18FlowManagerArgsPtrb"></span><span id="_CPPv2N12RBProgramSDK15debug_variablesERKNSt6stringERKNSt6stringEbRKN8nlohmann4jsonERKN8nlohmann4jsonERKNSt6stringE18FlowManagerArgsPtrb"></span><span id="RBProgramSDK::debug_variables__ssCR.ssCR.b.nlohmann::jsonCR.nlohmann::jsonCR.ssCR.FlowManagerArgsPtr.b"></span><span class="target" id="classRBProgramSDK_1a7433f5837df2e6b0dbf6b8cbdfd0e2bc"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">debug_variables</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">robot_model</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">option</span></span>, <span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">is_only_at_ui</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">nlohmann</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">json</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">variables</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">nlohmann</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">json</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">log_content</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">pause_option</span></span>, <a class="reference internal" href="cpp.base.html#_CPPv418FlowManagerArgsPtr" title="FlowManagerArgsPtr"><span class="n"><span class="pre">FlowManagerArgsPtr</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">flow_manager_args</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">nullptr</span></span>, <span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">is_only_ui_execution</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">false</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N12RBProgramSDK15debug_variablesERKNSt6stringERKNSt6stringEbRKN8nlohmann4jsonERKN8nlohmann4jsonERKNSt6stringE18FlowManagerArgsPtrb" title="Link to this definition">#</a><br /></dt>
+<dd><p>Reports the current values of <code class="docutils literal notranslate"><span class="pre">variables</span></code> for debugging, then pauses.</p>
+<p>Used by the program runner; called directly it returns immediately.</p>
+<p>Compares each variable’s raw (pre-evaluation) string against its evaluated JSON value; numeric values/lists are rounded to 3 decimals for display, and unchanged variables are reported as “Undefined”.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>robot_model</strong> – Name of the robot model. </p></li>
+<li><p><strong>option</strong> – “DIALOG” (publish a single alarm dialog listing every variable) or “LOG” (emit one USER-level log entry per variable). </p></li>
+<li><p><strong>is_only_at_ui</strong> – If true, the call is skipped unless a Muscat UI client (including the robot’s kiosk screen) is connected. Ignored when called directly. </p></li>
+<li><p><strong>variables</strong> – Evaluated current variable values, in the same order as the step’s raw “variables” list. </p></li>
+<li><p><strong>log_content</strong> – Optional extra USER-level log entry (any value; non-str is JSON-encoded) appended after the per-variable LOG entries. </p></li>
+<li><p><strong>pause_option</strong> – “ALL” (pause every process) or “CURRENT” (pause only this context). </p></li>
+<li><p><strong>flow_manager_args</strong> – Internal; used by the program runner. Leave unset. </p></li>
+<li><p><strong>is_only_ui_execution</strong> – If true, the call is skipped unless the program was started from the UI. Ignored when called directly. </p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N12RBProgramSDK10user_inputERKNSt6stringERKN8nlohmann4jsonERKNSt6stringE18FlowManagerArgsPtrbb">
+<span id="_CPPv3N12RBProgramSDK10user_inputERKNSt6stringERKN8nlohmann4jsonERKNSt6stringE18FlowManagerArgsPtrbb"></span><span id="_CPPv2N12RBProgramSDK10user_inputERKNSt6stringERKN8nlohmann4jsonERKNSt6stringE18FlowManagerArgsPtrbb"></span><span id="RBProgramSDK::user_input__ssCR.nlohmann::jsonCR.ssCR.FlowManagerArgsPtr.b.b"></span><span class="target" id="classRBProgramSDK_1a8f9b95bcc5b5bf4541f11ef9b9872b9c"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">user_input</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">robot_model</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">nlohmann</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">json</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">var_selection</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">var_form</span></span>, <a class="reference internal" href="cpp.base.html#_CPPv418FlowManagerArgsPtr" title="FlowManagerArgsPtr"><span class="n"><span class="pre">FlowManagerArgsPtr</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">flow_manager_args</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">nullptr</span></span>, <span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">is_only_at_ui</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">false</span></span>, <span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">is_only_ui_execution</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">false</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N12RBProgramSDK10user_inputERKNSt6stringERKN8nlohmann4jsonERKNSt6stringE18FlowManagerArgsPtrbb" title="Link to this definition">#</a><br /></dt>
+<dd><p>Publishes a “user input” prompt dialog and pauses the step until the operator supplies a value (resumed out-of-band via the program service’s change_user_input_value endpoint).</p>
+<p>Used by the program runner; called directly it returns immediately without publishing a dialog.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>robot_model</strong> – Name of the robot model. </p></li>
+<li><p><strong>var_form</strong> – Input widget kind: “STRING” (default), “NUMERIC”, “BOOLEAN”, “LIST”, “DICTIONARY”, or “VAR”. Only used to tag the alarm title (<code class="docutils literal notranslate"><span class="pre">USER_INPUT_{var_form}</span></code>). </p></li>
+<li><p><strong>var_selection</strong> – Resolved value of the target variable. Any JSON type is accepted; it is stringified for the dialog. </p></li>
+<li><p><strong>flow_manager_args</strong> – Internal; used by the program runner. Leave unset. </p></li>
+<li><p><strong>is_only_at_ui</strong> – If true, the call is skipped unless a Muscat UI client (including the robot’s kiosk screen) is connected. </p></li>
+<li><p><strong>is_only_ui_execution</strong> – If true, the call is skipped unless the program was started from the UI. </p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N12RBProgramSDK11user_selectERKNSt6stringERKN8nlohmann4jsonERKN8nlohmann4jsonERKN8nlohmann4jsonERKN8nlohmann4jsonERKN8nlohmann4jsonE18FlowManagerArgsPtr">
+<span id="_CPPv3N12RBProgramSDK11user_selectERKNSt6stringERKN8nlohmann4jsonERKN8nlohmann4jsonERKN8nlohmann4jsonERKN8nlohmann4jsonERKN8nlohmann4jsonE18FlowManagerArgsPtr"></span><span id="_CPPv2N12RBProgramSDK11user_selectERKNSt6stringERKN8nlohmann4jsonERKN8nlohmann4jsonERKN8nlohmann4jsonERKN8nlohmann4jsonERKN8nlohmann4jsonE18FlowManagerArgsPtr"></span><span id="RBProgramSDK::user_select__ssCR.nlohmann::jsonCR.nlohmann::jsonCR.nlohmann::jsonCR.nlohmann::jsonCR.nlohmann::jsonCR.FlowManagerArgsPtr"></span><span class="target" id="classRBProgramSDK_1a3fbaf4df4f152db99db0f98c0f8b12e5"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">user_select</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">robot_model</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">nlohmann</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">json</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">ask_ment</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">nlohmann</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">json</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">var_name</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">nlohmann</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">json</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">content</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">nlohmann</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">json</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">timeout</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">nlohmann</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">json</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">disconn_timeout</span></span>, <a class="reference internal" href="cpp.base.html#_CPPv418FlowManagerArgsPtr" title="FlowManagerArgsPtr"><span class="n"><span class="pre">FlowManagerArgsPtr</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">flow_manager_args</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">nullptr</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N12RBProgramSDK11user_selectERKNSt6stringERKN8nlohmann4jsonERKN8nlohmann4jsonERKN8nlohmann4jsonERKN8nlohmann4jsonERKN8nlohmann4jsonE18FlowManagerArgsPtr" title="Link to this definition">#</a><br /></dt>
+<dd><p>Publishes a “user select” prompt dialog and pauses the step until the operator picks one of <code class="docutils literal notranslate"><span class="pre">content</span></code> (resumed out-of-band via the program service’s set_user_select_value endpoint).</p>
+<p>Mirrors program.py::RBProgramSDK.user_select: the dialog content is <code class="docutils literal notranslate"><span class="pre">json.dumps([var_name,</span> <span class="pre">timeout,</span> <span class="pre">disconn_timeout,</span> <span class="pre">content])</span></code>.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Called directly, the dialog is published and the call returns without waiting for the operator. </p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>ask_ment/var_name/content/timeout/disconn_timeout are accepted as JSON values of any type (e.g. int 60 or string <code class="docutils literal notranslate"><span class="pre">&quot;60&quot;</span></code>) and normalized to the expected C++ type before serialization. </p>
+</div>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>robot_model</strong> – Name of the robot model. </p></li>
+<li><p><strong>ask_ment</strong> – Prompt text, used to tag the alarm title (<code class="docutils literal notranslate"><span class="pre">USER_SELECT_{ask_ment}</span></code>). </p></li>
+<li><p><strong>var_name</strong> – Name of the variable that will receive the choice. </p></li>
+<li><p><strong>content</strong> – Selectable option strings. </p></li>
+<li><p><strong>timeout</strong> – Seconds before the select auto-resolves. </p></li>
+<li><p><strong>disconn_timeout</strong> – Behavior label when the operator UI disconnects. </p></li>
+<li><p><strong>flow_manager_args</strong> – Internal; used by the program runner. Leave unset.</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N12RBProgramSDK17get_digital_inputERKNSt6stringE">
+<span id="_CPPv3N12RBProgramSDK17get_digital_inputERKNSt6stringE"></span><span id="_CPPv2N12RBProgramSDK17get_digital_inputERKNSt6stringE"></span><span id="RBProgramSDK::get_digital_input__ssCR"></span><span class="target" id="classRBProgramSDK_1a6e31e6917452609a3ed377f1cb110eda"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">optional</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">vector</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">int8_t</span></span><span class="p"><span class="pre">&gt;</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">get_digital_input</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">robot_model</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N12RBProgramSDK17get_digital_inputERKNSt6stringE" title="Link to this definition">#</a><br /></dt>
+<dd><p>Queries the digital input state of <code class="docutils literal notranslate"><span class="pre">robot_model</span></code>.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>robot_model</strong> – Name of the robot model. </p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>The digital input list, or std::nullopt if the robot has no <code class="docutils literal notranslate"><span class="pre">{robot_model}/get_digital_input</span></code> zenoh queryable (e.g. not connected / not running). </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N12RBProgramSDK9interfaceERKNSt6stringEN6muscat21InterfacePayloadUnionE18FlowManagerArgsPtr">
+<span id="_CPPv3N12RBProgramSDK9interfaceERKNSt6stringEN6muscat21InterfacePayloadUnionE18FlowManagerArgsPtr"></span><span id="_CPPv2N12RBProgramSDK9interfaceERKNSt6stringEN6muscat21InterfacePayloadUnionE18FlowManagerArgsPtr"></span><span id="RBProgramSDK::interface__ssCR.muscat::InterfacePayloadUnion.FlowManagerArgsPtr"></span><span class="target" id="classRBProgramSDK_1ade5cfd82f98418d2aaa5c63acc683e49"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">interface</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">option</span></span>, <span class="n"><span class="pre">muscat</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">InterfacePayloadUnion</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">data</span></span>, <a class="reference internal" href="cpp.base.html#_CPPv418FlowManagerArgsPtr" title="FlowManagerArgsPtr"><span class="n"><span class="pre">FlowManagerArgsPtr</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">flow_manager_args</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">nullptr</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N12RBProgramSDK9interfaceERKNSt6stringEN6muscat21InterfacePayloadUnionE18FlowManagerArgsPtr" title="Link to this definition">#</a><br /></dt>
+<dd><p>Dispatches a protocol interface call (Modbus/MC/XGT/socket) via the native RpcManager cached in rpc_managers_ (key “unknown_module” when called directly).</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>option</strong> – “MODBUS_CLIENT”, “MC_PROTOCOL”, “XGT_PROTOCOL”, or “SOCKET_INTERFACE”. </p></li>
+<li><p><strong>data</strong> – Protocol payload generated from manipulate.fbs. Must contain a non-empty “server_ip” and a “type” of “READ”/”WRITE” (plus “CONNECT” for SOCKET_INTERFACE). </p></li>
+<li><p><strong>flow_manager_args</strong> – Internal; used by the program runner. Leave unset.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Throws<span class="colon">:</span></dt>
+<dd class="field-even"><p><span><span class="cpp-expr sig sig-inline cpp"><span class="n">std</span><span class="p">::</span><span class="n">runtime_error</span></span></span> – If <code class="docutils literal notranslate"><span class="pre">option</span></code> or <code class="docutils literal notranslate"><span class="pre">data</span></code>[“type”] is unsupported for the given <code class="docutils literal notranslate"><span class="pre">option</span></code>. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N12RBProgramSDK4waitERKNSt6stringERKNSt6stringERKNSt6stringENSt8optionalIdEENSt8optionalI28ProgramDigitalInputConditionEENSt8optionalIdEE18FlowManagerArgsPtr">
+<span id="_CPPv3N12RBProgramSDK4waitERKNSt6stringERKNSt6stringERKNSt6stringENSt8optionalIdEENSt8optionalI28ProgramDigitalInputConditionEENSt8optionalIdEE18FlowManagerArgsPtr"></span><span id="_CPPv2N12RBProgramSDK4waitERKNSt6stringERKNSt6stringERKNSt6stringENSt8optionalIdEENSt8optionalI28ProgramDigitalInputConditionEENSt8optionalIdEE18FlowManagerArgsPtr"></span><span id="RBProgramSDK::wait__ssCR.ssCR.ssCR.std::optional:double:.std::optional:ProgramDigitalInputCondition:.std::optional:double:.FlowManagerArgsPtr"></span><span class="target" id="classRBProgramSDK_1ac936f38109314775358c9b8633135888"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">wait</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">robot_model</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">wait_type</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">mode</span></span>, <span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">optional</span></span><span class="p"><span class="pre">&lt;</span></span><span class="kt"><span class="pre">double</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">second</span></span>, <span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">optional</span></span><span class="p"><span class="pre">&lt;</span></span><a class="reference internal" href="#_CPPv428ProgramDigitalInputCondition" title="ProgramDigitalInputCondition"><span class="n"><span class="pre">ProgramDigitalInputCondition</span></span></a><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">digital_input</span></span>, <span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">optional</span></span><span class="p"><span class="pre">&lt;</span></span><span class="kt"><span class="pre">double</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">time_out</span></span>, <a class="reference internal" href="cpp.base.html#_CPPv418FlowManagerArgsPtr" title="FlowManagerArgsPtr"><span class="n"><span class="pre">FlowManagerArgsPtr</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">flow_manager_args</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">nullptr</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N12RBProgramSDK4waitERKNSt6stringERKNSt6stringERKNSt6stringENSt8optionalIdEENSt8optionalI28ProgramDigitalInputConditionEENSt8optionalIdEE18FlowManagerArgsPtr" title="Link to this definition">#</a><br /></dt>
+<dd><p>Blocks until the requested wait condition is satisfied (or times out), polling for stop requests every 10ms.</p>
+<p>Used by the program runner; called directly it returns immediately without waiting.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>robot_model</strong> – Name of the robot model (used for DIGITAL_INPUT polling). </p></li>
+<li><p><strong>wait_type</strong> – “TIME” (delegates to <a class="reference internal" href="#classRBProgramSDK_1a7521e5dc0355ea398a2bb08009af3cd2"><span class="std std-ref">simple_wait()</span></a>), “HOLDING” (wait while the condition holds), or “EXIT” (wait until the condition becomes true / the digital input matches). </p></li>
+<li><p><strong>mode</strong> – “GENERAL” (evaluate the step’s “condition” expression) or “DIGITAL_INPUT” (poll <a class="reference internal" href="#classRBProgramSDK_1a6e31e6917452609a3ed377f1cb110eda"><span class="std std-ref">get_digital_input()</span></a> against <code class="docutils literal notranslate"><span class="pre">digital_input's</span></code> expected signal pattern). </p></li>
+<li><p><strong>second</strong> – Wait duration in seconds, used only when <code class="docutils literal notranslate"><span class="pre">wait_type</span></code> is “TIME”. </p></li>
+<li><p><strong>digital_input</strong> – Digital input condition dict (“signal” list and optional “logical_operator”, “AND” by default). Required when <code class="docutils literal notranslate"><span class="pre">mode</span></code> is “DIGITAL_INPUT”. </p></li>
+<li><p><strong>time_out</strong> – Optional timeout in seconds; the wait loop breaks once elapsed time reaches this value, regardless of whether the condition was satisfied. </p></li>
+<li><p><strong>flow_manager_args</strong> – Internal; used by the program runner. Leave unset. </p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N12RBProgramSDK14change_programENSt8optionalINSt6stringEEENSt8optionalINSt6stringEEE18FlowManagerArgsPtr">
+<span id="_CPPv3N12RBProgramSDK14change_programENSt8optionalINSt6stringEEENSt8optionalINSt6stringEEE18FlowManagerArgsPtr"></span><span id="_CPPv2N12RBProgramSDK14change_programENSt8optionalINSt6stringEEENSt8optionalINSt6stringEEE18FlowManagerArgsPtr"></span><span id="RBProgramSDK::change_program__std::optional:ss:.std::optional:ss:.FlowManagerArgsPtr"></span><span class="target" id="classRBProgramSDK_1a84a90878901b6fbecc5ee5880989185b"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">change_program</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">optional</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">program_id</span></span>, <span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">optional</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">program_name</span></span>, <a class="reference internal" href="cpp.base.html#_CPPv418FlowManagerArgsPtr" title="FlowManagerArgsPtr"><span class="n"><span class="pre">FlowManagerArgsPtr</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">flow_manager_args</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">nullptr</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N12RBProgramSDK14change_programENSt8optionalINSt6stringEEENSt8optionalINSt6stringEEE18FlowManagerArgsPtr" title="Link to this definition">#</a><br /></dt>
+<dd><p>Changes the running program and immediately starts it (program.py::change_program).</p>
+<p>Sends a Request_Change_Program to the “muscat/change/program” queryable and waits (up to 20s — the handler can take several seconds) for a ResponseProgramExecution. Either <code class="docutils literal notranslate"><span class="pre">program_id</span></code> or <code class="docutils literal notranslate"><span class="pre">program_name</span></code> must be given.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>program_id</strong> – Target program id (mutually optional with <code class="docutils literal notranslate"><span class="pre">program_name</span></code>). </p></li>
+<li><p><strong>program_name</strong> – Target program name. </p></li>
+<li><p><strong>flow_manager_args</strong> – Internal; used by the program runner. Leave unset.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Throws<span class="colon">:</span></dt>
+<dd class="field-even"><p><span><span class="cpp-expr sig sig-inline cpp"><span class="n">std</span><span class="p">::</span><span class="n">runtime_error</span></span></span> – Always when called directly; this call only works from a running program. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N12RBProgramSDK14plugin_executeERKNSt6stringE18FlowManagerArgsPtrRKN8nlohmann4jsonE">
+<span id="_CPPv3N12RBProgramSDK14plugin_executeERKNSt6stringE18FlowManagerArgsPtrRKN8nlohmann4jsonE"></span><span id="_CPPv2N12RBProgramSDK14plugin_executeERKNSt6stringE18FlowManagerArgsPtrRKN8nlohmann4jsonE"></span><span id="RBProgramSDK::plugin_execute__ssCR.FlowManagerArgsPtr.nlohmann::jsonCR"></span><span class="target" id="classRBProgramSDK_1aa478203b680a3f251445f90807438d28"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">plugin_execute</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">plugin_id</span></span>, <a class="reference internal" href="cpp.base.html#_CPPv418FlowManagerArgsPtr" title="FlowManagerArgsPtr"><span class="n"><span class="pre">FlowManagerArgsPtr</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">flow_manager_args</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">nullptr</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">nlohmann</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">json</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">user_args</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="n"><span class="pre">nlohmann</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">json</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">object</span></span><span class="p"><span class="pre">(</span></span><span class="p"><span class="pre">)</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N12RBProgramSDK14plugin_executeERKNSt6stringE18FlowManagerArgsPtrRKN8nlohmann4jsonE" title="Link to this definition">#</a><br /></dt>
+<dd><p>Sends an execute request to a plugin process and waits until it reports completion (or stop). Concurrent calls for the same <code class="docutils literal notranslate"><span class="pre">plugin_id</span></code> are serialized so their control queryables don’t collide.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>plugin_id</strong> – Target plugin id; the request is sent to “muscat/plugin/{plugin_id}/execute” and control messages are exchanged over “muscat/plugin/{plugin_id}/control”. </p></li>
+<li><p><strong>user_args</strong> – Execute request JSON object. The Python binding collects <code class="docutils literal notranslate"><span class="pre">**kwargs</span></code> into this object. </p></li>
+<li><p><strong>flow_manager_args</strong> – Internal; used by the program runner. Leave unset.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Throws<span class="colon">:</span></dt>
+<dd class="field-even"><p><span><span class="cpp-expr sig sig-inline cpp"><span class="n">std</span><span class="p">::</span><span class="n">runtime_error</span></span></span> – Always when called directly; this call only works from a running program. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N12RBProgramSDK12before_closeEv">
+<span id="_CPPv3N12RBProgramSDK12before_closeEv"></span><span id="_CPPv2N12RBProgramSDK12before_closeEv"></span><span id="RBProgramSDK::before_close"></span><span class="target" id="classRBProgramSDK_1ace216ff56053fd344a7d44e8e8e36c41"></span><span class="k"><span class="pre">virtual</span></span><span class="w"> </span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">before_close</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">override</span></span><a class="headerlink" href="#_CPPv4N12RBProgramSDK12before_closeEv" title="Link to this definition">#</a><br /></dt>
+<dd><p>Disconnects every RpcManager module cached in rpc_managers_ before the SDK instance is closed. </p>
+</dd></dl>
+
+</div>
+</dd></dl>
+
+</section>
+<section id="types">
+<h2>Types<a class="headerlink" href="#types" title="Link to this heading">#</a></h2>
+<dl class="cpp class">
+<dt class="sig sig-object cpp" id="_CPPv418RpcManagerRegistry">
+<span id="_CPPv318RpcManagerRegistry"></span><span id="_CPPv218RpcManagerRegistry"></span><span id="RpcManagerRegistry"></span><span class="target" id="classRpcManagerRegistry"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">RpcManagerRegistry</span></span></span><a class="headerlink" href="#_CPPv418RpcManagerRegistry" title="Link to this definition">#</a><br /></dt>
+<dd><p>Owns RpcManager instances keyed by module_name. </p>
+</dd></dl>
+
+<dl class="cpp struct">
+<dt class="sig sig-object cpp" id="_CPPv428ProgramDigitalInputCondition">
+<span id="_CPPv328ProgramDigitalInputCondition"></span><span id="_CPPv228ProgramDigitalInputCondition"></span><span id="ProgramDigitalInputCondition"></span><span class="target" id="structProgramDigitalInputCondition"></span><span class="k"><span class="pre">struct</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">ProgramDigitalInputCondition</span></span></span><a class="headerlink" href="#_CPPv428ProgramDigitalInputCondition" title="Link to this definition">#</a><br /></dt>
+<dd><p>Digital-input condition for wait(), matching base_schema.py::DigitalInputConditionSchema. </p>
+</dd></dl>
+
+</section>
+<section id="program-program-interface-hpp">
+<h2>program/program_interface.hpp<a class="headerlink" href="#program-program-interface-hpp" title="Link to this heading">#</a></h2>
+<dl class="cpp type">
+<dt class="sig sig-object cpp" id="_CPPv420rb_program_interface">
+<span id="_CPPv320rb_program_interface"></span><span id="_CPPv220rb_program_interface"></span><span id="rb_program_interface"></span><span class="target" id="namespacerb__program__interface"></span><span class="k"><span class="pre">namespace</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">rb_program_interface</span></span></span><a class="headerlink" href="#_CPPv420rb_program_interface" title="Link to this definition">#</a><br /></dt>
+<dd><div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-functions">Functions</p>
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N20rb_program_interface19execute_modbus_readER10RpcManagerRKNSt6stringERKNSt6stringEiiiiRKNSt6stringERKNSt6stringEd18FlowManagerArgsPtr7AlarmFn">
+<span id="_CPPv3N20rb_program_interface19execute_modbus_readER10RpcManagerRKNSt6stringERKNSt6stringEiiiiRKNSt6stringERKNSt6stringEd18FlowManagerArgsPtr7AlarmFn"></span><span id="_CPPv2N20rb_program_interface19execute_modbus_readER10RpcManagerRKNSt6stringERKNSt6stringEiiiiRKNSt6stringERKNSt6stringEd18FlowManagerArgsPtr7AlarmFn"></span><span id="rb_program_interface::execute_modbus_read__RpcManagerR.ssCR.ssCR.i.i.i.i.ssCR.ssCR.double.FlowManagerArgsPtr.AlarmFn"></span><span class="target" id="program__interface_8hpp_1ae0ef45ede8b177b010b206797de552f9"></span><span class="n"><span class="pre">RpcResult</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">execute_modbus_read</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">RpcManager</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">rpc</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">module_name</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">server_ip</span></span>, <span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">server_port</span></span>, <span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">function_code</span></span>, <span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">register_addr</span></span>, <span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">number_of_read</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">return_variable_name</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">resolve_option</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="s"><span class="pre">&quot;SKIP&quot;</span></span>, <span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">timeout_sec</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">1.0</span></span>, <a class="reference internal" href="cpp.base.html#_CPPv418FlowManagerArgsPtr" title="FlowManagerArgsPtr"><span class="n"><span class="pre">FlowManagerArgsPtr</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">flow_manager_args</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">nullptr</span></span>, <a class="reference internal" href="cpp.base.html#_CPPv47AlarmFn" title="AlarmFn"><span class="n"><span class="pre">AlarmFn</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">alarm_fn</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">nullptr</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N20rb_program_interface19execute_modbus_readER10RpcManagerRKNSt6stringERKNSt6stringEiiiiRKNSt6stringERKNSt6stringEd18FlowManagerArgsPtr7AlarmFn" title="Link to this definition">#</a><br /></dt>
+<dd><p>Reads Modbus holding or input registers. </p>
+<p><code class="docutils literal notranslate"><span class="pre">function_code</span></code> selects the register type: 3 reads holding registers (READ_HOLDING), 4 reads input registers (READ_INPUT).</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>rpc</strong> – RpcManager handle for the target connection, obtained via RBProgramSDK::get_rpc(module_name). </p></li>
+<li><p><strong>module_name</strong> – Task id identifying the calling step/task. </p></li>
+<li><p><strong>server_ip</strong> – Modbus server IP address. </p></li>
+<li><p><strong>server_port</strong> – Modbus server port. </p></li>
+<li><p><strong>function_code</strong> – 3 (READ_HOLDING) or 4 (READ_INPUT). </p></li>
+<li><p><strong>register_addr</strong> – Starting register address to read from. </p></li>
+<li><p><strong>number_of_read</strong> – Number of registers to read. </p></li>
+<li><p><strong>return_variable_name</strong> – Not used when called directly; the read registers (<code class="docutils literal notranslate"><span class="pre">RpcResult::regs</span></code>) come back in the returned RpcResult. </p></li>
+<li><p><strong>resolve_option</strong> – How to handle a failed read — “SKIP” continues without effect, “STOP” raises immediately, “ASK” fires <code class="docutils literal notranslate"><span class="pre">alarm_fn</span></code>. Defaults to “SKIP”. </p></li>
+<li><p><strong>timeout_sec</strong> – Read timeout in seconds. Defaults to 1.0. </p></li>
+<li><p><strong>flow_manager_args</strong> – Internal; used by the program runner. Leave unset. </p></li>
+<li><p><strong>alarm_fn</strong> – Optional (title, content) callback used only when <code class="docutils literal notranslate"><span class="pre">resolve_option</span></code> is “ASK”.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Throws<span class="colon">:</span></dt>
+<dd class="field-even"><p><span><span class="cpp-expr sig sig-inline cpp"><span class="n">std</span><span class="p">::</span><span class="n">runtime_error</span></span></span> – If <code class="docutils literal notranslate"><span class="pre">function_code</span></code> is not 3 or 4; and, under “STOP”, if the read fails. </p>
+</dd>
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>RpcResult from the native call (success flag plus the read registers in <code class="docutils literal notranslate"><span class="pre">regs</span></code>).</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N20rb_program_interface20execute_modbus_writeER10RpcManagerRKNSt6stringERKNSt6stringEiiiRKNSt8optionalIN10rb_payload19WriteRegisterValuesEEERKNSt6stringEd18FlowManagerArgsPtr7AlarmFn">
+<span id="_CPPv3N20rb_program_interface20execute_modbus_writeER10RpcManagerRKNSt6stringERKNSt6stringEiiiRKNSt8optionalIN10rb_payload19WriteRegisterValuesEEERKNSt6stringEd18FlowManagerArgsPtr7AlarmFn"></span><span id="_CPPv2N20rb_program_interface20execute_modbus_writeER10RpcManagerRKNSt6stringERKNSt6stringEiiiRKNSt8optionalIN10rb_payload19WriteRegisterValuesEEERKNSt6stringEd18FlowManagerArgsPtr7AlarmFn"></span><span id="rb_program_interface::execute_modbus_write__RpcManagerR.ssCR.ssCR.i.i.i.std::optional:rb_payload::WriteRegisterValues:CR.ssCR.double.FlowManagerArgsPtr.AlarmFn"></span><span class="target" id="program__interface_8hpp_1a7217fb1c096f9ce53fb28577ee9ba5dc"></span><span class="n"><span class="pre">RpcResult</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">execute_modbus_write</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">RpcManager</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">rpc</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">module_name</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">server_ip</span></span>, <span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">server_port</span></span>, <span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">function_code</span></span>, <span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">register_addr</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">optional</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">rb_payload</span></span><span class="p"><span class="pre">::</span></span><a class="reference internal" href="cpp.types.html#_CPPv4N10rb_payload19WriteRegisterValuesE" title="rb_payload::WriteRegisterValues"><span class="n"><span class="pre">WriteRegisterValues</span></span></a><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">payload_field</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">resolve_option</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="s"><span class="pre">&quot;SKIP&quot;</span></span>, <span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">timeout_sec</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">1.0</span></span>, <a class="reference internal" href="cpp.base.html#_CPPv418FlowManagerArgsPtr" title="FlowManagerArgsPtr"><span class="n"><span class="pre">FlowManagerArgsPtr</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">flow_manager_args</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">nullptr</span></span>, <a class="reference internal" href="cpp.base.html#_CPPv47AlarmFn" title="AlarmFn"><span class="n"><span class="pre">AlarmFn</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">alarm_fn</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">nullptr</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N20rb_program_interface20execute_modbus_writeER10RpcManagerRKNSt6stringERKNSt6stringEiiiRKNSt8optionalIN10rb_payload19WriteRegisterValuesEEERKNSt6stringEd18FlowManagerArgsPtr7AlarmFn" title="Link to this definition">#</a><br /></dt>
+<dd><p>Writes Modbus holding registers. </p>
+<p><code class="docutils literal notranslate"><span class="pre">function_code</span></code> selects the write mode: 6 writes a single register (WRITE_SINGLE_REG), 16 writes multiple registers (WRITE_MULTI_REGS).</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>rpc</strong> – RpcManager handle for the target connection, obtained via RBProgramSDK::get_rpc(module_name). </p></li>
+<li><p><strong>module_name</strong> – Task id identifying the calling step/task. </p></li>
+<li><p><strong>server_ip</strong> – Modbus server IP address. </p></li>
+<li><p><strong>server_port</strong> – Modbus server port. </p></li>
+<li><p><strong>function_code</strong> – 6 (WRITE_SINGLE_REG) or 16 (WRITE_MULTI_REGS). </p></li>
+<li><p><strong>register_addr</strong> – Starting register address to write to. </p></li>
+<li><p><strong>payload_field</strong> – List of register values to write (1-40 entries, each in [0, 65535]). </p></li>
+<li><p><strong>resolve_option</strong> – How to handle a failed write — “SKIP” continues without effect, “STOP” raises immediately, “ASK” fires <code class="docutils literal notranslate"><span class="pre">alarm_fn</span></code>. Defaults to “SKIP”. </p></li>
+<li><p><strong>timeout_sec</strong> – Write timeout in seconds. Defaults to 1.0. </p></li>
+<li><p><strong>flow_manager_args</strong> – Internal; used by the program runner. Leave unset. </p></li>
+<li><p><strong>alarm_fn</strong> – Optional (title, content) callback used only when <code class="docutils literal notranslate"><span class="pre">resolve_option</span></code> is “ASK”.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Throws<span class="colon">:</span></dt>
+<dd class="field-even"><p><span><span class="cpp-expr sig sig-inline cpp"><span class="n">std</span><span class="p">::</span><span class="n">runtime_error</span></span></span> – If <code class="docutils literal notranslate"><span class="pre">function_code</span></code> is not 6 or 16, or <code class="docutils literal notranslate"><span class="pre">payload_field</span></code> is missing/out of range; and, under “STOP”, if the write fails. </p>
+</dd>
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>RpcResult from the native call.</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N20rb_program_interface15execute_mc_readER10RpcManagerRKNSt6stringERKNSt6stringEiiRKNSt6stringERKNSt6stringEiiRKNSt6stringERKNSt6stringE18FlowManagerArgsPtr7AlarmFn">
+<span id="_CPPv3N20rb_program_interface15execute_mc_readER10RpcManagerRKNSt6stringERKNSt6stringEiiRKNSt6stringERKNSt6stringEiiRKNSt6stringERKNSt6stringE18FlowManagerArgsPtr7AlarmFn"></span><span id="_CPPv2N20rb_program_interface15execute_mc_readER10RpcManagerRKNSt6stringERKNSt6stringEiiRKNSt6stringERKNSt6stringEiiRKNSt6stringERKNSt6stringE18FlowManagerArgsPtr7AlarmFn"></span><span id="rb_program_interface::execute_mc_read__RpcManagerR.ssCR.ssCR.i.i.ssCR.ssCR.i.i.ssCR.ssCR.FlowManagerArgsPtr.AlarmFn"></span><span class="target" id="program__interface_8hpp_1a22c35c806d0c5b3bc5a7bee1d824ecf1"></span><span class="n"><span class="pre">RpcResult</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">execute_mc_read</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">RpcManager</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">rpc</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">module_name</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">server_ip</span></span>, <span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">server_port</span></span>, <span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">register_addr</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">address_type</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">protocol</span></span>, <span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">function_code</span></span>, <span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">number_of_read</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">return_variable_name</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">resolve_option</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="s"><span class="pre">&quot;SKIP&quot;</span></span>, <a class="reference internal" href="cpp.base.html#_CPPv418FlowManagerArgsPtr" title="FlowManagerArgsPtr"><span class="n"><span class="pre">FlowManagerArgsPtr</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">flow_manager_args</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">nullptr</span></span>, <a class="reference internal" href="cpp.base.html#_CPPv47AlarmFn" title="AlarmFn"><span class="n"><span class="pre">AlarmFn</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">alarm_fn</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">nullptr</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N20rb_program_interface15execute_mc_readER10RpcManagerRKNSt6stringERKNSt6stringEiiRKNSt6stringERKNSt6stringEiiRKNSt6stringERKNSt6stringE18FlowManagerArgsPtr7AlarmFn" title="Link to this definition">#</a><br /></dt>
+<dd><p>Reads MC (Mitsubishi) protocol device values. </p>
+<p><code class="docutils literal notranslate"><span class="pre">function_code</span></code> selects the command: 1 reads bit devices (read_bit), 2 reads word devices (read_word). <code class="docutils literal notranslate"><span class="pre">address_type</span></code> and <code class="docutils literal notranslate"><span class="pre">protocol</span></code> resolve the target McDeviceType and McFrameType respectively. The result is always taken from <code class="docutils literal notranslate"><span class="pre">RpcResult::data_word</span></code> — unlike the Python original’s <code class="docutils literal notranslate"><span class="pre">data_word</span> <span class="pre">or</span> <span class="pre">data_bit</span></code> fallback, a bit read does not fall back to <code class="docutils literal notranslate"><span class="pre">data_bit</span></code> (matches the current C++ behavior).</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>rpc</strong> – RpcManager handle for the target connection, obtained via RBProgramSDK::get_rpc(module_name). </p></li>
+<li><p><strong>module_name</strong> – Task id identifying the calling step/task. </p></li>
+<li><p><strong>server_ip</strong> – MC server IP address. </p></li>
+<li><p><strong>server_port</strong> – MC server port. </p></li>
+<li><p><strong>register_addr</strong> – Starting device address to read from. </p></li>
+<li><p><strong>address_type</strong> – Device type: “1”/”D”, “2”/”M”, “3”/”X”, or “4”/”Y”. </p></li>
+<li><p><strong>protocol</strong> – MC frame type: “1”/”MC_1E” or “2”/”MC_3E”. </p></li>
+<li><p><strong>function_code</strong> – 1 (read_bit) or 2 (read_word). </p></li>
+<li><p><strong>number_of_read</strong> – Number of devices to read. </p></li>
+<li><p><strong>return_variable_name</strong> – Not used when called directly; the read values (<code class="docutils literal notranslate"><span class="pre">RpcResult::data_word</span></code>) come back in the returned RpcResult. </p></li>
+<li><p><strong>resolve_option</strong> – How to handle a failed read — “SKIP” continues without effect, “STOP” raises immediately, “ASK” fires <code class="docutils literal notranslate"><span class="pre">alarm_fn</span></code>. Defaults to “SKIP”. </p></li>
+<li><p><strong>flow_manager_args</strong> – Internal; used by the program runner. Leave unset. </p></li>
+<li><p><strong>alarm_fn</strong> – Optional (title, content) callback used only when <code class="docutils literal notranslate"><span class="pre">resolve_option</span></code> is “ASK”.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Throws<span class="colon">:</span></dt>
+<dd class="field-even"><p><span><span class="cpp-expr sig sig-inline cpp"><span class="n">std</span><span class="p">::</span><span class="n">runtime_error</span></span></span> – If <code class="docutils literal notranslate"><span class="pre">function_code</span></code> is not 1 or 2, or <code class="docutils literal notranslate"><span class="pre">address_type/</span><code class="docutils literal notranslate"><span class="pre">protocol</span></code> <span class="pre">cannot</span></code> be resolved; and, under “STOP”, if the read fails. </p>
+</dd>
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>RpcResult from the native call (success flag plus the read values in <code class="docutils literal notranslate"><span class="pre">data_word</span></code>).</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N20rb_program_interface16execute_mc_writeER10RpcManagerRKNSt6stringERKNSt6stringEiiRKNSt6stringERKNSt6stringEiRKNSt8optionalIN10rb_payload19WriteRegisterValuesEEERKNSt6stringE18FlowManagerArgsPtr7AlarmFn">
+<span id="_CPPv3N20rb_program_interface16execute_mc_writeER10RpcManagerRKNSt6stringERKNSt6stringEiiRKNSt6stringERKNSt6stringEiRKNSt8optionalIN10rb_payload19WriteRegisterValuesEEERKNSt6stringE18FlowManagerArgsPtr7AlarmFn"></span><span id="_CPPv2N20rb_program_interface16execute_mc_writeER10RpcManagerRKNSt6stringERKNSt6stringEiiRKNSt6stringERKNSt6stringEiRKNSt8optionalIN10rb_payload19WriteRegisterValuesEEERKNSt6stringE18FlowManagerArgsPtr7AlarmFn"></span><span id="rb_program_interface::execute_mc_write__RpcManagerR.ssCR.ssCR.i.i.ssCR.ssCR.i.std::optional:rb_payload::WriteRegisterValues:CR.ssCR.FlowManagerArgsPtr.AlarmFn"></span><span class="target" id="program__interface_8hpp_1aaba3c99762c3b0e74440f5ede8d04536"></span><span class="n"><span class="pre">RpcResult</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">execute_mc_write</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">RpcManager</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">rpc</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">module_name</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">server_ip</span></span>, <span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">server_port</span></span>, <span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">register_addr</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">address_type</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">protocol</span></span>, <span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">function_code</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">optional</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">rb_payload</span></span><span class="p"><span class="pre">::</span></span><a class="reference internal" href="cpp.types.html#_CPPv4N10rb_payload19WriteRegisterValuesE" title="rb_payload::WriteRegisterValues"><span class="n"><span class="pre">WriteRegisterValues</span></span></a><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">payload_field</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">resolve_option</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="s"><span class="pre">&quot;SKIP&quot;</span></span>, <a class="reference internal" href="cpp.base.html#_CPPv418FlowManagerArgsPtr" title="FlowManagerArgsPtr"><span class="n"><span class="pre">FlowManagerArgsPtr</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">flow_manager_args</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">nullptr</span></span>, <a class="reference internal" href="cpp.base.html#_CPPv47AlarmFn" title="AlarmFn"><span class="n"><span class="pre">AlarmFn</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">alarm_fn</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">nullptr</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N20rb_program_interface16execute_mc_writeER10RpcManagerRKNSt6stringERKNSt6stringEiiRKNSt6stringERKNSt6stringEiRKNSt8optionalIN10rb_payload19WriteRegisterValuesEEERKNSt6stringE18FlowManagerArgsPtr7AlarmFn" title="Link to this definition">#</a><br /></dt>
+<dd><p>Writes MC (Mitsubishi) protocol device values. </p>
+<p><code class="docutils literal notranslate"><span class="pre">function_code</span></code> selects the command: 3 writes bit devices (write_bit, <code class="docutils literal notranslate"><span class="pre">payload_field</span></code> values restricted to 0/1), 4 writes word devices (write_word, <code class="docutils literal notranslate"><span class="pre">payload_field</span></code> values restricted to [-32768, 32767]). <code class="docutils literal notranslate"><span class="pre">address_type</span></code> also determines which native buffer the payload is sent through: “1”/”D” (word device) uses write_word, “2”/”3”/”4” or “M”/”X”/”Y” (bit devices) use write_bit.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>rpc</strong> – RpcManager handle for the target connection, obtained via RBProgramSDK::get_rpc(module_name). </p></li>
+<li><p><strong>module_name</strong> – Task id identifying the calling step/task. </p></li>
+<li><p><strong>server_ip</strong> – MC server IP address. </p></li>
+<li><p><strong>server_port</strong> – MC server port. </p></li>
+<li><p><strong>register_addr</strong> – Starting device address to write to. </p></li>
+<li><p><strong>address_type</strong> – Device type: “1”/”D”, “2”/”M”, “3”/”X”, or “4”/”Y”. </p></li>
+<li><p><strong>protocol</strong> – MC frame type: “1”/”MC_1E” or “2”/”MC_3E”. </p></li>
+<li><p><strong>function_code</strong> – 3 (write_bit) or 4 (write_word). </p></li>
+<li><p><strong>payload_field</strong> – List of values to write (1-40 entries), range depends on <code class="docutils literal notranslate"><span class="pre">function_code</span></code> as described above. </p></li>
+<li><p><strong>resolve_option</strong> – How to handle a failed write — “SKIP” continues without effect, “STOP” raises immediately, “ASK” fires <code class="docutils literal notranslate"><span class="pre">alarm_fn</span></code>. Defaults to “SKIP”. </p></li>
+<li><p><strong>flow_manager_args</strong> – Internal; used by the program runner. Leave unset. </p></li>
+<li><p><strong>alarm_fn</strong> – Optional (title, content) callback used only when <code class="docutils literal notranslate"><span class="pre">resolve_option</span></code> is “ASK”.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Throws<span class="colon">:</span></dt>
+<dd class="field-even"><p><span><span class="cpp-expr sig sig-inline cpp"><span class="n">std</span><span class="p">::</span><span class="n">runtime_error</span></span></span> – If <code class="docutils literal notranslate"><span class="pre">function_code</span></code> is not 3 or 4, <code class="docutils literal notranslate"><span class="pre">address_type/</span><code class="docutils literal notranslate"><span class="pre">protocol</span></code> <span class="pre">cannot</span></code> be resolved, or <code class="docutils literal notranslate"><span class="pre">payload_field</span></code> is missing/out of range; and, under “STOP”, if the write fails. </p>
+</dd>
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>RpcResult from the native call.</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N20rb_program_interface16execute_xgt_readER10RpcManagerRKNSt6stringERKNSt6stringEiiRKNSt6stringERKNSt6stringEiiRKNSt6stringERKNSt6stringE18FlowManagerArgsPtr7AlarmFn">
+<span id="_CPPv3N20rb_program_interface16execute_xgt_readER10RpcManagerRKNSt6stringERKNSt6stringEiiRKNSt6stringERKNSt6stringEiiRKNSt6stringERKNSt6stringE18FlowManagerArgsPtr7AlarmFn"></span><span id="_CPPv2N20rb_program_interface16execute_xgt_readER10RpcManagerRKNSt6stringERKNSt6stringEiiRKNSt6stringERKNSt6stringEiiRKNSt6stringERKNSt6stringE18FlowManagerArgsPtr7AlarmFn"></span><span id="rb_program_interface::execute_xgt_read__RpcManagerR.ssCR.ssCR.i.i.ssCR.ssCR.i.i.ssCR.ssCR.FlowManagerArgsPtr.AlarmFn"></span><span class="target" id="program__interface_8hpp_1a77763b58fe3738aedd8c807f9d37ba20"></span><span class="n"><span class="pre">RpcResult</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">execute_xgt_read</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">RpcManager</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">rpc</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">module_name</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">server_ip</span></span>, <span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">server_port</span></span>, <span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">register_addr</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">cpu_type</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">device_type</span></span>, <span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">function_code</span></span>, <span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">number_of_read</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">return_variable_name</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">resolve_option</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="s"><span class="pre">&quot;SKIP&quot;</span></span>, <a class="reference internal" href="cpp.base.html#_CPPv418FlowManagerArgsPtr" title="FlowManagerArgsPtr"><span class="n"><span class="pre">FlowManagerArgsPtr</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">flow_manager_args</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">nullptr</span></span>, <a class="reference internal" href="cpp.base.html#_CPPv47AlarmFn" title="AlarmFn"><span class="n"><span class="pre">AlarmFn</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">alarm_fn</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">nullptr</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N20rb_program_interface16execute_xgt_readER10RpcManagerRKNSt6stringERKNSt6stringEiiRKNSt6stringERKNSt6stringEiiRKNSt6stringERKNSt6stringE18FlowManagerArgsPtr7AlarmFn" title="Link to this definition">#</a><br /></dt>
+<dd><p>Reads XGT (LS Electric) protocol device values. </p>
+<p>Only <code class="docutils literal notranslate"><span class="pre">function_code</span></code> 1 (read_byte) is currently supported. <code class="docutils literal notranslate"><span class="pre">cpu_type</span></code> and <code class="docutils literal notranslate"><span class="pre">device_type</span></code> resolve the target XgtCPUinfo and XgtDeviceType respectively.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>rpc</strong> – RpcManager handle for the target connection, obtained via RBProgramSDK::get_rpc(module_name). </p></li>
+<li><p><strong>module_name</strong> – Task id identifying the calling step/task. </p></li>
+<li><p><strong>server_ip</strong> – XGT server IP address. </p></li>
+<li><p><strong>server_port</strong> – XGT server port. </p></li>
+<li><p><strong>register_addr</strong> – Starting device address to read from. </p></li>
+<li><p><strong>cpu_type</strong> – CPU type: “XGK”, “XGI”, “XBC”, “XEC”, or “NONE”. </p></li>
+<li><p><strong>device_type</strong> – Device type; only “DB” is currently supported. </p></li>
+<li><p><strong>function_code</strong> – Must be 1 (read_byte). </p></li>
+<li><p><strong>number_of_read</strong> – Number of devices to read. </p></li>
+<li><p><strong>return_variable_name</strong> – Not used when called directly; the read values (<code class="docutils literal notranslate"><span class="pre">RpcResult::data_word_xgt</span></code>) come back in the returned RpcResult. </p></li>
+<li><p><strong>resolve_option</strong> – How to handle a failed read — “SKIP” continues without effect, “STOP” raises immediately, “ASK” fires <code class="docutils literal notranslate"><span class="pre">alarm_fn</span></code>. Defaults to “SKIP”. </p></li>
+<li><p><strong>flow_manager_args</strong> – Internal; used by the program runner. Leave unset. </p></li>
+<li><p><strong>alarm_fn</strong> – Optional (title, content) callback used only when <code class="docutils literal notranslate"><span class="pre">resolve_option</span></code> is “ASK”.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Throws<span class="colon">:</span></dt>
+<dd class="field-even"><p><span><span class="cpp-expr sig sig-inline cpp"><span class="n">std</span><span class="p">::</span><span class="n">runtime_error</span></span></span> – If <code class="docutils literal notranslate"><span class="pre">function_code</span></code> is not 1, or <code class="docutils literal notranslate"><span class="pre">cpu_type/</span><code class="docutils literal notranslate"><span class="pre">device_type</span></code> <span class="pre">cannot</span></code> be resolved; and, under “STOP”, if the read fails. </p>
+</dd>
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>RpcResult from the native call (success flag plus the read values in <code class="docutils literal notranslate"><span class="pre">data_word_xgt</span></code>).</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N20rb_program_interface17execute_xgt_writeER10RpcManagerRKNSt6stringERKNSt6stringEiiRKNSt6stringERKNSt6stringEiRKNSt8optionalIN10rb_payload19WriteRegisterValuesEEERKNSt6stringE18FlowManagerArgsPtr7AlarmFn">
+<span id="_CPPv3N20rb_program_interface17execute_xgt_writeER10RpcManagerRKNSt6stringERKNSt6stringEiiRKNSt6stringERKNSt6stringEiRKNSt8optionalIN10rb_payload19WriteRegisterValuesEEERKNSt6stringE18FlowManagerArgsPtr7AlarmFn"></span><span id="_CPPv2N20rb_program_interface17execute_xgt_writeER10RpcManagerRKNSt6stringERKNSt6stringEiiRKNSt6stringERKNSt6stringEiRKNSt8optionalIN10rb_payload19WriteRegisterValuesEEERKNSt6stringE18FlowManagerArgsPtr7AlarmFn"></span><span id="rb_program_interface::execute_xgt_write__RpcManagerR.ssCR.ssCR.i.i.ssCR.ssCR.i.std::optional:rb_payload::WriteRegisterValues:CR.ssCR.FlowManagerArgsPtr.AlarmFn"></span><span class="target" id="program__interface_8hpp_1aba26dadaf49e3cea2966e609b454798b"></span><span class="n"><span class="pre">RpcResult</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">execute_xgt_write</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">RpcManager</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">rpc</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">module_name</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">server_ip</span></span>, <span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">server_port</span></span>, <span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">register_addr</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">cpu_type</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">device_type</span></span>, <span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">function_code</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">optional</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">rb_payload</span></span><span class="p"><span class="pre">::</span></span><a class="reference internal" href="cpp.types.html#_CPPv4N10rb_payload19WriteRegisterValuesE" title="rb_payload::WriteRegisterValues"><span class="n"><span class="pre">WriteRegisterValues</span></span></a><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">payload_field</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">resolve_option</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="s"><span class="pre">&quot;SKIP&quot;</span></span>, <a class="reference internal" href="cpp.base.html#_CPPv418FlowManagerArgsPtr" title="FlowManagerArgsPtr"><span class="n"><span class="pre">FlowManagerArgsPtr</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">flow_manager_args</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">nullptr</span></span>, <a class="reference internal" href="cpp.base.html#_CPPv47AlarmFn" title="AlarmFn"><span class="n"><span class="pre">AlarmFn</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">alarm_fn</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">nullptr</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N20rb_program_interface17execute_xgt_writeER10RpcManagerRKNSt6stringERKNSt6stringEiiRKNSt6stringERKNSt6stringEiRKNSt8optionalIN10rb_payload19WriteRegisterValuesEEERKNSt6stringE18FlowManagerArgsPtr7AlarmFn" title="Link to this definition">#</a><br /></dt>
+<dd><p>Writes XGT (LS Electric) protocol device values. </p>
+<p>Only <code class="docutils literal notranslate"><span class="pre">function_code</span></code> 3 (write_byte) is currently supported. <code class="docutils literal notranslate"><span class="pre">cpu_type</span></code> and <code class="docutils literal notranslate"><span class="pre">device_type</span></code> resolve the target XgtCPUinfo and XgtDeviceType respectively.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>rpc</strong> – RpcManager handle for the target connection, obtained via RBProgramSDK::get_rpc(module_name). </p></li>
+<li><p><strong>module_name</strong> – Task id identifying the calling step/task. </p></li>
+<li><p><strong>server_ip</strong> – XGT server IP address. </p></li>
+<li><p><strong>server_port</strong> – XGT server port. </p></li>
+<li><p><strong>register_addr</strong> – Starting device address to write to. </p></li>
+<li><p><strong>cpu_type</strong> – CPU type: “XGK”, “XGI”, “XBC”, “XEC”, or “NONE”. </p></li>
+<li><p><strong>device_type</strong> – Device type; only “DB” is currently supported. </p></li>
+<li><p><strong>function_code</strong> – Must be 3 (write_byte). </p></li>
+<li><p><strong>payload_field</strong> – List of values to write (1-40 entries, each in [-32768, 32767]). </p></li>
+<li><p><strong>resolve_option</strong> – How to handle a failed write — “SKIP” continues without effect, “STOP” raises immediately, “ASK” fires <code class="docutils literal notranslate"><span class="pre">alarm_fn</span></code>. Defaults to “SKIP”. </p></li>
+<li><p><strong>flow_manager_args</strong> – Internal; used by the program runner. Leave unset. </p></li>
+<li><p><strong>alarm_fn</strong> – Optional (title, content) callback used only when <code class="docutils literal notranslate"><span class="pre">resolve_option</span></code> is “ASK”.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Throws<span class="colon">:</span></dt>
+<dd class="field-even"><p><span><span class="cpp-expr sig sig-inline cpp"><span class="n">std</span><span class="p">::</span><span class="n">runtime_error</span></span></span> – If <code class="docutils literal notranslate"><span class="pre">function_code</span></code> is not 3, <code class="docutils literal notranslate"><span class="pre">cpu_type/</span><code class="docutils literal notranslate"><span class="pre">device_type</span></code> <span class="pre">cannot</span></code> be resolved, or <code class="docutils literal notranslate"><span class="pre">payload_field</span></code> is missing/out of range; and, under “STOP”, if the write fails. </p>
+</dd>
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>RpcResult from the native call.</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N20rb_program_interface19execute_socket_readER10RpcManagerRKNSt6stringERKNSt6stringEiiRKNSt6stringERKNSt6stringEd18FlowManagerArgsPtr7AlarmFn">
+<span id="_CPPv3N20rb_program_interface19execute_socket_readER10RpcManagerRKNSt6stringERKNSt6stringEiiRKNSt6stringERKNSt6stringEd18FlowManagerArgsPtr7AlarmFn"></span><span id="_CPPv2N20rb_program_interface19execute_socket_readER10RpcManagerRKNSt6stringERKNSt6stringEiiRKNSt6stringERKNSt6stringEd18FlowManagerArgsPtr7AlarmFn"></span><span id="rb_program_interface::execute_socket_read__RpcManagerR.ssCR.ssCR.i.i.ssCR.ssCR.double.FlowManagerArgsPtr.AlarmFn"></span><span class="target" id="program__interface_8hpp_1a6339c44bfdc18a36ba4c68e7ae6d4371"></span><span class="n"><span class="pre">RpcResult</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">execute_socket_read</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">RpcManager</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">rpc</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">module_name</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">server_ip</span></span>, <span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">server_port</span></span>, <span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">function_code</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">return_variable_name</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">resolve_option</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="s"><span class="pre">&quot;SKIP&quot;</span></span>, <span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">timeout_sec</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">1.0</span></span>, <a class="reference internal" href="cpp.base.html#_CPPv418FlowManagerArgsPtr" title="FlowManagerArgsPtr"><span class="n"><span class="pre">FlowManagerArgsPtr</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">flow_manager_args</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">nullptr</span></span>, <a class="reference internal" href="cpp.base.html#_CPPv47AlarmFn" title="AlarmFn"><span class="n"><span class="pre">AlarmFn</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">alarm_fn</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">nullptr</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N20rb_program_interface19execute_socket_readER10RpcManagerRKNSt6stringERKNSt6stringEiiRKNSt6stringERKNSt6stringEd18FlowManagerArgsPtr7AlarmFn" title="Link to this definition">#</a><br /></dt>
+<dd><p>Receives data over a socket connection. </p>
+<p><code class="docutils literal notranslate"><span class="pre">function_code</span></code> selects how the received payload is decoded before being stored: 1 keeps it as the raw byte list, 2 decodes it as a UTF-8 string.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>rpc</strong> – RpcManager handle for the target connection, obtained via RBProgramSDK::get_rpc(module_name). </p></li>
+<li><p><strong>module_name</strong> – Task id identifying the calling step/task. </p></li>
+<li><p><strong>server_ip</strong> – Socket server IP address. </p></li>
+<li><p><strong>server_port</strong> – Socket server port. </p></li>
+<li><p><strong>function_code</strong> – 1 (raw bytes) or 2 (UTF-8 string). </p></li>
+<li><p><strong>return_variable_name</strong> – Not used when called directly; the decoded payload comes back in the returned RpcResult. </p></li>
+<li><p><strong>resolve_option</strong> – How to handle a failed receive — “SKIP” continues without effect, “STOP” raises immediately, “ASK” fires <code class="docutils literal notranslate"><span class="pre">alarm_fn</span></code>. Defaults to “SKIP”. </p></li>
+<li><p><strong>timeout_sec</strong> – Receive timeout in seconds. Defaults to 1.0. </p></li>
+<li><p><strong>flow_manager_args</strong> – Internal; used by the program runner. Leave unset. </p></li>
+<li><p><strong>alarm_fn</strong> – Optional (title, content) callback used only when <code class="docutils literal notranslate"><span class="pre">resolve_option</span></code> is “ASK”.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Throws<span class="colon">:</span></dt>
+<dd class="field-even"><p><span><span class="cpp-expr sig sig-inline cpp"><span class="n">std</span><span class="p">::</span><span class="n">runtime_error</span></span></span> – If <code class="docutils literal notranslate"><span class="pre">function_code</span></code> is not 1 or 2, or the payload cannot be decoded as UTF-8; and, under “STOP”, if the receive fails. </p>
+</dd>
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>RpcResult from the native call (success flag plus the raw payload in <code class="docutils literal notranslate"><span class="pre">payload</span></code>).</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N20rb_program_interface20execute_socket_writeER10RpcManagerRKNSt6stringERKNSt6stringEiiRKNSt6stringERKNSt6stringE18FlowManagerArgsPtr7AlarmFn">
+<span id="_CPPv3N20rb_program_interface20execute_socket_writeER10RpcManagerRKNSt6stringERKNSt6stringEiiRKNSt6stringERKNSt6stringE18FlowManagerArgsPtr7AlarmFn"></span><span id="_CPPv2N20rb_program_interface20execute_socket_writeER10RpcManagerRKNSt6stringERKNSt6stringEiiRKNSt6stringERKNSt6stringE18FlowManagerArgsPtr7AlarmFn"></span><span id="rb_program_interface::execute_socket_write__RpcManagerR.ssCR.ssCR.i.i.ssCR.ssCR.FlowManagerArgsPtr.AlarmFn"></span><span class="target" id="program__interface_8hpp_1a1e41249ea6a01a887f0d638e300462a6"></span><span class="n"><span class="pre">RpcResult</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">execute_socket_write</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">RpcManager</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">rpc</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">module_name</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">server_ip</span></span>, <span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">server_port</span></span>, <span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">function_code</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">payload</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">resolve_option</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="s"><span class="pre">&quot;SKIP&quot;</span></span>, <a class="reference internal" href="cpp.base.html#_CPPv418FlowManagerArgsPtr" title="FlowManagerArgsPtr"><span class="n"><span class="pre">FlowManagerArgsPtr</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">flow_manager_args</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">nullptr</span></span>, <a class="reference internal" href="cpp.base.html#_CPPv47AlarmFn" title="AlarmFn"><span class="n"><span class="pre">AlarmFn</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">alarm_fn</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">nullptr</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N20rb_program_interface20execute_socket_writeER10RpcManagerRKNSt6stringERKNSt6stringEiiRKNSt6stringERKNSt6stringE18FlowManagerArgsPtr7AlarmFn" title="Link to this definition">#</a><br /></dt>
+<dd><p>Sends data over a socket connection. </p>
+<p><code class="docutils literal notranslate"><span class="pre">function_code</span></code> selects how <code class="docutils literal notranslate"><span class="pre">payload</span></code> is encoded before sending: 3 (BYTES) splits <code class="docutils literal notranslate"><span class="pre">payload</span></code> on a delimiter supplied by the program runner and parses each token as an integer byte value (called directly, BYTES raises because no delimiter is available); 4 (ASCII) encodes <code class="docutils literal notranslate"><span class="pre">payload</span></code> directly as ASCII bytes.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>rpc</strong> – RpcManager handle for the target connection, obtained via RBProgramSDK::get_rpc(module_name). </p></li>
+<li><p><strong>module_name</strong> – Task id identifying the calling step/task. </p></li>
+<li><p><strong>server_ip</strong> – Socket server IP address. </p></li>
+<li><p><strong>server_port</strong> – Socket server port. </p></li>
+<li><p><strong>function_code</strong> – 3 (BYTES, delimiter-split) or 4 (ASCII). </p></li>
+<li><p><strong>payload</strong> – String payload to send; interpretation depends on <code class="docutils literal notranslate"><span class="pre">function_code</span></code> as described above. </p></li>
+<li><p><strong>resolve_option</strong> – How to handle a failed send — “SKIP” continues without effect, “STOP” raises immediately, “ASK” fires <code class="docutils literal notranslate"><span class="pre">alarm_fn</span></code>. Defaults to “SKIP”. </p></li>
+<li><p><strong>flow_manager_args</strong> – Internal; used by the program runner. Leave unset. </p></li>
+<li><p><strong>alarm_fn</strong> – Optional (title, content) callback used only when <code class="docutils literal notranslate"><span class="pre">resolve_option</span></code> is “ASK”.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Throws<span class="colon">:</span></dt>
+<dd class="field-even"><p><span><span class="cpp-expr sig sig-inline cpp"><span class="n">std</span><span class="p">::</span><span class="n">runtime_error</span></span></span> – If <code class="docutils literal notranslate"><span class="pre">function_code</span></code> is not 3 or 4, the BYTES split delimiter is missing, or <code class="docutils literal notranslate"><span class="pre">payload</span></code> cannot be parsed/encoded; and, under “STOP”, if the send fails. </p>
+</dd>
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>RpcResult from the native call.</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N20rb_program_interface22execute_socket_connectER10RpcManagerRKNSt6stringERKNSt6stringEiRKNSt6stringE18FlowManagerArgsPtr7AlarmFn">
+<span id="_CPPv3N20rb_program_interface22execute_socket_connectER10RpcManagerRKNSt6stringERKNSt6stringEiRKNSt6stringE18FlowManagerArgsPtr7AlarmFn"></span><span id="_CPPv2N20rb_program_interface22execute_socket_connectER10RpcManagerRKNSt6stringERKNSt6stringEiRKNSt6stringE18FlowManagerArgsPtr7AlarmFn"></span><span id="rb_program_interface::execute_socket_connect__RpcManagerR.ssCR.ssCR.i.ssCR.FlowManagerArgsPtr.AlarmFn"></span><span class="target" id="program__interface_8hpp_1a9389542642302f3d97b987002b6077f5"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">execute_socket_connect</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">RpcManager</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">rpc</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">module_name</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">server_ip</span></span>, <span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">server_port</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">resolve_option</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="s"><span class="pre">&quot;SKIP&quot;</span></span>, <a class="reference internal" href="cpp.base.html#_CPPv418FlowManagerArgsPtr" title="FlowManagerArgsPtr"><span class="n"><span class="pre">FlowManagerArgsPtr</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">flow_manager_args</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">nullptr</span></span>, <a class="reference internal" href="cpp.base.html#_CPPv47AlarmFn" title="AlarmFn"><span class="n"><span class="pre">AlarmFn</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">alarm_fn</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">nullptr</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N20rb_program_interface22execute_socket_connectER10RpcManagerRKNSt6stringERKNSt6stringEiRKNSt6stringE18FlowManagerArgsPtr7AlarmFn" title="Link to this definition">#</a><br /></dt>
+<dd><p>Opens a socket connection and registers the session under <code class="docutils literal notranslate"><span class="pre">module_name</span></code>. </p>
+<p>Only creates the session (<code class="docutils literal notranslate"><span class="pre">connect_sock()</span></code>); it does not wait for a response, so unlike the other execute_* calls in this file the GIL is not released while the call runs.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>rpc</strong> – RpcManager handle for the target connection, obtained via RBProgramSDK::get_rpc(module_name). </p></li>
+<li><p><strong>module_name</strong> – Task id identifying the calling step/task. </p></li>
+<li><p><strong>server_ip</strong> – Socket server IP address. </p></li>
+<li><p><strong>server_port</strong> – Socket server port. </p></li>
+<li><p><strong>resolve_option</strong> – How to handle a failed connect — “SKIP” continues without effect, “STOP” raises immediately, “ASK” fires <code class="docutils literal notranslate"><span class="pre">alarm_fn</span></code>. Defaults to “SKIP”. </p></li>
+<li><p><strong>flow_manager_args</strong> – Internal; used by the program runner. Leave unset. </p></li>
+<li><p><strong>alarm_fn</strong> – Optional (title, content) callback used only when <code class="docutils literal notranslate"><span class="pre">resolve_option</span></code> is “ASK”.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Throws<span class="colon">:</span></dt>
+<dd class="field-even"><p><span><span class="cpp-expr sig sig-inline cpp"><span class="n">std</span><span class="p">::</span><span class="n">runtime_error</span></span></span> – Under “STOP”, if the connect fails. </p>
+</dd>
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>true if the connection was established; false otherwise.</p>
+</dd>
+</dl>
+</dd></dl>
+
+</div>
+</dd></dl>
+
+</section>
+</section>
+
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="cpp.rby1.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">RBY1</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="cpp.plugin.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Plugin</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+<div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> On this page
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#sdk">SDK</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv412RBProgramSDK"><code class="docutils literal notranslate"><span class="pre">RBProgramSDK</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N12RBProgramSDK3logERKNSt6stringERKNSt6stringERKNSt6stringEb18FlowManagerArgsPtr"><code class="docutils literal notranslate"><span class="pre">log()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N12RBProgramSDK7get_rpcERKNSt6stringE"><code class="docutils literal notranslate"><span class="pre">get_rpc()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N12RBProgramSDK13set_variablesERKN8nlohmann4jsonE18FlowManagerArgsPtr"><code class="docutils literal notranslate"><span class="pre">set_variables()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N12RBProgramSDK11make_scriptERKNSt6stringENSt8optionalINSt6stringEEE18FlowManagerArgsPtr"><code class="docutils literal notranslate"><span class="pre">make_script()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N12RBProgramSDK11simple_waitEd18FlowManagerArgsPtr"><code class="docutils literal notranslate"><span class="pre">simple_wait()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N12RBProgramSDK9all_pauseE18FlowManagerArgsPtr"><code class="docutils literal notranslate"><span class="pre">all_pause()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N12RBProgramSDK8all_stopE18FlowManagerArgsPtr"><code class="docutils literal notranslate"><span class="pre">all_stop()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N12RBProgramSDK20program_flow_controlERKNSt6stringERKNSt6stringE18FlowManagerArgsPtr"><code class="docutils literal notranslate"><span class="pre">program_flow_control()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N12RBProgramSDK5alarmERKNSt6stringERKNSt6stringERKNSt6stringE18FlowManagerArgsPtr"><code class="docutils literal notranslate"><span class="pre">alarm()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N12RBProgramSDK13alarm_or_haltERKNSt6stringERKNSt6stringEbbRKNSt6stringERKN8nlohmann4jsonERKN8nlohmann4jsonE18FlowManagerArgsPtrb"><code class="docutils literal notranslate"><span class="pre">alarm_or_halt()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N12RBProgramSDK15debug_variablesERKNSt6stringERKNSt6stringEbRKN8nlohmann4jsonERKN8nlohmann4jsonERKNSt6stringE18FlowManagerArgsPtrb"><code class="docutils literal notranslate"><span class="pre">debug_variables()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N12RBProgramSDK10user_inputERKNSt6stringERKN8nlohmann4jsonERKNSt6stringE18FlowManagerArgsPtrbb"><code class="docutils literal notranslate"><span class="pre">user_input()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N12RBProgramSDK11user_selectERKNSt6stringERKN8nlohmann4jsonERKN8nlohmann4jsonERKN8nlohmann4jsonERKN8nlohmann4jsonERKN8nlohmann4jsonE18FlowManagerArgsPtr"><code class="docutils literal notranslate"><span class="pre">user_select()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N12RBProgramSDK17get_digital_inputERKNSt6stringE"><code class="docutils literal notranslate"><span class="pre">get_digital_input()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N12RBProgramSDK9interfaceERKNSt6stringEN6muscat21InterfacePayloadUnionE18FlowManagerArgsPtr"><code class="docutils literal notranslate"><span class="pre">interface()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N12RBProgramSDK4waitERKNSt6stringERKNSt6stringERKNSt6stringENSt8optionalIdEENSt8optionalI28ProgramDigitalInputConditionEENSt8optionalIdEE18FlowManagerArgsPtr"><code class="docutils literal notranslate"><span class="pre">wait()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N12RBProgramSDK14change_programENSt8optionalINSt6stringEEENSt8optionalINSt6stringEEE18FlowManagerArgsPtr"><code class="docutils literal notranslate"><span class="pre">change_program()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N12RBProgramSDK14plugin_executeERKNSt6stringE18FlowManagerArgsPtrRKN8nlohmann4jsonE"><code class="docutils literal notranslate"><span class="pre">plugin_execute()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N12RBProgramSDK12before_closeEv"><code class="docutils literal notranslate"><span class="pre">before_close()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#types">Types</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv418RpcManagerRegistry"><code class="docutils literal notranslate"><span class="pre">RpcManagerRegistry</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv428ProgramDigitalInputCondition"><code class="docutils literal notranslate"><span class="pre">ProgramDigitalInputCondition</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#program-program-interface-hpp">program/program_interface.hpp</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv420rb_program_interface"><code class="docutils literal notranslate"><span class="pre">rb_program_interface</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N20rb_program_interface19execute_modbus_readER10RpcManagerRKNSt6stringERKNSt6stringEiiiiRKNSt6stringERKNSt6stringEd18FlowManagerArgsPtr7AlarmFn"><code class="docutils literal notranslate"><span class="pre">execute_modbus_read()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N20rb_program_interface20execute_modbus_writeER10RpcManagerRKNSt6stringERKNSt6stringEiiiRKNSt8optionalIN10rb_payload19WriteRegisterValuesEEERKNSt6stringEd18FlowManagerArgsPtr7AlarmFn"><code class="docutils literal notranslate"><span class="pre">execute_modbus_write()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N20rb_program_interface15execute_mc_readER10RpcManagerRKNSt6stringERKNSt6stringEiiRKNSt6stringERKNSt6stringEiiRKNSt6stringERKNSt6stringE18FlowManagerArgsPtr7AlarmFn"><code class="docutils literal notranslate"><span class="pre">execute_mc_read()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N20rb_program_interface16execute_mc_writeER10RpcManagerRKNSt6stringERKNSt6stringEiiRKNSt6stringERKNSt6stringEiRKNSt8optionalIN10rb_payload19WriteRegisterValuesEEERKNSt6stringE18FlowManagerArgsPtr7AlarmFn"><code class="docutils literal notranslate"><span class="pre">execute_mc_write()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N20rb_program_interface16execute_xgt_readER10RpcManagerRKNSt6stringERKNSt6stringEiiRKNSt6stringERKNSt6stringEiiRKNSt6stringERKNSt6stringE18FlowManagerArgsPtr7AlarmFn"><code class="docutils literal notranslate"><span class="pre">execute_xgt_read()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N20rb_program_interface17execute_xgt_writeER10RpcManagerRKNSt6stringERKNSt6stringEiiRKNSt6stringERKNSt6stringEiRKNSt8optionalIN10rb_payload19WriteRegisterValuesEEERKNSt6stringE18FlowManagerArgsPtr7AlarmFn"><code class="docutils literal notranslate"><span class="pre">execute_xgt_write()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N20rb_program_interface19execute_socket_readER10RpcManagerRKNSt6stringERKNSt6stringEiiRKNSt6stringERKNSt6stringEd18FlowManagerArgsPtr7AlarmFn"><code class="docutils literal notranslate"><span class="pre">execute_socket_read()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N20rb_program_interface20execute_socket_writeER10RpcManagerRKNSt6stringERKNSt6stringEiiRKNSt6stringERKNSt6stringE18FlowManagerArgsPtr7AlarmFn"><code class="docutils literal notranslate"><span class="pre">execute_socket_write()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N20rb_program_interface22execute_socket_connectER10RpcManagerRKNSt6stringERKNSt6stringEiRKNSt6stringE18FlowManagerArgsPtr7AlarmFn"><code class="docutils literal notranslate"><span class="pre">execute_socket_connect()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+  <div class="sidebar-secondary-item">
+
+  <div class="tocsection sourcelink">
+    <a href="../_sources/api/cpp.program.rst.txt">
+      <i class="fa-solid fa-file-lines"></i> Show Source
+    </a>
+  </div>
+</div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2026, Rainbow Robotics.
+      <br/>
+    
+  </p>
+</div>
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
+    <br/>
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+<p class="theme-version">
+  <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.21.0.
+</p></div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

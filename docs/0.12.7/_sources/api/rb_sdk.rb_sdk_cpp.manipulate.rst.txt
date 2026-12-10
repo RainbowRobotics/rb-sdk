@@ -1,0 +1,98 @@
+Manipulate
+==========
+
+.. code-block:: python
+
+   from rainbow.rb_sdk import RBManipulateSDK
+
+   sdk = RBManipulateSDK()
+
+SDK
+---
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBManipulateSDK
+   :show-inheritance:
+
+   Also has every function of :class:`RBBaseSDK` (``connect()``, ``log()``, ...).
+
+   .. rubric:: Functions
+
+   .. autosummary::
+      :nosignatures:
+
+      ~RBManipulateSDK.before_close
+      ~RBManipulateSDK.move_finish_at_stop
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSDK.before_close
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSDK.move_finish_at_stop
+
+Sub SDKs
+--------
+
+Attributes of :class:`RBManipulateSDK`. Each has its own page with the full function list.
+
+.. list-table::
+   :header-rows: 1
+
+   * - Attribute
+     - Class
+     - What it does
+   * - :doc:`sdk.state <rb_sdk.rb_sdk_cpp.manipulate.RBManipulateStateSDK>`
+     - :class:`RBManipulateStateSDK`
+     - Live robot state, power, servo, and simulation/real mode.
+   * - :doc:`sdk.program <rb_sdk.rb_sdk_cpp.manipulate.RBManipulateProgramSDK>`
+     - :class:`RBManipulateProgramSDK`
+     - Program flow on the robot: pause, resume, halt, home position.
+   * - :doc:`sdk.move <rb_sdk.rb_sdk_cpp.manipulate.RBManipulateMoveSDK>`
+     - :class:`RBManipulateMoveSDK`
+     - Motion commands: joint/linear moves, blends, jog, servo streaming.
+   * - :doc:`sdk.config <rb_sdk.rb_sdk_cpp.manipulate.RBManipulateConfigSDK>`
+     - :class:`RBManipulateConfigSDK`
+     - Robot settings: tools, user frames, collision, speed bar, impedance.
+   * - :doc:`sdk.io <rb_sdk.rb_sdk_cpp.manipulate.RBManipulateIOSDK>`
+     - :class:`RBManipulateIOSDK`
+     - Digital and analog outputs (side, ext, flange) and IO function settings.
+   * - :doc:`sdk.get_data <rb_sdk.rb_sdk_cpp.manipulate.RBManipulateGetDataSDK>`
+     - :class:`RBManipulateGetDataSDK`
+     - Read variables, call core functions, and compute move targets.
+   * - :doc:`sdk.point <rb_sdk.rb_sdk_cpp.manipulate.RBManipulatePointSDK>`
+     - :class:`RBManipulatePointSDK`
+     - Move to a single point; set_point picks the move type for you.
+   * - :doc:`sdk.service <rb_sdk.rb_sdk_cpp.manipulate.RBManipulateServiceSDK>`
+     - :class:`RBManipulateServiceSDK`
+     - Add-ons: welding, grippers, external axis, F/T sensor, protocols, replay.
+   * - :doc:`sdk.maintenance <rb_sdk.rb_sdk_cpp.manipulate.RBManipulateMaintenanceSDK>`
+     - :class:`RBManipulateMaintenanceSDK`
+     - Maintenance tools: brakes, encoder zero, origin calibration, joint gains.
+   * - :doc:`sdk.safety <rb_sdk.rb_sdk_cpp.manipulate.RBManipulateSafetySDK>`
+     - :class:`RBManipulateSafetySDK`
+     - Safety settings.
+   * - :doc:`sdk.flange <rb_sdk.rb_sdk_cpp.manipulate.RBManipulateFlangeSDK>`
+     - :class:`RBManipulateFlangeSDK`
+     - Flange settings: boot-up voltage, mounted tool, teach button, vibration sensor.
+   * - :doc:`sdk.vision <rb_sdk.rb_sdk_cpp.manipulate.RBManipulateVisionSDK>`
+     - :class:`RBManipulateVisionSDK`
+     - Vision cameras: Mech-Mind, Photoneo, Pickit.
+
+Types
+-----
+
+Argument and result types are on the :doc:`Types page <rb_sdk.rb_sdk_cpp.manipulate.types>`.
+
+.. toctree::
+   :hidden:
+
+   rb_sdk.rb_sdk_cpp.manipulate.RBManipulateStateSDK
+   rb_sdk.rb_sdk_cpp.manipulate.RBManipulateProgramSDK
+   rb_sdk.rb_sdk_cpp.manipulate.RBManipulateMoveSDK
+   rb_sdk.rb_sdk_cpp.manipulate.RBManipulateConfigSDK
+   rb_sdk.rb_sdk_cpp.manipulate.RBManipulateIOSDK
+   rb_sdk.rb_sdk_cpp.manipulate.RBManipulateGetDataSDK
+   rb_sdk.rb_sdk_cpp.manipulate.RBManipulatePointSDK
+   rb_sdk.rb_sdk_cpp.manipulate.RBManipulateServiceSDK
+   rb_sdk.rb_sdk_cpp.manipulate.RBManipulateMaintenanceSDK
+   rb_sdk.rb_sdk_cpp.manipulate.RBManipulateSafetySDK
+   rb_sdk.rb_sdk_cpp.manipulate.RBManipulateFlangeSDK
+   rb_sdk.rb_sdk_cpp.manipulate.RBManipulateVisionSDK
+   rb_sdk.rb_sdk_cpp.manipulate.types

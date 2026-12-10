@@ -1,0 +1,81 @@
+sdk.maintenance
+===============
+
+``sdk.maintenance`` of :class:`RBManipulateSDK` (:doc:`rb_sdk.rb_sdk_cpp.manipulate`).
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK
+   :show-inheritance:
+
+   Also has every function of :class:`RBBaseSDK` (``connect()``, ``log()``, ...).
+
+   .. rubric:: Functions
+
+   .. autosummary::
+      :nosignatures:
+
+      ~RBManipulateMaintenanceSDK.call_force_eater_on
+      ~RBManipulateMaintenanceSDK.call_joint_bno_change
+      ~RBManipulateMaintenanceSDK.call_joint_brake
+      ~RBManipulateMaintenanceSDK.call_joint_encoder_zero
+      ~RBManipulateMaintenanceSDK.call_joint_sensor_reset
+      ~RBManipulateMaintenanceSDK.call_persist_joint_erase
+      ~RBManipulateMaintenanceSDK.call_reboot_pc
+      ~RBManipulateMaintenanceSDK.call_send_can
+      ~RBManipulateMaintenanceSDK.call_shortcircuit_check
+      ~RBManipulateMaintenanceSDK.pop_can_message_check
+      ~RBManipulateMaintenanceSDK.pop_joint_big_input
+      ~RBManipulateMaintenanceSDK.pop_joint_dq_axis
+      ~RBManipulateMaintenanceSDK.pop_joint_gain_cur
+      ~RBManipulateMaintenanceSDK.pop_joint_gain_pos
+      ~RBManipulateMaintenanceSDK.pop_joint_infos
+      ~RBManipulateMaintenanceSDK.pop_joint_jam_over
+      ~RBManipulateMaintenanceSDK.pub_send_can
+      ~RBManipulateMaintenanceSDK.set_joint_big_input
+      ~RBManipulateMaintenanceSDK.set_joint_blind_error
+      ~RBManipulateMaintenanceSDK.set_joint_gain_cur
+      ~RBManipulateMaintenanceSDK.set_joint_gain_pos
+      ~RBManipulateMaintenanceSDK.set_joint_jam_over
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_force_eater_on
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_joint_bno_change
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_joint_brake
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_joint_encoder_zero
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_joint_sensor_reset
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_persist_joint_erase
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_reboot_pc
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_send_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_shortcircuit_check
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_can_message_check
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_joint_big_input
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_joint_dq_axis
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_joint_gain_cur
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_joint_gain_pos
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_joint_infos
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_joint_jam_over
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pub_send_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.set_joint_big_input
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.set_joint_blind_error
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.set_joint_gain_cur
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.set_joint_gain_pos
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.set_joint_jam_over

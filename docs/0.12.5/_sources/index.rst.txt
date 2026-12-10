@@ -1,0 +1,11 @@
+Rainbow Robotics SDK
+====================
+
+Version ``0.12.5``. API reference for the Python package ``rainbow-rb-sdk`` (PyPI) and the C++ library ``librb_sdk`` (apt).
+
+.. toctree::
+   :maxdepth: 2
+
+   api/python
+   api/cpp
+   api/return_types

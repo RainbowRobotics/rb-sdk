@@ -1,0 +1,54 @@
+sdk.program
+===========
+
+``sdk.program`` of :class:`RBManipulateSDK` (:doc:`rb_sdk.rb_sdk_cpp.manipulate`).
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK
+   :show-inheritance:
+
+   Also has every function of :class:`RBBaseSDK` (``connect()``, ``log()``, ...).
+
+   .. rubric:: Functions
+
+   .. autosummary::
+      :nosignatures:
+
+      ~RBManipulateProgramSDK.call_coredata_pub_frequency
+      ~RBManipulateProgramSDK.call_halt
+      ~RBManipulateProgramSDK.call_pause
+      ~RBManipulateProgramSDK.call_program_after
+      ~RBManipulateProgramSDK.call_program_before
+      ~RBManipulateProgramSDK.call_resume
+      ~RBManipulateProgramSDK.call_shared_memory_follow
+      ~RBManipulateProgramSDK.folder_finish_at
+      ~RBManipulateProgramSDK.position_home
+      ~RBManipulateProgramSDK.set_begin
+      ~RBManipulateProgramSDK.set_pin_point_or_joint
+      ~RBManipulateProgramSDK.setting
+      ~RBManipulateProgramSDK.tool_out
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_coredata_pub_frequency
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_halt
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_pause
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_program_after
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_program_before
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_resume
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_shared_memory_follow
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.folder_finish_at
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.position_home
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.set_begin
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.set_pin_point_or_joint
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.setting
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.tool_out

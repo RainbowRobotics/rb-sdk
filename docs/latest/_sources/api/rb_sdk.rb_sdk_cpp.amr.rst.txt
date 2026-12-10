@@ -1,0 +1,83 @@
+AMR
+===
+
+.. code-block:: python
+
+   from rainbow.rb_sdk import RBAmrSDK
+
+   sdk = RBAmrSDK()
+
+SDK
+---
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBAmrSDK
+   :show-inheritance:
+
+   .. rubric:: Functions
+
+   .. autosummary::
+      :nosignatures:
+
+      ~RBAmrSDK.connect
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSDK.connect
+
+Sub SDKs
+--------
+
+Attributes of :class:`RBAmrSDK`. Each has its own page with the full function list.
+
+.. list-table::
+   :header-rows: 1
+
+   * - Attribute
+     - Class
+     - What it does
+   * - :doc:`sdk.accessory <rb_sdk.rb_sdk_cpp.amr.RBAmrAccessorySDK>`
+     - :class:`RBAmrAccessorySDK`
+     - 
+   * - :doc:`sdk.capability <rb_sdk.rb_sdk_cpp.amr.RBAmrCapabilitySDK>`
+     - :class:`RBAmrCapabilitySDK`
+     - 
+   * - :doc:`sdk.control <rb_sdk.rb_sdk_cpp.amr.RBAmrControlSDK>`
+     - :class:`RBAmrControlSDK`
+     - 
+   * - :doc:`sdk.file <rb_sdk.rb_sdk_cpp.amr.RBAmrFileSDK>`
+     - :class:`RBAmrFileSDK`
+     - 
+   * - :doc:`sdk.localization <rb_sdk.rb_sdk_cpp.amr.RBAmrLocalizationSDK>`
+     - :class:`RBAmrLocalizationSDK`
+     - 
+   * - :doc:`sdk.map <rb_sdk.rb_sdk_cpp.amr.RBAmrMapSDK>`
+     - :class:`RBAmrMapSDK`
+     - 
+   * - :doc:`sdk.move <rb_sdk.rb_sdk_cpp.amr.RBAmrMoveSDK>`
+     - :class:`RBAmrMoveSDK`
+     - 
+   * - :doc:`sdk.program <rb_sdk.rb_sdk_cpp.amr.RBAmrProgramSDK>`
+     - :class:`RBAmrProgramSDK`
+     - 
+   * - :doc:`sdk.sensor <rb_sdk.rb_sdk_cpp.amr.RBAmrSensorSDK>`
+     - :class:`RBAmrSensorSDK`
+     - 
+   * - :doc:`sdk.setting <rb_sdk.rb_sdk_cpp.amr.RBAmrSettingSDK>`
+     - :class:`RBAmrSettingSDK`
+     - 
+   * - :doc:`sdk.status <rb_sdk.rb_sdk_cpp.amr.RBAmrStatusSDK>`
+     - :class:`RBAmrStatusSDK`
+     - 
+
+.. toctree::
+   :hidden:
+
+   rb_sdk.rb_sdk_cpp.amr.RBAmrAccessorySDK
+   rb_sdk.rb_sdk_cpp.amr.RBAmrCapabilitySDK
+   rb_sdk.rb_sdk_cpp.amr.RBAmrControlSDK
+   rb_sdk.rb_sdk_cpp.amr.RBAmrFileSDK
+   rb_sdk.rb_sdk_cpp.amr.RBAmrLocalizationSDK
+   rb_sdk.rb_sdk_cpp.amr.RBAmrMapSDK
+   rb_sdk.rb_sdk_cpp.amr.RBAmrMoveSDK
+   rb_sdk.rb_sdk_cpp.amr.RBAmrProgramSDK
+   rb_sdk.rb_sdk_cpp.amr.RBAmrSensorSDK
+   rb_sdk.rb_sdk_cpp.amr.RBAmrSettingSDK
+   rb_sdk.rb_sdk_cpp.amr.RBAmrStatusSDK
