@@ -1,0 +1,492 @@
+RBY1
+====
+
+.. code-block:: python
+
+   from rainbow.rb_sdk import RBRby1SDK, rby1
+
+   sdk = RBRby1SDK()
+
+SDK
+---
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBRby1CommandHandle
+   :show-inheritance:
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1CommandHandle.cancel
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1CommandHandle.get
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1CommandHandle.get_status
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1CommandHandle.is_done
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1CommandHandle.wait
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RBRby1CommandHandle.sync
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBRby1CommandHandleSync
+   :show-inheritance:
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1CommandHandleSync.get
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1CommandHandleSync.wait
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBRby1CommandStream
+   :show-inheritance:
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1CommandStream.cancel
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1CommandStream.is_done
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1CommandStream.request_feedback
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1CommandStream.send_command
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1CommandStream.wait
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RBRby1CommandStream.sync
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBRby1CommandStreamSync
+   :show-inheritance:
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1CommandStreamSync.request_feedback
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1CommandStreamSync.send_command
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1CommandStreamSync.wait
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBRby1SDK
+   :show-inheritance:
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.connect
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.disconnect
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.close
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.close_all_for_pid
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.connect_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.disconnect_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.instance
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.log
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.publish
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.query
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.query_all
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.query_one
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.receive_one
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.register_zenoh_queryable
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.register_zenoh_subscriber
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.transmit_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.zenoh_queryable
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.zenoh_subscribe
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RBRby1SDK.model
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.approach_j
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.approach_l
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.approach_stop
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.brake_engage
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.brake_release
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.cancel_control
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.cartesians_from_position
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.connect_robot
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.connect_wifi
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.control
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.create_command_stream
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.disable_control_manager
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.disconnect_robot
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.disconnect_wifi
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.download_file
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.emergency_stop
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.enable_control_manager
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.factory_reset_all_parameters
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.factory_reset_parameter
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.get_control_manager_state
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.get_dynamics
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.get_fault_log_list
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.get_head_position_pid_gains
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.get_joint_limits
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.get_last_log
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.get_left_arm_position_pid_gains
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.get_parameter
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.get_parameter_list
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.get_position_pid_gain
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.get_right_arm_position_pid_gains
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.get_robot_info
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.get_robot_model
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.get_serial_device_list
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.get_state
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.get_system_time
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.get_time_scale
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.get_torso_position_pid_gains
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.get_wifi_status
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.has_established_time_sync
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.home_offset_reset
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.import_robot_model
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.is_power_on
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.is_robot_connected
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.is_servo_on
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.log_stream_stats
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.move_j
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.move_l
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.open_serial_stream
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.power_off
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.power_on
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.reset_all_parameters
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.reset_battery_config
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.reset_fault_control_manager
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.reset_network_setting
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.reset_odometry
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.reset_parameter
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.scan_wifi
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.send_command
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.servo_off
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.servo_on
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.set_battery_config
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.set_battery_level
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.set_led_color
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.set_parameter
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.set_position_d_gain
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.set_position_i_gain
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.set_position_p_gain
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.set_position_pid_gain
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.set_position_pid_gain_object
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.set_preset_position
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.set_system_time
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.set_time_scale
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.set_tool_flange_digital_output
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.set_tool_flange_digital_output_dual
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.set_tool_flange_output_voltage
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.smooth_status
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.smoothjog_j
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.smoothjog_l
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.smoothjog_stop
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.start_log_stream
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.start_state_update
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.state_update_stats
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.stop
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.stop_log_stream
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.stop_state_update
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.sync_time
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SDK.wait_for_control_ready
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RBRby1SDK.sync
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBRby1SerialStream
+   :show-inheritance:
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SerialStream.connect
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SerialStream.disconnect
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SerialStream.cancel
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SerialStream.is_done
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SerialStream.is_opened
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SerialStream.read_stats
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SerialStream.wait
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SerialStream.write
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RBRby1SerialStream.sync
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBRby1SerialStreamSync
+   :show-inheritance:
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SerialStreamSync.connect
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SerialStreamSync.disconnect
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SerialStreamSync.wait
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SerialStreamSync.write
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK
+   :show-inheritance:
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.approach_j
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.approach_l
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.approach_stop
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.brake_engage
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.brake_release
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.cancel_control
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.cartesians_from_position
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.connect_robot
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.connect_wifi
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.control
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.create_command_stream
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.disable_control_manager
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.disconnect_robot
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.disconnect_wifi
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.download_file
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.emergency_stop
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.enable_control_manager
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.factory_reset_all_parameters
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.factory_reset_parameter
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.get_control_manager_state
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.get_dynamics
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.get_fault_log_list
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.get_head_position_pid_gains
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.get_joint_limits
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.get_last_log
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.get_left_arm_position_pid_gains
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.get_parameter
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.get_parameter_list
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.get_position_pid_gain
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.get_right_arm_position_pid_gains
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.get_robot_info
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.get_robot_model
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.get_serial_device_list
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.get_state
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.get_system_time
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.get_time_scale
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.get_torso_position_pid_gains
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.get_wifi_status
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.has_established_time_sync
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.home_offset_reset
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.import_robot_model
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.is_power_on
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.is_servo_on
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.move_j
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.move_l
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.open_serial_stream
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.power_off
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.power_on
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.reset_all_parameters
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.reset_battery_config
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.reset_fault_control_manager
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.reset_network_setting
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.reset_odometry
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.reset_parameter
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.scan_wifi
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.send_command
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.servo_off
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.servo_on
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.set_battery_config
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.set_battery_level
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.set_led_color
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.set_parameter
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.set_position_d_gain
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.set_position_i_gain
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.set_position_p_gain
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.set_position_pid_gain
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.set_position_pid_gain_object
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.set_preset_position
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.set_system_time
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.set_time_scale
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.set_tool_flange_digital_output
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.set_tool_flange_digital_output_dual
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.set_tool_flange_output_voltage
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.smoothjog_j
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.smoothjog_l
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.smoothjog_stop
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.start_log_stream
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.start_state_update
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.stop
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.stop_log_stream
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.stop_state_update
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.sync_time
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBRby1SyncSDK.wait_for_control_ready
+
+.. automodule:: rb_sdk.rb_sdk_cpp.rby1
+   :members:
+   :undoc-members:
+
+Exceptions
+----------
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBY1ConnectionError
+   :members:
+   :show-inheritance:
+   :undoc-members:
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBY1Error
+   :members:
+   :show-inheritance:
+   :undoc-members:

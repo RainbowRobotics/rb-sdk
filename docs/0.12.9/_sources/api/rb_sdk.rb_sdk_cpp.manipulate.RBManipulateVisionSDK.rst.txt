@@ -1,0 +1,126 @@
+sdk.vision
+==========
+
+``sdk.vision`` of :class:`RBManipulateSDK` (:doc:`rb_sdk.rb_sdk_cpp.manipulate`).
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK
+   :show-inheritance:
+
+   Also has every function of :class:`RBBaseSDK` (``connect()``, ``log()``, ...).
+
+   .. rubric:: Functions
+
+   .. autosummary::
+      :nosignatures:
+
+      ~RBManipulateVisionSDK.before_close
+      ~RBManipulateVisionSDK.execute_mechmind_connect
+      ~RBManipulateVisionSDK.execute_mechmind_get_poses
+      ~RBManipulateVisionSDK.execute_mechmind_set_recipe
+      ~RBManipulateVisionSDK.execute_mechmind_trigger
+      ~RBManipulateVisionSDK.execute_mechmind_trigger_and_get_poses
+      ~RBManipulateVisionSDK.execute_photoneo_connect
+      ~RBManipulateVisionSDK.execute_photoneo_get_object_pose
+      ~RBManipulateVisionSDK.execute_photoneo_get_trajectory
+      ~RBManipulateVisionSDK.execute_photoneo_initialize
+      ~RBManipulateVisionSDK.execute_photoneo_move_waypoints
+      ~RBManipulateVisionSDK.execute_photoneo_scan
+      ~RBManipulateVisionSDK.execute_photoneo_solution_ask
+      ~RBManipulateVisionSDK.execute_photoneo_solution_change
+      ~RBManipulateVisionSDK.execute_photoneo_solution_start
+      ~RBManipulateVisionSDK.execute_photoneo_solution_stop
+      ~RBManipulateVisionSDK.execute_pickit_build_background
+      ~RBManipulateVisionSDK.execute_pickit_capture_image
+      ~RBManipulateVisionSDK.execute_pickit_check_mode
+      ~RBManipulateVisionSDK.execute_pickit_compute_calib
+      ~RBManipulateVisionSDK.execute_pickit_configure
+      ~RBManipulateVisionSDK.execute_pickit_configure_calib
+      ~RBManipulateVisionSDK.execute_pickit_connect
+      ~RBManipulateVisionSDK.execute_pickit_find_calib_plate
+      ~RBManipulateVisionSDK.execute_pickit_get_pick_point_data
+      ~RBManipulateVisionSDK.execute_pickit_look_for_objects
+      ~RBManipulateVisionSDK.execute_pickit_look_for_objects_with_retries
+      ~RBManipulateVisionSDK.execute_pickit_next_object
+      ~RBManipulateVisionSDK.execute_pickit_process_image
+      ~RBManipulateVisionSDK.execute_pickit_save_active_product
+      ~RBManipulateVisionSDK.execute_pickit_save_active_setup
+      ~RBManipulateVisionSDK.execute_pickit_save_snapshot
+      ~RBManipulateVisionSDK.execute_pickit_set_cylinder_dim
+      ~RBManipulateVisionSDK.execute_pickit_shutdown_system
+      ~RBManipulateVisionSDK.execute_pickit_update_robot_pose
+      ~RBManipulateVisionSDK.execute_pickit_validate_calib
+      ~RBManipulateVisionSDK.vision
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.before_close
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_mechmind_connect
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_mechmind_get_poses
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_mechmind_set_recipe
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_mechmind_trigger
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_mechmind_trigger_and_get_poses
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_photoneo_connect
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_photoneo_get_object_pose
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_photoneo_get_trajectory
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_photoneo_initialize
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_photoneo_move_waypoints
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_photoneo_scan
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_photoneo_solution_ask
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_photoneo_solution_change
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_photoneo_solution_start
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_photoneo_solution_stop
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_pickit_build_background
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_pickit_capture_image
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_pickit_check_mode
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_pickit_compute_calib
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_pickit_configure
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_pickit_configure_calib
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_pickit_connect
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_pickit_find_calib_plate
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_pickit_get_pick_point_data
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_pickit_look_for_objects
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_pickit_look_for_objects_with_retries
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_pickit_next_object
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_pickit_process_image
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_pickit_save_active_product
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_pickit_save_active_setup
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_pickit_save_snapshot
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_pickit_set_cylinder_dim
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_pickit_shutdown_system
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_pickit_update_robot_pose
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_pickit_validate_calib
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.vision

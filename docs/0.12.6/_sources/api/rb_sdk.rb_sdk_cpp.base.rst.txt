@@ -1,0 +1,92 @@
+Base
+====
+
+.. code-block:: python
+
+   from rainbow.rb_sdk import RBBaseSDK
+
+SDK
+---
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBBaseSDK
+   :show-inheritance:
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBBaseSDK.connect
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBBaseSDK.disconnect
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBBaseSDK.close
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBBaseSDK.close_all_for_pid
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBBaseSDK.connect_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBBaseSDK.disconnect_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBBaseSDK.instance
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBBaseSDK.log
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBBaseSDK.publish
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBBaseSDK.query
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBBaseSDK.query_all
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBBaseSDK.query_one
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBBaseSDK.receive_one
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBBaseSDK.register_zenoh_queryable
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBBaseSDK.register_zenoh_subscriber
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBBaseSDK.transmit_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBBaseSDK.zenoh_queryable
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBBaseSDK.zenoh_subscribe
+
+Types
+-----
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.ConnectOptions
+   :show-inheritance:
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.ConnectOptions.heartbeat
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.ConnectOptions.host
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.ConnectOptions.mesh_probe_interval
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.ConnectOptions.mesh_probe_timeout
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.ConnectOptions.mesh_timeout
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.ConnectOptions.token
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.ConnectOptions.ttl
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.ConnectOptions.zenoh_port
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.QueuedSample
+   :show-inheritance:
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.QueuedSample.attachment
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.QueuedSample.key
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.QueuedSample.payload
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RawReply
+   :show-inheritance:
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RawReply.attachment
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RawReply.encoding
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RawReply.is_error
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RawReply.key
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RawReply.payload

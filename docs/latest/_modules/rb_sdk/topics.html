@@ -1,0 +1,656 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>rb_sdk.topics &#8212; rb-sdk 0.12.10 documentation</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../_static/styles/theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=8f2a1f02" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../../_static/scripts/fontawesome.js?digest=cb8930eaaf36d9849b67"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67" />
+<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67" />
+
+    <script src="../../_static/documentation_options.js?v=d52a9622"></script>
+    <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '_modules/rb_sdk/topics';</script>
+    <script>
+        DOCUMENTATION_OPTIONS.theme_version = '0.21.0';
+        DOCUMENTATION_OPTIONS.theme_switcher_json_url = 'https://rainbowrobotics.github.io/rb-sdk/docs/switcher.json';
+        DOCUMENTATION_OPTIONS.theme_switcher_version_match = '0.12.10';
+        DOCUMENTATION_OPTIONS.show_version_warning_banner =
+            true;
+        </script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="0.12.10" />
+  
+    
+    <script src="../../_static/searchtools.js"></script>
+    <script src="../../_static/language_data.js"></script>
+    <script src="../../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">rb-sdk 0.12.10 documentation</p>
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../api/python.html">
+    Python SDK
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../api/cpp.html">
+    C++ SDK
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../api/return_types.html">
+    FlatBuffers Types
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+<div class="version-switcher__container dropdown pst-js-only">
+  <button id="pst-version-switcher-button-2"
+    type="button"
+    class="version-switcher__button btn btn-sm dropdown-toggle"
+    data-bs-toggle="dropdown"
+    aria-haspopup="listbox"
+    aria-controls="pst-version-switcher-list-2"
+    aria-label="Version switcher list"
+  >
+    Choose version  <!-- this text may get changed later by javascript -->
+    <span class="caret"></span>
+  </button>
+  <div id="pst-version-switcher-list-2"
+    class="version-switcher__menu dropdown-menu list-group-flush py-0"
+    role="listbox" aria-labelledby="pst-version-switcher-button-2">
+    <!-- dropdown will be populated by javascript on page load -->
+  </div>
+</div></div>
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/RainbowRobotics/rb-sdk" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://pypi.org/project/rainbow-rb-sdk/" title="PyPI" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-python fa-lg" aria-hidden="true"></i><span class="visually-hidden">PyPI</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../api/python.html">
+    Python SDK
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../api/cpp.html">
+    C++ SDK
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../api/return_types.html">
+    FlatBuffers Types
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+<div class="version-switcher__container dropdown pst-js-only">
+  <button id="pst-version-switcher-button-3"
+    type="button"
+    class="version-switcher__button btn btn-sm dropdown-toggle"
+    data-bs-toggle="dropdown"
+    aria-haspopup="listbox"
+    aria-controls="pst-version-switcher-list-3"
+    aria-label="Version switcher list"
+  >
+    Choose version  <!-- this text may get changed later by javascript -->
+    <span class="caret"></span>
+  </button>
+  <div id="pst-version-switcher-list-3"
+    class="version-switcher__menu dropdown-menu list-group-flush py-0"
+    role="listbox" aria-labelledby="pst-version-switcher-button-3">
+    <!-- dropdown will be populated by javascript on page load -->
+  </div>
+</div></div>
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/RainbowRobotics/rb-sdk" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://pypi.org/project/rainbow-rb-sdk/" title="PyPI" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-python fa-lg" aria-hidden="true"></i><span class="visually-hidden">PyPI</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-home"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="../index.html" class="nav-link">Module code</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">rb_sdk.topics</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <h1>Source code for rb_sdk.topics</h1><div class="highlight"><pre>
+<span></span><span class="sd">&quot;&quot;&quot;Topics of the arms and the AMR, each with its payload type.</span>
+
+<span class="sd">Every topic also has an ``on_*`` method on the SDK that does the same, for</span>
+<span class="sd">example ``sdk.state.on_state_core()``. Its documentation lists the payload</span>
+<span class="sd">fields.</span>
+
+<span class="sd">Example:</span>
+<span class="sd">```</span>
+<span class="sd">from rainbow.rb_sdk import RBManipulateSDK, topics</span>
+
+<span class="sd">sdk = RBManipulateSDK()</span>
+
+<span class="sd">@sdk.zenoh_subscribe(topics.STATE_CORE)</span>
+<span class="sd">def on_state(*, robot_model, obj_payload):</span>
+<span class="sd">    print(robot_model, obj_payload.jointQEnc)</span>
+<span class="sd">```</span>
+<span class="sd">&quot;&quot;&quot;</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">dataclasses</span><span class="w"> </span><span class="kn">import</span> <span class="n">dataclass</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">rb_flat_buffers.IPC.State_Core</span><span class="w"> </span><span class="kn">import</span> <span class="n">State_CoreT</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">rb_flat_buffers.IPC.State_Log</span><span class="w"> </span><span class="kn">import</span> <span class="n">State_LogT</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">rb_flat_buffers.SLAMNAV.AMRLog</span><span class="w"> </span><span class="kn">import</span> <span class="n">AMRLogT</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">rb_flat_buffers.SLAMNAV.CamDepth</span><span class="w"> </span><span class="kn">import</span> <span class="n">CamDepthT</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">rb_flat_buffers.SLAMNAV.ChargingNotice</span><span class="w"> </span><span class="kn">import</span> <span class="n">ChargingNoticeT</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">rb_flat_buffers.SLAMNAV.InfoStatus</span><span class="w"> </span><span class="kn">import</span> <span class="n">InfoStatusT</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">rb_flat_buffers.SLAMNAV.LidarData</span><span class="w"> </span><span class="kn">import</span> <span class="n">LidarDataT</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">rb_flat_buffers.SLAMNAV.MappingCloud</span><span class="w"> </span><span class="kn">import</span> <span class="n">MappingCloudT</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">rb_flat_buffers.SLAMNAV.MappingKeyFRM</span><span class="w"> </span><span class="kn">import</span> <span class="n">MappingKeyFRMT</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">rb_flat_buffers.SLAMNAV.MarkerDetectionList</span><span class="w"> </span><span class="kn">import</span> <span class="n">MarkerDetectionListT</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">rb_flat_buffers.SLAMNAV.MoveStatus</span><span class="w"> </span><span class="kn">import</span> <span class="n">MoveStatusT</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">rb_flat_buffers.SLAMNAV.MultiArrival</span><span class="w"> </span><span class="kn">import</span> <span class="n">MultiArrivalT</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">rb_flat_buffers.SLAMNAV.NotifyMessageList</span><span class="w"> </span><span class="kn">import</span> <span class="n">NotifyMessageListT</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">rb_flat_buffers.SLAMNAV.ObsMap</span><span class="w"> </span><span class="kn">import</span> <span class="n">ObsMapT</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">rb_flat_buffers.SLAMNAV.Path</span><span class="w"> </span><span class="kn">import</span> <span class="n">PathT</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">rb_flat_buffers.SLAMNAV.ResultControlDock</span><span class="w"> </span><span class="kn">import</span> <span class="n">ResultControlDockT</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">rb_flat_buffers.SLAMNAV.ResultLocalization</span><span class="w"> </span><span class="kn">import</span> <span class="n">ResultLocalizationT</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">rb_flat_buffers.SLAMNAV.ResultMapLoad</span><span class="w"> </span><span class="kn">import</span> <span class="n">ResultMapLoadT</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">rb_flat_buffers.SLAMNAV.ResultMove</span><span class="w"> </span><span class="kn">import</span> <span class="n">ResultMoveT</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">rb_flat_buffers.SLAMNAV.Status</span><span class="w"> </span><span class="kn">import</span> <span class="n">StatusT</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">rb_flat_buffers.SLAMNAV.StatusActionHistory</span><span class="w"> </span><span class="kn">import</span> <span class="n">StatusActionHistoryT</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">rb_flat_buffers.SLAMNAV.StatusActionQueue</span><span class="w"> </span><span class="kn">import</span> <span class="n">StatusActionQueueT</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">rb_flat_buffers.SLAMNAV.StatusObstacle</span><span class="w"> </span><span class="kn">import</span> <span class="n">StatusObstacleT</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">rb_flat_buffers.SLAMNAV.StatusSafety</span><span class="w"> </span><span class="kn">import</span> <span class="n">StatusSafetyT</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">rb_flat_buffers.SLAMNAV.Trajectory</span><span class="w"> </span><span class="kn">import</span> <span class="n">TrajectoryT</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">rb_zenoh.schema</span><span class="w"> </span><span class="kn">import</span> <span class="n">OverflowPolicy</span><span class="p">,</span> <span class="n">SubscribeOptions</span>
+
+
+<div class="viewcode-block" id="Topic">
+<a class="viewcode-back" href="../../api/rb_sdk.topics.html#rb_sdk.topics.Topic">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">Topic</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;One subscribable topic.</span>
+
+<span class="sd">    Attributes:</span>
+<span class="sd">        key: Zenoh key. The first ``*`` is the robot model.</span>
+<span class="sd">        flatbuffer_obj_t: Type of ``obj_payload`` in the callback.</span>
+<span class="sd">        opts: Subscription options used unless the caller gives its own. None</span>
+<span class="sd">            keeps only the newest message when the callback is slow.</span>
+<span class="sd">    &quot;&quot;&quot;</span>
+
+    <span class="n">key</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">flatbuffer_obj_t</span><span class="p">:</span> <span class="nb">type</span>
+    <span class="n">opts</span><span class="p">:</span> <span class="n">SubscribeOptions</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span></div>
+
+
+
+<span class="c1"># 결과·알림은 하나하나가 의미 있다 — 최신값만 남기지 않고 순서대로 전부 넘긴다.</span>
+<span class="n">_EVERY_MESSAGE</span> <span class="o">=</span> <span class="n">SubscribeOptions</span><span class="p">(</span><span class="n">dispatch</span><span class="o">=</span><span class="s2">&quot;queue&quot;</span><span class="p">,</span> <span class="n">maxsize</span><span class="o">=</span><span class="mi">200</span><span class="p">,</span> <span class="n">overflow</span><span class="o">=</span><span class="n">OverflowPolicy</span><span class="o">.</span><span class="n">DROP_OLDEST</span><span class="p">)</span>
+
+<span class="n">STATE_CORE</span> <span class="o">=</span> <span class="n">Topic</span><span class="p">(</span><span class="s2">&quot;*/state_core&quot;</span><span class="p">,</span> <span class="n">State_CoreT</span><span class="p">)</span>
+<span class="sd">&quot;&quot;&quot;Sent whenever the robot sends the state of an arm or torso. See ``RBManipulateStateSDK.on_state_core()`` for the payload fields.&quot;&quot;&quot;</span>
+
+<span class="n">STATE_LOG</span> <span class="o">=</span> <span class="n">Topic</span><span class="p">(</span><span class="s2">&quot;*/state_log&quot;</span><span class="p">,</span> <span class="n">State_LogT</span><span class="p">,</span> <span class="n">_EVERY_MESSAGE</span><span class="p">)</span>
+<span class="sd">&quot;&quot;&quot;Sent whenever an arm or torso writes a log message. See ``RBManipulateStateSDK.on_state_log()`` for the payload fields.&quot;&quot;&quot;</span>
+
+<span class="n">AMR_STATUS</span> <span class="o">=</span> <span class="n">Topic</span><span class="p">(</span><span class="s2">&quot;amr/*/status&quot;</span><span class="p">,</span> <span class="n">StatusT</span><span class="p">)</span>
+<span class="sd">&quot;&quot;&quot;Sent whenever the AMR sends its status. See ``RBAmrStatusSDK.on_status()`` for the payload fields.&quot;&quot;&quot;</span>
+
+<span class="n">AMR_MOVE_STATUS</span> <span class="o">=</span> <span class="n">Topic</span><span class="p">(</span><span class="s2">&quot;amr/*/moveStatus&quot;</span><span class="p">,</span> <span class="n">MoveStatusT</span><span class="p">)</span>
+<span class="sd">&quot;&quot;&quot;Sent whenever the AMR sends its position and move state. See ``RBAmrStatusSDK.on_move_status()`` for the payload fields.&quot;&quot;&quot;</span>
+
+<span class="n">AMR_INFO_STATUS</span> <span class="o">=</span> <span class="n">Topic</span><span class="p">(</span><span class="s2">&quot;amr/*/infoStatus&quot;</span><span class="p">,</span> <span class="n">InfoStatusT</span><span class="p">)</span>
+<span class="sd">&quot;&quot;&quot;Sent whenever the AMR sends its list of display information. See ``RBAmrStatusSDK.on_info_status()`` for the payload fields.&quot;&quot;&quot;</span>
+
+<span class="n">AMR_SAFETY</span> <span class="o">=</span> <span class="n">Topic</span><span class="p">(</span><span class="s2">&quot;amr/*/safety&quot;</span><span class="p">,</span> <span class="n">StatusSafetyT</span><span class="p">)</span>
+<span class="sd">&quot;&quot;&quot;Sent whenever the AMR sends its safety signals. See ``RBAmrStatusSDK.on_safety()`` for the payload fields.&quot;&quot;&quot;</span>
+
+<span class="n">AMR_OBSTACLE</span> <span class="o">=</span> <span class="n">Topic</span><span class="p">(</span><span class="s2">&quot;amr/*/obstacle&quot;</span><span class="p">,</span> <span class="n">StatusObstacleT</span><span class="p">,</span> <span class="n">_EVERY_MESSAGE</span><span class="p">)</span>
+<span class="sd">&quot;&quot;&quot;Sent whenever an obstacle blocks the AMR, and when it is cleared. See ``RBAmrStatusSDK.on_obstacle()`` for the payload fields.&quot;&quot;&quot;</span>
+
+<span class="n">AMR_LIDAR_2D</span> <span class="o">=</span> <span class="n">Topic</span><span class="p">(</span><span class="s2">&quot;amr/*/socket/lidar2d&quot;</span><span class="p">,</span> <span class="n">LidarDataT</span><span class="p">)</span>
+<span class="sd">&quot;&quot;&quot;Sent whenever the AMR sends a 2D lidar scan. See ``RBAmrStatusSDK.on_lidar2d()`` for the payload fields.&quot;&quot;&quot;</span>
+
+<span class="n">AMR_LIDAR_3D</span> <span class="o">=</span> <span class="n">Topic</span><span class="p">(</span><span class="s2">&quot;amr/*/socket/lidar3d&quot;</span><span class="p">,</span> <span class="n">LidarDataT</span><span class="p">)</span>
+<span class="sd">&quot;&quot;&quot;Sent whenever the AMR sends a 3D lidar scan. See ``RBAmrStatusSDK.on_lidar3d()`` for the payload fields.&quot;&quot;&quot;</span>
+
+<span class="n">AMR_GLOBAL_PATH</span> <span class="o">=</span> <span class="n">Topic</span><span class="p">(</span><span class="s2">&quot;amr/*/socket/globalPath&quot;</span><span class="p">,</span> <span class="n">PathT</span><span class="p">)</span>
+<span class="sd">&quot;&quot;&quot;Sent whenever the AMR sends a new global path. See ``RBAmrStatusSDK.on_global_path()`` for the payload fields.&quot;&quot;&quot;</span>
+
+<span class="n">AMR_LOCAL_PATH</span> <span class="o">=</span> <span class="n">Topic</span><span class="p">(</span><span class="s2">&quot;amr/*/socket/localPath&quot;</span><span class="p">,</span> <span class="n">PathT</span><span class="p">)</span>
+<span class="sd">&quot;&quot;&quot;Sent whenever the AMR sends a new local path. See ``RBAmrStatusSDK.on_local_path()`` for the payload fields.&quot;&quot;&quot;</span>
+
+<span class="n">AMR_TRAJECTORY</span> <span class="o">=</span> <span class="n">Topic</span><span class="p">(</span><span class="s2">&quot;amr/*/socket/trajectory&quot;</span><span class="p">,</span> <span class="n">TrajectoryT</span><span class="p">)</span>
+<span class="sd">&quot;&quot;&quot;Sent whenever the AMR sends its predicted trajectory. See ``RBAmrStatusSDK.on_trajectory()`` for the payload fields.&quot;&quot;&quot;</span>
+
+<span class="n">AMR_OBSTACLE_MAP</span> <span class="o">=</span> <span class="n">Topic</span><span class="p">(</span><span class="s2">&quot;amr/*/socket/obsMap&quot;</span><span class="p">,</span> <span class="n">ObsMapT</span><span class="p">)</span>
+<span class="sd">&quot;&quot;&quot;Sent whenever the AMR updates its obstacle map. See ``RBAmrStatusSDK.on_obstacle_map()`` for the payload fields.&quot;&quot;&quot;</span>
+
+<span class="n">AMR_CAMERA_DEPTH</span> <span class="o">=</span> <span class="n">Topic</span><span class="p">(</span><span class="s2">&quot;amr/*/socket/camDepth/*&quot;</span><span class="p">,</span> <span class="n">CamDepthT</span><span class="p">)</span>
+<span class="sd">&quot;&quot;&quot;Sent whenever a depth camera of the AMR sends a frame. See ``RBAmrStatusSDK.on_camera_depth()`` for the payload fields.&quot;&quot;&quot;</span>
+
+<span class="n">AMR_NOTIFY</span> <span class="o">=</span> <span class="n">Topic</span><span class="p">(</span><span class="s2">&quot;amr/*/notify/messages&quot;</span><span class="p">,</span> <span class="n">NotifyMessageListT</span><span class="p">,</span> <span class="n">_EVERY_MESSAGE</span><span class="p">)</span>
+<span class="sd">&quot;&quot;&quot;Sent whenever the AMR sends notifications for the user. See ``RBAmrStatusSDK.on_notify()`` for the payload fields.&quot;&quot;&quot;</span>
+
+<span class="n">AMR_LOG</span> <span class="o">=</span> <span class="n">Topic</span><span class="p">(</span><span class="s2">&quot;amr/*/log/write&quot;</span><span class="p">,</span> <span class="n">AMRLogT</span><span class="p">,</span> <span class="n">_EVERY_MESSAGE</span><span class="p">)</span>
+<span class="sd">&quot;&quot;&quot;Sent whenever the AMR writes a log message. See ``RBAmrStatusSDK.on_log()`` for the payload fields.&quot;&quot;&quot;</span>
+
+<span class="n">AMR_MOVE_RESULT</span> <span class="o">=</span> <span class="n">Topic</span><span class="p">(</span><span class="s2">&quot;amr/*/move/result&quot;</span><span class="p">,</span> <span class="n">ResultMoveT</span><span class="p">,</span> <span class="n">_EVERY_MESSAGE</span><span class="p">)</span>
+<span class="sd">&quot;&quot;&quot;Sent whenever a move of the AMR starts or ends. See ``RBAmrMoveSDK.on_move_result()`` for the payload fields.&quot;&quot;&quot;</span>
+
+<span class="n">AMR_ACTION_QUEUE</span> <span class="o">=</span> <span class="n">Topic</span><span class="p">(</span><span class="s2">&quot;amr/*/multi/queue&quot;</span><span class="p">,</span> <span class="n">StatusActionQueueT</span><span class="p">)</span>
+<span class="sd">&quot;&quot;&quot;Sent whenever the AMR sends its queue of waiting moves. See ``RBAmrMoveSDK.on_action_queue()`` for the payload fields.&quot;&quot;&quot;</span>
+
+<span class="n">AMR_ACTION_HISTORY</span> <span class="o">=</span> <span class="n">Topic</span><span class="p">(</span><span class="s2">&quot;amr/*/multi/history&quot;</span><span class="p">,</span> <span class="n">StatusActionHistoryT</span><span class="p">)</span>
+<span class="sd">&quot;&quot;&quot;Sent whenever the AMR sends its running and finished moves. See ``RBAmrMoveSDK.on_action_history()`` for the payload fields.&quot;&quot;&quot;</span>
+
+<span class="n">AMR_MULTI_ARRIVAL</span> <span class="o">=</span> <span class="n">Topic</span><span class="p">(</span><span class="s2">&quot;amr/*/multi/arrival&quot;</span><span class="p">,</span> <span class="n">MultiArrivalT</span><span class="p">,</span> <span class="n">_EVERY_MESSAGE</span><span class="p">)</span>
+<span class="sd">&quot;&quot;&quot;Sent whenever the fleet manager reports where the AMR is. See ``RBAmrMoveSDK.on_multi_arrival()`` for the payload fields.&quot;&quot;&quot;</span>
+
+<span class="n">AMR_CHARGING_NOTICE</span> <span class="o">=</span> <span class="n">Topic</span><span class="p">(</span><span class="s2">&quot;amr/*/charging/notice&quot;</span><span class="p">,</span> <span class="n">ChargingNoticeT</span><span class="p">)</span>
+<span class="sd">&quot;&quot;&quot;Sent whenever the fleet manager reports whether the charger is free. See ``RBAmrMoveSDK.on_charging_notice()`` for the payload fields.&quot;&quot;&quot;</span>
+
+<span class="n">AMR_MAP_RESULT</span> <span class="o">=</span> <span class="n">Topic</span><span class="p">(</span><span class="s2">&quot;amr/*/map/result&quot;</span><span class="p">,</span> <span class="n">ResultMapLoadT</span><span class="p">,</span> <span class="n">_EVERY_MESSAGE</span><span class="p">)</span>
+<span class="sd">&quot;&quot;&quot;Sent whenever loading a map starts or ends. See ``RBAmrMapSDK.on_map_result()`` for the payload fields.&quot;&quot;&quot;</span>
+
+<span class="n">AMR_MAPPING_CLOUD</span> <span class="o">=</span> <span class="n">Topic</span><span class="p">(</span><span class="s2">&quot;amr/*/socket/mappingCloud&quot;</span><span class="p">,</span> <span class="n">MappingCloudT</span><span class="p">,</span> <span class="n">_EVERY_MESSAGE</span><span class="p">)</span>
+<span class="sd">&quot;&quot;&quot;Sent whenever the AMR sends the point cloud of the map it is building. See ``RBAmrMapSDK.on_mapping_cloud()`` for the payload fields.&quot;&quot;&quot;</span>
+
+<span class="n">AMR_MAPPING_KEY_FRAME</span> <span class="o">=</span> <span class="n">Topic</span><span class="p">(</span><span class="s2">&quot;amr/*/socket/mappingKeyFRM&quot;</span><span class="p">,</span> <span class="n">MappingKeyFRMT</span><span class="p">,</span> <span class="n">_EVERY_MESSAGE</span><span class="p">)</span>
+<span class="sd">&quot;&quot;&quot;Sent whenever the AMR adds a key frame to the map it is building. See ``RBAmrMapSDK.on_mapping_key_frame()`` for the payload fields.&quot;&quot;&quot;</span>
+
+<span class="n">AMR_MARKERS_DETECTED</span> <span class="o">=</span> <span class="n">Topic</span><span class="p">(</span><span class="s2">&quot;amr/*/marker/detected&quot;</span><span class="p">,</span> <span class="n">MarkerDetectionListT</span><span class="p">)</span>
+<span class="sd">&quot;&quot;&quot;Sent whenever the AMR cameras detect markers. See ``RBAmrSensorSDK.on_markers_detected()`` for the payload fields.&quot;&quot;&quot;</span>
+
+<span class="n">AMR_DOCK_RESULT</span> <span class="o">=</span> <span class="n">Topic</span><span class="p">(</span><span class="s2">&quot;amr/*/control/resultDock&quot;</span><span class="p">,</span> <span class="n">ResultControlDockT</span><span class="p">,</span> <span class="n">_EVERY_MESSAGE</span><span class="p">)</span>
+<span class="sd">&quot;&quot;&quot;Sent whenever docking or undocking starts or ends. See ``RBAmrControlSDK.on_dock_result()`` for the payload fields.&quot;&quot;&quot;</span>
+
+<span class="n">AMR_LOCALIZATION_RESULT</span> <span class="o">=</span> <span class="n">Topic</span><span class="p">(</span><span class="s2">&quot;amr/*/localization/result&quot;</span><span class="p">,</span> <span class="n">ResultLocalizationT</span><span class="p">,</span> <span class="n">_EVERY_MESSAGE</span><span class="p">)</span>
+<span class="sd">&quot;&quot;&quot;Sent whenever localization of the AMR starts or ends. See ``RBAmrLocalizationSDK.on_localization_result()`` for the payload fields.&quot;&quot;&quot;</span>
+</pre></div>
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67"></script>
+<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2026, Rainbow Robotics.
+      <br/>
+    
+  </p>
+</div>
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
+    <br/>
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+<p class="theme-version">
+  <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.21.0.
+</p></div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

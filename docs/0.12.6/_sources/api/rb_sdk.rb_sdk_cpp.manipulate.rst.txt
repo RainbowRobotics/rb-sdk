@@ -1,0 +1,1324 @@
+Manipulate
+==========
+
+.. code-block:: python
+
+   from rainbow.rb_sdk import RBManipulateSDK
+
+   sdk = RBManipulateSDK()
+
+SDK
+---
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBManipulateSDK
+   :show-inheritance:
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSDK.connect
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSDK.disconnect
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSDK.close
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSDK.close_all_for_pid
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSDK.connect_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSDK.disconnect_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSDK.instance
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSDK.log
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSDK.publish
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSDK.query
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSDK.query_all
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSDK.query_one
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSDK.receive_one
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSDK.register_zenoh_queryable
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSDK.register_zenoh_subscriber
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSDK.transmit_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSDK.zenoh_queryable
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSDK.zenoh_subscribe
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSDK.before_close
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSDK.move_finish_at_stop
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RBManipulateSDK.config
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RBManipulateSDK.flange
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RBManipulateSDK.get_data
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RBManipulateSDK.io
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RBManipulateSDK.maintenance
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RBManipulateSDK.move
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RBManipulateSDK.point
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RBManipulateSDK.program
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RBManipulateSDK.safety
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RBManipulateSDK.service
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RBManipulateSDK.state
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RBManipulateSDK.vision
+
+Sub SDKs
+--------
+
+Already available as attributes of :class:`RBManipulateSDK` (``sdk.move``, ``sdk.io``, ...), which is all most code needs. Each class below can also be created on its own when only that part is required.
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK
+   :show-inheritance:
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.connect
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.disconnect
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.close
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.close_all_for_pid
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.connect_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.disconnect_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.instance
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.log
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.publish
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.query
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.query_all
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.query_one
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.receive_one
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.register_zenoh_queryable
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.register_zenoh_subscriber
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.transmit_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.zenoh_queryable
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.zenoh_subscribe
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.call_config_controlbox
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.call_config_flangeoption
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.call_config_globpinlist
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.call_config_gripperattach
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.call_config_network
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.call_config_robotarm
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.call_config_toollist
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.call_datalog_done
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.call_datalog_start
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.call_speedbar
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.call_vibration_motion_off
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.call_vibration_motion_on
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.pop_gravity_vector
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.pub_realtime_index
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.save_area_parameter
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.save_basic_joint_impedance
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.save_collision_parameter
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.save_coredata_pub_frequency
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.save_deflection_compensation
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.save_direct_teach_sensitivity
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.save_globpin_parameter
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.save_gravity_parameter
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.save_gripper_attachment
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.save_joint_kinematic_limit
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.save_led_color_option
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.save_robot_code
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.save_selfcoll_parameter
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.save_tool_list_parameter
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.save_user_frame_parameter
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_ascii_functioncall
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_din_function_mask
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_dout_function_mask
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_external_axis_sync
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_fixed_speed
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_freedrive
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_jacob_speed_mode
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_joint_impedance
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_joint_reference_filter
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_master_mode
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_move_break
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_oprange_check
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_out_collision_para
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_program_flow_manage
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_realtime_index
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_remote_tcp
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_self_collision_blind
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_self_collision_para
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_self_vibration_mode
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_shift
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_shift_landmark
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_tcp_speed_bound
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_timeconstraint
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_toollist_num
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_userframe_3points
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_userframe_6dof
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_userframe_num
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_userframe_tcp
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_wrist_singularity_mode
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBManipulateFlangeSDK
+   :show-inheritance:
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateFlangeSDK.connect
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateFlangeSDK.disconnect
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateFlangeSDK.close
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateFlangeSDK.close_all_for_pid
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateFlangeSDK.connect_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateFlangeSDK.disconnect_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateFlangeSDK.instance
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateFlangeSDK.log
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateFlangeSDK.publish
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateFlangeSDK.query
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateFlangeSDK.query_all
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateFlangeSDK.query_one
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateFlangeSDK.receive_one
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateFlangeSDK.register_zenoh_queryable
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateFlangeSDK.register_zenoh_subscriber
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateFlangeSDK.transmit_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateFlangeSDK.zenoh_queryable
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateFlangeSDK.zenoh_subscribe
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateFlangeSDK.save_flange_bootup_dc_voltage
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateFlangeSDK.save_flange_bootup_mount_tool
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateFlangeSDK.save_flange_dt_button_role
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateFlangeSDK.save_flange_vibration_sensor
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBManipulateGetDataSDK
+   :show-inheritance:
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateGetDataSDK.connect
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateGetDataSDK.disconnect
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateGetDataSDK.close
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateGetDataSDK.close_all_for_pid
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateGetDataSDK.connect_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateGetDataSDK.disconnect_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateGetDataSDK.instance
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateGetDataSDK.log
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateGetDataSDK.publish
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateGetDataSDK.query
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateGetDataSDK.query_all
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateGetDataSDK.query_one
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateGetDataSDK.receive_one
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateGetDataSDK.register_zenoh_queryable
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateGetDataSDK.register_zenoh_subscriber
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateGetDataSDK.transmit_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateGetDataSDK.zenoh_queryable
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateGetDataSDK.zenoh_subscribe
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateGetDataSDK.call_function
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateGetDataSDK.call_functions
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateGetDataSDK.get_absolute_value
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateGetDataSDK.get_relative_value
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateGetDataSDK.get_variable
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateGetDataSDK.get_variables
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK
+   :show-inheritance:
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.connect
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.disconnect
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.close
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.close_all_for_pid
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.connect_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.disconnect_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.instance
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.log
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.publish
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.query
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.query_all
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.query_one
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.receive_one
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.register_zenoh_queryable
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.register_zenoh_subscriber
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.transmit_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.zenoh_queryable
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.zenoh_subscribe
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_ext_aout
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_ext_dout
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_ext_dout_bitcombination
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_ext_dout_pulse
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_ext_dout_toggle
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_flange_dout
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_flange_power
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_multiple_ext_aout
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_multiple_ext_dout
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_multiple_ext_dout_bitcombination
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_multiple_ext_dout_pulse
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_multiple_ext_dout_toggle
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_multiple_flange_dout
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_multiple_side_aout
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_multiple_side_dout
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_multiple_side_dout_bitcombination
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_multiple_side_dout_pulse
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_multiple_side_dout_toggle
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_side_aout
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_side_dout
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_side_dout_bitcombination
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_side_dout_pulse
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.call_side_dout_toggle
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.save_after_action
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.save_ext_din_filter
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.save_ext_din_function
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.save_ext_dout_function
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.save_flange_din_filter
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.save_flange_din_function
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.save_flange_dout_function
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.save_network_parameter
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.save_side_din_filter
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.save_side_din_function
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.save_side_dout_function
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateIOSDK.save_user_script
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK
+   :show-inheritance:
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.connect
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.disconnect
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.close
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.close_all_for_pid
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.connect_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.disconnect_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.instance
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.log
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.publish
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.query
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.query_all
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.query_one
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.receive_one
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.register_zenoh_queryable
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.register_zenoh_subscriber
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.transmit_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.zenoh_queryable
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.zenoh_subscribe
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_force_eater_on
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_joint_bno_change
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_joint_brake
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_joint_encoder_zero
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_joint_sensor_reset
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_persist_joint_erase
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_reboot_pc
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_send_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.call_shortcircuit_check
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_can_message_check
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_joint_big_input
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_joint_dq_axis
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_joint_gain_cur
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_joint_gain_pos
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_joint_infos
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pop_joint_jam_over
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.pub_send_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.set_joint_big_input
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.set_joint_blind_error
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.set_joint_gain_cur
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.set_joint_gain_pos
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMaintenanceSDK.set_joint_jam_over
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK
+   :show-inheritance:
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.connect
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.disconnect
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.close
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.close_all_for_pid
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.connect_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.disconnect_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.instance
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.log
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.publish
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.query
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.query_all
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.query_one
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.receive_one
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.register_zenoh_queryable
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.register_zenoh_subscriber
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.transmit_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.zenoh_queryable
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.zenoh_subscribe
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_admittance_force_change
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_admittance_force_off
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_admittance_force_on
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_approach_j
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_approach_l
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_approach_stop
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_arc_sensing_change_gain
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_arc_sensing_change_target
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_arc_sensing_off
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_arc_sensing_on
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_base_conveyor_off
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_base_conveyor_on
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_base_conveyor_speed
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_move_align_tcp
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_move_cir_axis
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_move_cir_threepoint
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_move_home
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_move_j
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_move_jb_add
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_move_jb_clr
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_move_jb_run
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_move_l
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_move_lb_add
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_move_lb_clr
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_move_lb_run
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_move_pb_add
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_move_pb_clr
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_move_pb_run
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_move_wait
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_move_xb_add
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_move_xb_clr
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_move_xb_run
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_online_j
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_online_l
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_servo_j
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_servo_l
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_servo_t
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_smoothjog_j
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_smoothjog_l
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_smoothjog_stop
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_tcp_weaving_bezier_off
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_tcp_weaving_bezier_on
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_tcp_weaving_off
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_tcp_weaving_on
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_tickjog_j
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_tickjog_l
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_timestamp_j
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_wrapper_online_l_off
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_wrapper_online_l_on
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_wrapper_servo_l_off
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.call_wrapper_servo_l_on
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.pub_online_j
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.pub_online_l
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.pub_servo_j
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.pub_servo_l
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.pub_servo_t
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.pub_timestamp_j
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.pub_wrapper_online_l_off
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.pub_wrapper_online_l_on
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.pub_wrapper_servo_l_off
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateMoveSDK.pub_wrapper_servo_l_on
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBManipulatePointSDK
+   :show-inheritance:
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulatePointSDK.connect
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulatePointSDK.disconnect
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulatePointSDK.close
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulatePointSDK.close_all_for_pid
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulatePointSDK.connect_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulatePointSDK.disconnect_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulatePointSDK.instance
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulatePointSDK.log
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulatePointSDK.publish
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulatePointSDK.query
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulatePointSDK.query_all
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulatePointSDK.query_one
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulatePointSDK.receive_one
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulatePointSDK.register_zenoh_queryable
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulatePointSDK.register_zenoh_subscriber
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulatePointSDK.transmit_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulatePointSDK.zenoh_queryable
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulatePointSDK.zenoh_subscribe
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulatePointSDK.set_point
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK
+   :show-inheritance:
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.connect
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.disconnect
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.close
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.close_all_for_pid
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.connect_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.disconnect_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.instance
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.log
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.publish
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.query
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.query_all
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.query_one
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.receive_one
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.register_zenoh_queryable
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.register_zenoh_subscriber
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.transmit_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.zenoh_queryable
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.zenoh_subscribe
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_coredata_pub_frequency
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_halt
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_pause
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_program_after
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_program_before
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_resume
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.call_shared_memory_follow
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.folder_finish_at
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.position_home
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.set_begin
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.set_pin_point_or_joint
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.setting
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateProgramSDK.tool_out
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBManipulateSafetySDK
+   :show-inheritance:
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSafetySDK.connect
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSafetySDK.disconnect
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSafetySDK.close
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSafetySDK.close_all_for_pid
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSafetySDK.connect_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSafetySDK.disconnect_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSafetySDK.instance
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSafetySDK.log
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSafetySDK.publish
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSafetySDK.query
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSafetySDK.query_all
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSafetySDK.query_one
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSafetySDK.receive_one
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSafetySDK.register_zenoh_queryable
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSafetySDK.register_zenoh_subscriber
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSafetySDK.transmit_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSafetySDK.zenoh_queryable
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSafetySDK.zenoh_subscribe
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSafetySDK.call_config_safety
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSafetySDK.call_pfl_monitor_start
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSafetySDK.call_pfl_monitor_stop
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateSafetySDK.save_safety_parameter
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK
+   :show-inheritance:
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.connect
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.disconnect
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.close
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.close_all_for_pid
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.connect_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.disconnect_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.instance
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.log
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.publish
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.query
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.query_all
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.query_one
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.receive_one
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.register_zenoh_queryable
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.register_zenoh_subscriber
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.transmit_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.zenoh_queryable
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.zenoh_subscribe
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_calib_tcp_orientation
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_calib_tcp_position
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_communication_para_eipext
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_communication_para_eipint
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_communication_para_grpc
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_communication_para_mbus
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_communication_para_mqtt
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_communication_para_opcua
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_communication_para_pnet
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_communication_para_restapi
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_communication_para_rtde
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_communication_para_tcpcmd
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_communication_para_tcpdatda
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_communication_para_udpcmd
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_communication_para_udpdatda
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_config_communication
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_config_extaxis
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_config_extft
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_config_softplc
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_config_weld
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_datalog_get
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_extaxis_calib_add
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_extaxis_calib_clr
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_extaxis_calib_run
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_extaxis_para_basic
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_flange_rtu_getdata
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_flange_rtu_init
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_flange_rtu_write
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_gcode_list
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_gripper_action
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_move_gcode
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_move_macro
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_move_push
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_pattern_off
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_pattern_on
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_replay_motion_list
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_replay_motion_rec_start
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_replay_motion_rec_stop
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_replay_motion_run
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_timer_function
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_weld_arc_off
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_weld_arc_on
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_weld_gas
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_weld_wire
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.pub_gripper_action
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.save_extft_parameter
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.save_softplc_parameter
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.save_weld_parameter
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.set_extft_software_nulling
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBManipulateStateSDK
+   :show-inheritance:
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateStateSDK.connect
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateStateSDK.disconnect
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateStateSDK.close
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateStateSDK.close_all_for_pid
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateStateSDK.connect_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateStateSDK.disconnect_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateStateSDK.instance
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateStateSDK.log
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateStateSDK.publish
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateStateSDK.query
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateStateSDK.query_all
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateStateSDK.query_one
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateStateSDK.receive_one
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateStateSDK.register_zenoh_queryable
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateStateSDK.register_zenoh_subscriber
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateStateSDK.transmit_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateStateSDK.zenoh_queryable
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateStateSDK.zenoh_subscribe
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateStateSDK.call_powercontrol
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateStateSDK.call_referencecontrol
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateStateSDK.call_servocontrol
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateStateSDK.call_whoami
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateStateSDK.publish_state_core
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateStateSDK.state_core
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK
+   :show-inheritance:
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.connect
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.disconnect
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.close
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.close_all_for_pid
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.connect_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.disconnect_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.instance
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.log
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.publish
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.query
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.query_all
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.query_one
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.receive_one
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.register_zenoh_queryable
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.register_zenoh_subscriber
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.transmit_can
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.zenoh_queryable
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.zenoh_subscribe
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.before_close
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_mechmind_connect
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_mechmind_get_poses
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_mechmind_set_recipe
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_mechmind_trigger
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_mechmind_trigger_and_get_poses
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_photoneo_connect
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_photoneo_get_object_pose
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_photoneo_get_trajectory
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_photoneo_initialize
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_photoneo_move_waypoints
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_photoneo_scan
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_photoneo_solution_ask
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_photoneo_solution_change
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_photoneo_solution_start
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_photoneo_solution_stop
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_pickit_build_background
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_pickit_capture_image
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_pickit_check_mode
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_pickit_compute_calib
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_pickit_configure
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_pickit_configure_calib
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_pickit_connect
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_pickit_find_calib_plate
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_pickit_get_pick_point_data
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_pickit_look_for_objects
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_pickit_look_for_objects_with_retries
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_pickit_next_object
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_pickit_process_image
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_pickit_save_active_product
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_pickit_save_active_setup
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_pickit_save_snapshot
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_pickit_set_cylinder_dim
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_pickit_shutdown_system
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_pickit_update_robot_pose
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.execute_pickit_validate_calib
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateVisionSDK.vision
+
+Types
+-----
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.MechMindClient
+   :show-inheritance:
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.MechMindPose
+   :show-inheritance:
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.MechMindPose.rx
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.MechMindPose.ry
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.MechMindPose.rz
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.MechMindPose.x
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.MechMindPose.y
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.MechMindPose.z
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.MechMindVisionResponse
+   :show-inheritance:
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.MechMindVisionResponse.count
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.MechMindVisionResponse.poses
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.MechMindVisionResponse.raw_fields
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.MechMindVisionResponse.status_code
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.PhotoneoAckResponse
+   :show-inheritance:
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PhotoneoAckResponse.error_code
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.PhotoneoClient
+   :show-inheritance:
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.PhotoneoGripperCommand
+   :show-inheritance:
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PhotoneoGripperCommand.action
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.PhotoneoObjectPoseResponse
+   :show-inheritance:
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PhotoneoObjectPoseResponse.error_code
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PhotoneoObjectPoseResponse.pose
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.PhotoneoPose
+   :show-inheritance:
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PhotoneoPose.rx
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PhotoneoPose.ry
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PhotoneoPose.rz
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PhotoneoPose.x
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PhotoneoPose.y
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PhotoneoPose.z
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.PhotoneoQuaternionPose
+   :show-inheritance:
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PhotoneoQuaternionPose.qw
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PhotoneoQuaternionPose.qx
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PhotoneoQuaternionPose.qy
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PhotoneoQuaternionPose.qz
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PhotoneoQuaternionPose.x
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PhotoneoQuaternionPose.y
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PhotoneoQuaternionPose.z
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.PhotoneoSolutionResponse
+   :show-inheritance:
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PhotoneoSolutionResponse.error_code
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PhotoneoSolutionResponse.solution_id
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.PhotoneoTrajectoryResponse
+   :show-inheritance:
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PhotoneoTrajectoryResponse.error_code
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PhotoneoTrajectoryResponse.info
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PhotoneoTrajectoryResponse.items
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.PhotoneoTrajectorySegment
+   :show-inheritance:
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PhotoneoTrajectorySegment.kind
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PhotoneoTrajectorySegment.waypoints
+
+   .. autoclass:: rb_sdk.rb_sdk_cpp.PhotoneoTrajectorySegment.Kind
+      :members:
+      :undoc-members:
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.PhotoneoWaypoint
+   :show-inheritance:
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PhotoneoWaypoint.checksum
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PhotoneoWaypoint.joints
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PhotoneoWaypoint.point_id
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.PickitClient
+   :show-inheritance:
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.PickitObjectDetection
+   :show-inheritance:
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PickitObjectDetection.capture_to_send_delay_s
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PickitObjectDetection.height_mm
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PickitObjectDetection.length_mm
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PickitObjectDetection.model_id_or_type
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PickitObjectDetection.remaining_count
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PickitObjectDetection.status
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PickitObjectDetection.width_mm
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PickitObjectDetection.pose
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.PickitPickPointData
+   :show-inheritance:
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PickitPickPointData.grip_pose
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PickitPickPointData.reference_pick_point_id
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PickitPickPointData.selected_pick_point_id
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PickitPickPointData.status
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PickitPickPointData.offset_pose
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.PickitPose
+   :show-inheritance:
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PickitPose.rx
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PickitPose.ry
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PickitPose.rz
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PickitPose.x
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PickitPose.y
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.PickitPose.z
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.Posture
+   :show-inheritance:
+
+   .. autoattribute:: rb_sdk.rb_sdk_cpp.Posture.ONE
+
+   .. autoattribute:: rb_sdk.rb_sdk_cpp.Posture.ZERO
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.Posture.name
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.Posture.value

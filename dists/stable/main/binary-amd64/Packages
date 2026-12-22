@@ -1,0 +1,370 @@
+Package: rainbow-rb-sdk
+Version: 0.12.10
+Architecture: amd64
+Maintainer: Rainbow Robotics SDK <sdk@rainbow-robotics.com>
+Installed-Size: 21609
+Depends: libc6 (>= 2.35), libstdc++6 (>= 12), libgcc-s1 (>= 4.2), rainbow-rb-zenoh (= 0.12.10)
+Filename: pool/stable/rainbow-rb-sdk_0.12.10_amd64.deb
+Size: 8786322
+MD5sum: 56fbedb555739d232bbe2d09d8e098bc
+SHA1: e7423a995c4e9f93619fb1c89a2a4543bce51663
+SHA256: 3e899ee4fc5444133ce22f531ce88078f146ba57cdbe5f8c2ad92b5dc9fea3be
+Section: libs
+Priority: optional
+Description: Rainbow Robotics C++ SDK runtime library
+ Shared library librb_sdk.so for the Rainbow Robotics C++ SDK. Vendored
+ dependencies (libmodbus, EIPScanner, cpr, libcurl) are statically
+ embedded. zenoh-c comes from rainbow-rb-zenoh. Install the matching
+ rainbow-rb-sdk-dev package to build against it.
+
+Package: rainbow-rb-sdk
+Version: 0.12.6
+Architecture: amd64
+Maintainer: Rainbow Robotics SDK <sdk@rainbow-robotics.com>
+Installed-Size: 21473
+Depends: libc6 (>= 2.35), libstdc++6 (>= 12), libgcc-s1 (>= 4.2), rainbow-rb-zenoh (= 0.12.6)
+Filename: pool/stable/rainbow-rb-sdk_0.12.6_amd64.deb
+Size: 8737106
+MD5sum: 5f4de6e4f5b510da1a31fd37d37b1dd6
+SHA1: 8539fd6a86dd847881b1691b3daaad2f22099835
+SHA256: c407ce048f577187d92ec98d95641c4fa87e8ee48c2bfae6ea4d607256a456aa
+Section: libs
+Priority: optional
+Description: Rainbow Robotics C++ SDK runtime library
+ Shared library librb_sdk.so for the Rainbow Robotics C++ SDK. Vendored
+ dependencies (libmodbus, EIPScanner, cpr, libcurl) are statically
+ embedded. zenoh-c comes from rainbow-rb-zenoh. Install the matching
+ rainbow-rb-sdk-dev package to build against it.
+
+Package: rainbow-rb-sdk
+Version: 0.12.7
+Architecture: amd64
+Maintainer: Rainbow Robotics SDK <sdk@rainbow-robotics.com>
+Installed-Size: 21529
+Depends: libc6 (>= 2.35), libstdc++6 (>= 12), libgcc-s1 (>= 4.2), rainbow-rb-zenoh (= 0.12.7)
+Filename: pool/stable/rainbow-rb-sdk_0.12.7_amd64.deb
+Size: 8753254
+MD5sum: 2fed52f4e9c3650b74907eca6d350462
+SHA1: 26729aebbc384273adc2008a4fa9077833c0d21c
+SHA256: 3e65ea381f2b8b6f997c5189b192c7d8ada1f0fc86983a4fca936606f097074e
+Section: libs
+Priority: optional
+Description: Rainbow Robotics C++ SDK runtime library
+ Shared library librb_sdk.so for the Rainbow Robotics C++ SDK. Vendored
+ dependencies (libmodbus, EIPScanner, cpr, libcurl) are statically
+ embedded. zenoh-c comes from rainbow-rb-zenoh. Install the matching
+ rainbow-rb-sdk-dev package to build against it.
+
+Package: rainbow-rb-sdk
+Version: 0.12.8
+Architecture: amd64
+Maintainer: Rainbow Robotics SDK <sdk@rainbow-robotics.com>
+Installed-Size: 21589
+Depends: libc6 (>= 2.35), libstdc++6 (>= 12), libgcc-s1 (>= 4.2), rainbow-rb-zenoh (= 0.12.8)
+Filename: pool/stable/rainbow-rb-sdk_0.12.8_amd64.deb
+Size: 8778046
+MD5sum: eda9a6b2971ea3d6b76c65ad823cdb99
+SHA1: 3d278075a3b7491e9b06e1907e5dbc2b5b6953d2
+SHA256: 3a22ba6c53b9c9cdcbfcf5734c227b3428b413ab0c42594f07ea72c5b54d3398
+Section: libs
+Priority: optional
+Description: Rainbow Robotics C++ SDK runtime library
+ Shared library librb_sdk.so for the Rainbow Robotics C++ SDK. Vendored
+ dependencies (libmodbus, EIPScanner, cpr, libcurl) are statically
+ embedded. zenoh-c comes from rainbow-rb-zenoh. Install the matching
+ rainbow-rb-sdk-dev package to build against it.
+
+Package: rainbow-rb-sdk
+Version: 0.12.9
+Architecture: amd64
+Maintainer: Rainbow Robotics SDK <sdk@rainbow-robotics.com>
+Installed-Size: 21609
+Depends: libc6 (>= 2.35), libstdc++6 (>= 12), libgcc-s1 (>= 4.2), rainbow-rb-zenoh (= 0.12.9)
+Filename: pool/stable/rainbow-rb-sdk_0.12.9_amd64.deb
+Size: 8786284
+MD5sum: 2309a38d7d35ee9a227c52397fa03a6a
+SHA1: 185b9932d130fc263402f06011d916a481312f3b
+SHA256: 87e3a6fc415a5c676fdd214612f5a89dba1e9d035276e562058f3a0f79105673
+Section: libs
+Priority: optional
+Description: Rainbow Robotics C++ SDK runtime library
+ Shared library librb_sdk.so for the Rainbow Robotics C++ SDK. Vendored
+ dependencies (libmodbus, EIPScanner, cpr, libcurl) are statically
+ embedded. zenoh-c comes from rainbow-rb-zenoh. Install the matching
+ rainbow-rb-sdk-dev package to build against it.
+
+Package: rainbow-rb-sdk-dev
+Version: 0.12.10
+Architecture: amd64
+Maintainer: Rainbow Robotics SDK <sdk@rainbow-robotics.com>
+Installed-Size: 6006
+Depends: rainbow-rb-sdk (= 0.12.10), rainbow-rb-zenoh-dev (= 0.12.10), libeigen3-dev
+Filename: pool/stable/rainbow-rb-sdk-dev_0.12.10_amd64.deb
+Size: 873532
+MD5sum: 38649da98f56daf5c6b897df316eb133
+SHA1: 2ca4665dfa039a6cd3a97cfd75eb46df872d8689
+SHA256: 30cb3256a9907bfe85316286d5ccb8f9f56ad48e4db65cd2707ef675c0af1d85
+Section: libs
+Priority: optional
+Description: Rainbow Robotics C++ SDK development files
+ Public headers, vendored headers, CMake package config and pkg-config for
+ building C++ plugins and applications against the Rainbow Robotics SDK.
+ Requires the exact matching rainbow-rb-sdk runtime package.
+
+Package: rainbow-rb-sdk-dev
+Version: 0.12.6
+Architecture: amd64
+Maintainer: Rainbow Robotics SDK <sdk@rainbow-robotics.com>
+Installed-Size: 5756
+Depends: rainbow-rb-sdk (= 0.12.6), rainbow-rb-zenoh-dev (= 0.12.6), libeigen3-dev
+Filename: pool/stable/rainbow-rb-sdk-dev_0.12.6_amd64.deb
+Size: 843926
+MD5sum: 197692969ed4846c5d7f30908aec2438
+SHA1: a01aedda5000cb730833511fdae16d2bef41422a
+SHA256: 177d43a81b84e488701883b2a8c8f69ad12ae4d01d696dd70bcea8141c24eb61
+Section: libs
+Priority: optional
+Description: Rainbow Robotics C++ SDK development files
+ Public headers, vendored headers, CMake package config and pkg-config for
+ building C++ plugins and applications against the Rainbow Robotics SDK.
+ Requires the exact matching rainbow-rb-sdk runtime package.
+
+Package: rainbow-rb-sdk-dev
+Version: 0.12.7
+Architecture: amd64
+Maintainer: Rainbow Robotics SDK <sdk@rainbow-robotics.com>
+Installed-Size: 5899
+Depends: rainbow-rb-sdk (= 0.12.7), rainbow-rb-zenoh-dev (= 0.12.7), libeigen3-dev
+Filename: pool/stable/rainbow-rb-sdk-dev_0.12.7_amd64.deb
+Size: 856662
+MD5sum: 374970ecf20c96b7af74ed62b94e93c1
+SHA1: 1bf8c61b337f6d26d0ac9d7364a6449f245e0989
+SHA256: 2bf8ddac5ba83b3e985ffc4e7c25fec0067e9b423e1521276a0c1a23a9390a19
+Section: libs
+Priority: optional
+Description: Rainbow Robotics C++ SDK development files
+ Public headers, vendored headers, CMake package config and pkg-config for
+ building C++ plugins and applications against the Rainbow Robotics SDK.
+ Requires the exact matching rainbow-rb-sdk runtime package.
+
+Package: rainbow-rb-sdk-dev
+Version: 0.12.8
+Architecture: amd64
+Maintainer: Rainbow Robotics SDK <sdk@rainbow-robotics.com>
+Installed-Size: 5999
+Depends: rainbow-rb-sdk (= 0.12.8), rainbow-rb-zenoh-dev (= 0.12.8), libeigen3-dev
+Filename: pool/stable/rainbow-rb-sdk-dev_0.12.8_amd64.deb
+Size: 871210
+MD5sum: f1c13dd7d85725f364f926ef55a84d44
+SHA1: cc9e9d15d5ac771de74e36afd6cc63a4ad9f7b38
+SHA256: 3df4d88c0263fdfc45b94d06910e6e6172ed037e75face5aa87a7d4dfd6eabae
+Section: libs
+Priority: optional
+Description: Rainbow Robotics C++ SDK development files
+ Public headers, vendored headers, CMake package config and pkg-config for
+ building C++ plugins and applications against the Rainbow Robotics SDK.
+ Requires the exact matching rainbow-rb-sdk runtime package.
+
+Package: rainbow-rb-sdk-dev
+Version: 0.12.9
+Architecture: amd64
+Maintainer: Rainbow Robotics SDK <sdk@rainbow-robotics.com>
+Installed-Size: 6006
+Depends: rainbow-rb-sdk (= 0.12.9), rainbow-rb-zenoh-dev (= 0.12.9), libeigen3-dev
+Filename: pool/stable/rainbow-rb-sdk-dev_0.12.9_amd64.deb
+Size: 873548
+MD5sum: b32ea15bff73e6ac2296eacd00b30d8d
+SHA1: dacc8b14bc5002ebc7c643f15d020051fa987c38
+SHA256: 7f663eb915dd0bebcec20aa4d70958e8f3bc56cb28a5301a82c0beac997e5627
+Section: libs
+Priority: optional
+Description: Rainbow Robotics C++ SDK development files
+ Public headers, vendored headers, CMake package config and pkg-config for
+ building C++ plugins and applications against the Rainbow Robotics SDK.
+ Requires the exact matching rainbow-rb-sdk runtime package.
+
+Package: rainbow-rb-zenoh
+Version: 0.12.10
+Architecture: amd64
+Maintainer: Rainbow Robotics SDK <sdk@rainbow-robotics.com>
+Installed-Size: 13565
+Depends: libc6 (>= 2.35), libstdc++6 (>= 12), libgcc-s1 (>= 4.2)
+Breaks: rainbow-rb-sdk (<< 0.12.10)
+Filename: pool/stable/rainbow-rb-zenoh_0.12.10_amd64.deb
+Size: 5837820
+MD5sum: 12aeba510ea67120911de7f885c0e817
+SHA1: b38a5f6fa1a4eb305cc4c288beee8ba265b159d6
+SHA256: 91aff9b5a21672f1046a599717526552694c13d43ed9037be0934c77c79dbb8a
+Section: libs
+Priority: optional
+Description: Rainbow Robotics zenoh client runtime library
+ Shared library librb_zenoh.so (rb_zenoh::ZenohClient) with zenoh-c statically
+ embedded. Set ZENOH_CONFIG to a zenoh.json5 file to configure the session;
+ see /usr/share/rainbow-rb-zenoh/zenoh.json5.example.
+
+Package: rainbow-rb-zenoh
+Version: 0.12.6
+Architecture: amd64
+Maintainer: Rainbow Robotics SDK <sdk@rainbow-robotics.com>
+Installed-Size: 13565
+Depends: libc6 (>= 2.35), libstdc++6 (>= 12), libgcc-s1 (>= 4.2)
+Breaks: rainbow-rb-sdk (<< 0.12.6)
+Filename: pool/stable/rainbow-rb-zenoh_0.12.6_amd64.deb
+Size: 5837954
+MD5sum: 36c6ec2247d17096796a634c90037c8b
+SHA1: d12565bd8b5c419bb1fed6001e0f4d94e38d80d6
+SHA256: f5dab70db8deaafd26a177a999ecf721b7f9a6503a933beb0755c23e7762e2dc
+Section: libs
+Priority: optional
+Description: Rainbow Robotics zenoh client runtime library
+ Shared library librb_zenoh.so (rb_zenoh::ZenohClient) with zenoh-c statically
+ embedded. Set ZENOH_CONFIG to a zenoh.json5 file to configure the session;
+ see /usr/share/rainbow-rb-zenoh/zenoh.json5.example.
+
+Package: rainbow-rb-zenoh
+Version: 0.12.7
+Architecture: amd64
+Maintainer: Rainbow Robotics SDK <sdk@rainbow-robotics.com>
+Installed-Size: 13565
+Depends: libc6 (>= 2.35), libstdc++6 (>= 12), libgcc-s1 (>= 4.2)
+Breaks: rainbow-rb-sdk (<< 0.12.7)
+Filename: pool/stable/rainbow-rb-zenoh_0.12.7_amd64.deb
+Size: 5837820
+MD5sum: fc63e1a8ae58bc6589e0c361ba89eab3
+SHA1: dda7b7c03b3ade3c5700187842bf6dc4883fbb41
+SHA256: 71f7e79beeae22afa408287e49c864a14407d78ac69e40c27942473393ca25f7
+Section: libs
+Priority: optional
+Description: Rainbow Robotics zenoh client runtime library
+ Shared library librb_zenoh.so (rb_zenoh::ZenohClient) with zenoh-c statically
+ embedded. Set ZENOH_CONFIG to a zenoh.json5 file to configure the session;
+ see /usr/share/rainbow-rb-zenoh/zenoh.json5.example.
+
+Package: rainbow-rb-zenoh
+Version: 0.12.8
+Architecture: amd64
+Maintainer: Rainbow Robotics SDK <sdk@rainbow-robotics.com>
+Installed-Size: 13565
+Depends: libc6 (>= 2.35), libstdc++6 (>= 12), libgcc-s1 (>= 4.2)
+Breaks: rainbow-rb-sdk (<< 0.12.8)
+Filename: pool/stable/rainbow-rb-zenoh_0.12.8_amd64.deb
+Size: 5837828
+MD5sum: bd6849ad4a8ab72b9102d21cc66dd27c
+SHA1: ef436ba326a5b581f15663778d546c54898df4a0
+SHA256: 915b282674feb2093975e057319fee99391d3bbc09247c5ebc4320c6c74fca4a
+Section: libs
+Priority: optional
+Description: Rainbow Robotics zenoh client runtime library
+ Shared library librb_zenoh.so (rb_zenoh::ZenohClient) with zenoh-c statically
+ embedded. Set ZENOH_CONFIG to a zenoh.json5 file to configure the session;
+ see /usr/share/rainbow-rb-zenoh/zenoh.json5.example.
+
+Package: rainbow-rb-zenoh
+Version: 0.12.9
+Architecture: amd64
+Maintainer: Rainbow Robotics SDK <sdk@rainbow-robotics.com>
+Installed-Size: 13565
+Depends: libc6 (>= 2.35), libstdc++6 (>= 12), libgcc-s1 (>= 4.2)
+Breaks: rainbow-rb-sdk (<< 0.12.9)
+Filename: pool/stable/rainbow-rb-zenoh_0.12.9_amd64.deb
+Size: 5837818
+MD5sum: 2d7295ac5ad16275d23774fbeb274152
+SHA1: 69160baa38fdc8a2497b83c3213e8ad774ee6b69
+SHA256: 004cfbe98ae5c8d4426749c2d2b58c7c71e93dbe89225f981ffd5f32b9b15615
+Section: libs
+Priority: optional
+Description: Rainbow Robotics zenoh client runtime library
+ Shared library librb_zenoh.so (rb_zenoh::ZenohClient) with zenoh-c statically
+ embedded. Set ZENOH_CONFIG to a zenoh.json5 file to configure the session;
+ see /usr/share/rainbow-rb-zenoh/zenoh.json5.example.
+
+Package: rainbow-rb-zenoh-dev
+Version: 0.12.10
+Architecture: amd64
+Maintainer: Rainbow Robotics SDK <sdk@rainbow-robotics.com>
+Installed-Size: 1073
+Depends: rainbow-rb-zenoh (= 0.12.10)
+Filename: pool/stable/rainbow-rb-zenoh-dev_0.12.10_amd64.deb
+Size: 180536
+MD5sum: 114a431b981e00f966940e8c8a612fdf
+SHA1: 9c3b56dbf7d6329759c6e5a397ab34f4e8cbb3ca
+SHA256: 7b7340c777b511821a66cbcbfd0c53ce2cdaab90c7aee915b3747c92ff2ed7ab
+Section: libs
+Priority: optional
+Description: Rainbow Robotics zenoh client development files
+ Headers, vendored zenoh-c and FlatBuffers headers, CMake package config and
+ pkg-config for building against librb_zenoh.so.
+ Requires the exact matching rainbow-rb-zenoh runtime package.
+
+Package: rainbow-rb-zenoh-dev
+Version: 0.12.6
+Architecture: amd64
+Maintainer: Rainbow Robotics SDK <sdk@rainbow-robotics.com>
+Installed-Size: 1073
+Depends: rainbow-rb-zenoh (= 0.12.6)
+Filename: pool/stable/rainbow-rb-zenoh-dev_0.12.6_amd64.deb
+Size: 180534
+MD5sum: 5a1412d1031fab01c0cbd8b4d3d4a538
+SHA1: d8dd0e2e2301e526052e5a9baeb762d406bd7b4c
+SHA256: 33f5579c81b8297deac542527958e9b934fe3484e34f013979bc8e2ca5d5882f
+Section: libs
+Priority: optional
+Description: Rainbow Robotics zenoh client development files
+ Headers, vendored zenoh-c and FlatBuffers headers, CMake package config and
+ pkg-config for building against librb_zenoh.so.
+ Requires the exact matching rainbow-rb-zenoh runtime package.
+
+Package: rainbow-rb-zenoh-dev
+Version: 0.12.7
+Architecture: amd64
+Maintainer: Rainbow Robotics SDK <sdk@rainbow-robotics.com>
+Installed-Size: 1073
+Depends: rainbow-rb-zenoh (= 0.12.7)
+Filename: pool/stable/rainbow-rb-zenoh-dev_0.12.7_amd64.deb
+Size: 180532
+MD5sum: c7c421c986362276031fe58d48f3776d
+SHA1: 7571f11f2378aae48b93bed6bc5f365b3c007022
+SHA256: f38d0128581adef8d7ba21ef46002d575ee4f9d14f8e484134046faecdf4647e
+Section: libs
+Priority: optional
+Description: Rainbow Robotics zenoh client development files
+ Headers, vendored zenoh-c and FlatBuffers headers, CMake package config and
+ pkg-config for building against librb_zenoh.so.
+ Requires the exact matching rainbow-rb-zenoh runtime package.
+
+Package: rainbow-rb-zenoh-dev
+Version: 0.12.8
+Architecture: amd64
+Maintainer: Rainbow Robotics SDK <sdk@rainbow-robotics.com>
+Installed-Size: 1073
+Depends: rainbow-rb-zenoh (= 0.12.8)
+Filename: pool/stable/rainbow-rb-zenoh-dev_0.12.8_amd64.deb
+Size: 180536
+MD5sum: be93c8c341b98f97cc3b93ed45cb84f5
+SHA1: 4cc9f860b1d609997f790f09563e3084b0fcde09
+SHA256: 913690eab300ba68ac7c09eb5c2fc0e9d39faec496052917d68563e9e907c67c
+Section: libs
+Priority: optional
+Description: Rainbow Robotics zenoh client development files
+ Headers, vendored zenoh-c and FlatBuffers headers, CMake package config and
+ pkg-config for building against librb_zenoh.so.
+ Requires the exact matching rainbow-rb-zenoh runtime package.
+
+Package: rainbow-rb-zenoh-dev
+Version: 0.12.9
+Architecture: amd64
+Maintainer: Rainbow Robotics SDK <sdk@rainbow-robotics.com>
+Installed-Size: 1073
+Depends: rainbow-rb-zenoh (= 0.12.9)
+Filename: pool/stable/rainbow-rb-zenoh-dev_0.12.9_amd64.deb
+Size: 180532
+MD5sum: 8066656eebd8bce1e3a598c65bcb699d
+SHA1: 1d07ddc53a84ccb81ab95763430c5da5c9379f16
+SHA256: c3b2c005ada0c341cdbf9d7447ea68ecd814db9ee4e0804605e7f9bf6a92a9b0
+Section: libs
+Priority: optional
+Description: Rainbow Robotics zenoh client development files
+ Headers, vendored zenoh-c and FlatBuffers headers, CMake package config and
+ pkg-config for building against librb_zenoh.so.
+ Requires the exact matching rainbow-rb-zenoh runtime package.
+

@@ -1,0 +1,36 @@
+Internals
+=========
+
+.. code-block:: cpp
+
+   #include <rainbow/rb_sdk/common/value_validation.hpp>
+
+common/value_validation.hpp
+---------------------------
+
+.. doxygenfile:: value_validation.hpp
+   :project: rb_sdk
+
+plugin/sio_message_json.hpp
+---------------------------
+
+.. doxygenfile:: sio_message_json.hpp
+   :project: rb_sdk
+
+rb_sdk_api.hpp
+--------------
+
+.. doxygenfile:: rb_sdk_api.hpp
+   :project: rb_sdk
+
+rby1/rby1_runtime.hpp
+---------------------
+
+.. doxygenfile:: rby1_runtime.hpp
+   :project: rb_sdk
+
+utils/manipulate.hpp
+--------------------
+
+.. doxygenfile:: manipulate.hpp
+   :project: rb_sdk

@@ -1,0 +1,33 @@
+sdk.state
+=========
+
+``sdk.state`` of :class:`RBManipulateSDK` (:doc:`rb_sdk.rb_sdk_cpp.manipulate`).
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBManipulateStateSDK
+   :show-inheritance:
+
+   Also has every function of :class:`RBBaseSDK` (``connect()``, ``log()``, ...).
+
+   .. rubric:: Functions
+
+   .. autosummary::
+      :nosignatures:
+
+      ~RBManipulateStateSDK.call_powercontrol
+      ~RBManipulateStateSDK.call_referencecontrol
+      ~RBManipulateStateSDK.call_servocontrol
+      ~RBManipulateStateSDK.call_whoami
+      ~RBManipulateStateSDK.publish_state_core
+      ~RBManipulateStateSDK.state_core
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateStateSDK.call_powercontrol
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateStateSDK.call_referencecontrol
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateStateSDK.call_servocontrol
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateStateSDK.call_whoami
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateStateSDK.publish_state_core
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateStateSDK.state_core

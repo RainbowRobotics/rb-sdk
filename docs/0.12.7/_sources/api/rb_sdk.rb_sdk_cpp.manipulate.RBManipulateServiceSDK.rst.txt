@@ -1,0 +1,162 @@
+sdk.service
+===========
+
+``sdk.service`` of :class:`RBManipulateSDK` (:doc:`rb_sdk.rb_sdk_cpp.manipulate`).
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK
+   :show-inheritance:
+
+   Also has every function of :class:`RBBaseSDK` (``connect()``, ``log()``, ...).
+
+   .. rubric:: Functions
+
+   .. autosummary::
+      :nosignatures:
+
+      ~RBManipulateServiceSDK.call_calib_tcp_orientation
+      ~RBManipulateServiceSDK.call_calib_tcp_position
+      ~RBManipulateServiceSDK.call_communication_para_eipext
+      ~RBManipulateServiceSDK.call_communication_para_eipint
+      ~RBManipulateServiceSDK.call_communication_para_grpc
+      ~RBManipulateServiceSDK.call_communication_para_mbus
+      ~RBManipulateServiceSDK.call_communication_para_mqtt
+      ~RBManipulateServiceSDK.call_communication_para_opcua
+      ~RBManipulateServiceSDK.call_communication_para_pnet
+      ~RBManipulateServiceSDK.call_communication_para_restapi
+      ~RBManipulateServiceSDK.call_communication_para_rtde
+      ~RBManipulateServiceSDK.call_communication_para_tcpcmd
+      ~RBManipulateServiceSDK.call_communication_para_tcpdatda
+      ~RBManipulateServiceSDK.call_communication_para_udpcmd
+      ~RBManipulateServiceSDK.call_communication_para_udpdatda
+      ~RBManipulateServiceSDK.call_config_communication
+      ~RBManipulateServiceSDK.call_config_extaxis
+      ~RBManipulateServiceSDK.call_config_extft
+      ~RBManipulateServiceSDK.call_config_softplc
+      ~RBManipulateServiceSDK.call_config_weld
+      ~RBManipulateServiceSDK.call_datalog_get
+      ~RBManipulateServiceSDK.call_extaxis_calib_add
+      ~RBManipulateServiceSDK.call_extaxis_calib_clr
+      ~RBManipulateServiceSDK.call_extaxis_calib_run
+      ~RBManipulateServiceSDK.call_extaxis_para_basic
+      ~RBManipulateServiceSDK.call_flange_rtu_getdata
+      ~RBManipulateServiceSDK.call_flange_rtu_init
+      ~RBManipulateServiceSDK.call_flange_rtu_write
+      ~RBManipulateServiceSDK.call_gcode_list
+      ~RBManipulateServiceSDK.call_gripper_action
+      ~RBManipulateServiceSDK.call_move_gcode
+      ~RBManipulateServiceSDK.call_move_macro
+      ~RBManipulateServiceSDK.call_move_push
+      ~RBManipulateServiceSDK.call_pattern_off
+      ~RBManipulateServiceSDK.call_pattern_on
+      ~RBManipulateServiceSDK.call_replay_motion_list
+      ~RBManipulateServiceSDK.call_replay_motion_rec_start
+      ~RBManipulateServiceSDK.call_replay_motion_rec_stop
+      ~RBManipulateServiceSDK.call_replay_motion_run
+      ~RBManipulateServiceSDK.call_timer_function
+      ~RBManipulateServiceSDK.call_weld_arc_off
+      ~RBManipulateServiceSDK.call_weld_arc_on
+      ~RBManipulateServiceSDK.call_weld_gas
+      ~RBManipulateServiceSDK.call_weld_wire
+      ~RBManipulateServiceSDK.pub_gripper_action
+      ~RBManipulateServiceSDK.save_extft_parameter
+      ~RBManipulateServiceSDK.save_softplc_parameter
+      ~RBManipulateServiceSDK.save_weld_parameter
+      ~RBManipulateServiceSDK.set_extft_software_nulling
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_calib_tcp_orientation
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_calib_tcp_position
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_communication_para_eipext
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_communication_para_eipint
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_communication_para_grpc
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_communication_para_mbus
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_communication_para_mqtt
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_communication_para_opcua
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_communication_para_pnet
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_communication_para_restapi
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_communication_para_rtde
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_communication_para_tcpcmd
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_communication_para_tcpdatda
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_communication_para_udpcmd
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_communication_para_udpdatda
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_config_communication
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_config_extaxis
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_config_extft
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_config_softplc
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_config_weld
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_datalog_get
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_extaxis_calib_add
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_extaxis_calib_clr
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_extaxis_calib_run
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_extaxis_para_basic
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_flange_rtu_getdata
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_flange_rtu_init
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_flange_rtu_write
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_gcode_list
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_gripper_action
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_move_gcode
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_move_macro
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_move_push
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_pattern_off
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_pattern_on
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_replay_motion_list
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_replay_motion_rec_start
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_replay_motion_rec_stop
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_replay_motion_run
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_timer_function
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_weld_arc_off
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_weld_arc_on
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_weld_gas
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.call_weld_wire
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.pub_gripper_action
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.save_extft_parameter
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.save_softplc_parameter
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.save_weld_parameter
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateServiceSDK.set_extft_software_nulling

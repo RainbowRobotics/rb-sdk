@@ -1,0 +1,67 @@
+sdk.setting
+===========
+
+``sdk.setting`` of :class:`RBAmrSDK` (:doc:`rb_sdk.rb_sdk_cpp.amr`).
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBAmrSettingSDK
+   :show-inheritance:
+
+   .. rubric:: Functions
+
+   .. autosummary::
+      :nosignatures:
+
+      ~RBAmrSettingSDK.get_drive_param
+      ~RBAmrSettingSDK.get_pdu_param
+      ~RBAmrSettingSDK.get_robot_type
+      ~RBAmrSettingSDK.get_sensor_info
+      ~RBAmrSettingSDK.get_sensor_mode
+      ~RBAmrSettingSDK.get_setting_category
+      ~RBAmrSettingSDK.get_setting_param
+      ~RBAmrSettingSDK.get_setting_preset
+      ~RBAmrSettingSDK.get_setting_preset_list
+      ~RBAmrSettingSDK.parse_setting_param_collection
+      ~RBAmrSettingSDK.parse_setting_param_type
+      ~RBAmrSettingSDK.set_drive_param
+      ~RBAmrSettingSDK.set_pdu_param
+      ~RBAmrSettingSDK.set_robot_type
+      ~RBAmrSettingSDK.set_sensor_info
+      ~RBAmrSettingSDK.set_sensor_mode
+      ~RBAmrSettingSDK.set_setting_param
+      ~RBAmrSettingSDK.set_setting_preset
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSettingSDK.get_drive_param
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSettingSDK.get_pdu_param
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSettingSDK.get_robot_type
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSettingSDK.get_sensor_info
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSettingSDK.get_sensor_mode
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSettingSDK.get_setting_category
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSettingSDK.get_setting_param
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSettingSDK.get_setting_preset
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSettingSDK.get_setting_preset_list
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSettingSDK.parse_setting_param_collection
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSettingSDK.parse_setting_param_type
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSettingSDK.set_drive_param
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSettingSDK.set_pdu_param
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSettingSDK.set_robot_type
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSettingSDK.set_sensor_info
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSettingSDK.set_sensor_mode
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSettingSDK.set_setting_param
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSettingSDK.set_setting_preset

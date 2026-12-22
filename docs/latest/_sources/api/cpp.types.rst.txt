@@ -1,0 +1,49 @@
+Argument Types
+==============
+
+.. code-block:: cpp
+
+   #include <rainbow/rb_sdk/schema/interface_payload_types.hpp>
+
+Types
+-----
+
+.. doxygenstruct:: rb_payload::WriteRegisterValues
+   :project: rb_sdk
+   :members:
+
+.. doxygenstruct:: rb_payload::TrajectoryNameInput
+   :project: rb_sdk
+   :members:
+
+.. doxygenstruct:: MoveSpeedArg
+   :project: rb_sdk
+   :members:
+
+.. doxygenstruct:: MoveTargetValuesArg
+   :project: rb_sdk
+   :members:
+
+.. doxygenstruct:: SafeMoveTargetArg
+   :project: rb_sdk
+   :members:
+
+.. doxygenstruct:: UserFrameSelectionArg
+   :project: rb_sdk
+   :members:
+
+.. doxygenstruct:: ShiftLandMarkArg
+   :project: rb_sdk
+   :members:
+
+.. doxygenstruct:: JointOriginCalibArg
+   :project: rb_sdk
+   :members:
+
+.. doxygenstruct:: SaveDataLogArg
+   :project: rb_sdk
+   :members:
+
+.. doxygenstruct:: VibrationMotionBasedArg
+   :project: rb_sdk
+   :members:

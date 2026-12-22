@@ -1,0 +1,53 @@
+Plugin Call
+===========
+
+.. code-block:: python
+
+   from rainbow.rb_sdk import RBPluginCall
+
+SDK
+---
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.PluginRouter
+   :show-inheritance:
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.PluginRouter.emit
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.PluginRouter.on
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.PluginRouter.subscribe
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBPluginCall
+   :show-inheritance:
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RBPluginCall.connected
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RBPluginCall.data_dir
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RBPluginCall.plugin_id
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBPluginCall.call
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBPluginCall.publish
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBPluginCall.serve
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBPluginCall.subscribe
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBPluginCall.undeclare_queryable
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBPluginCall.unserve
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBPluginCall.unsubscribe
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBPluginCall.unsubscribe_topic
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RBPluginCall.router
+
+Exceptions
+----------
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBPluginGatewayError
+   :members:
+   :show-inheritance:
+   :undoc-members:

@@ -1,0 +1,298 @@
+AMR
+===
+
+.. code-block:: python
+
+   from rainbow.rb_sdk import RBAmrSDK
+
+   sdk = RBAmrSDK()
+
+SDK
+---
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBAmrSDK
+   :show-inheritance:
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSDK.connect
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RBAmrSDK.accessory
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RBAmrSDK.capability
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RBAmrSDK.control
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RBAmrSDK.file
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RBAmrSDK.localization
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RBAmrSDK.map
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RBAmrSDK.move
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RBAmrSDK.program
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RBAmrSDK.sensor
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RBAmrSDK.setting
+
+   .. autoproperty:: rb_sdk.rb_sdk_cpp.RBAmrSDK.status
+
+Sub SDKs
+--------
+
+Already available as attributes of :class:`RBAmrSDK` (``sdk.move``, ``sdk.io``, ...), which is all most code needs. Each class below can also be created on its own when only that part is required.
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBAmrAccessorySDK
+   :show-inheritance:
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrAccessorySDK.set_lift_power
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBAmrCapabilitySDK
+   :show-inheritance:
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrCapabilitySDK.get_capability_bms
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrCapabilitySDK.get_capability_camera
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrCapabilitySDK.get_capability_dock
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrCapabilitySDK.get_capability_imu
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrCapabilitySDK.get_capability_lidar2d
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrCapabilitySDK.get_capability_lidar3d
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrCapabilitySDK.get_capability_safety_bumper
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrCapabilitySDK.get_capability_safety_interlock
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrCapabilitySDK.get_capability_safety_io
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrCapabilitySDK.get_capability_safety_obstacle
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrCapabilitySDK.get_capability_safety_operation_stop
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrCapabilitySDK.get_capability_safety_speed_control
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBAmrControlSDK
+   :show-inheritance:
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrControlSDK.control_charge_trigger
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrControlSDK.control_dock
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrControlSDK.control_dock_stop
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrControlSDK.control_get_obs_box
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrControlSDK.control_get_result_dock
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrControlSDK.control_get_safety_field
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrControlSDK.control_get_safety_flag
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrControlSDK.control_get_safety_io
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrControlSDK.control_set_avoid
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrControlSDK.control_set_crossing
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrControlSDK.control_set_jog
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrControlSDK.control_set_led
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrControlSDK.control_set_motor
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrControlSDK.control_set_obs_box
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrControlSDK.control_set_safety_field
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrControlSDK.control_set_safety_flag
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrControlSDK.control_set_safety_io
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrControlSDK.control_stream_frequency
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrControlSDK.control_undock
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBAmrFileSDK
+   :show-inheritance:
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrFileSDK.compress_files
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrFileSDK.decompress_file
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrFileSDK.delete_file
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrFileSDK.get_file_chunk
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrFileSDK.get_file_meta
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBAmrLocalizationSDK
+   :show-inheritance:
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrLocalizationSDK.get_localization_result
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrLocalizationSDK.localization_auto_init
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrLocalizationSDK.localization_init
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrLocalizationSDK.localization_random_init
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrLocalizationSDK.localization_semi_auto_init
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrLocalizationSDK.localization_start
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrLocalizationSDK.localization_stop
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBAmrMapSDK
+   :show-inheritance:
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMapSDK.delete_map
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMapSDK.get_current_map
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMapSDK.get_map_cloud
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMapSDK.get_map_cloud_stream
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMapSDK.get_map_list
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMapSDK.get_map_topology
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMapSDK.map_load
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMapSDK.mapping_reload
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMapSDK.mapping_save
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMapSDK.mapping_start
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMapSDK.mapping_stop
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMapSDK.set_map_cloud
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMapSDK.set_map_topology
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMapSDK.topo_reload
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBAmrMoveSDK
+   :show-inheritance:
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMoveSDK.get_move_result
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMoveSDK.send_move_circular
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMoveSDK.send_move_goal
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMoveSDK.send_move_jog
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMoveSDK.send_move_pause
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMoveSDK.send_move_resume
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMoveSDK.send_move_rotate
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMoveSDK.send_move_stop
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMoveSDK.send_move_target
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMoveSDK.send_move_x_linear
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMoveSDK.send_move_y_linear
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMoveSDK.send_multi_enqueue
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMoveSDK.send_multi_path
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMoveSDK.send_multi_vobs
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBAmrProgramSDK
+   :show-inheritance:
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrProgramSDK.call_halt
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrProgramSDK.call_pause
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrProgramSDK.call_program_after
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrProgramSDK.call_program_before
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrProgramSDK.call_resume
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrProgramSDK.get_program_version
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrProgramSDK.send_acs
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrProgramSDK.set_begin
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBAmrSensorSDK
+   :show-inheritance:
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSensorSDK.marker_scan_start
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSensorSDK.marker_scan_stop
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSensorSDK.register_marker
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSensorSDK.rtsp_subscribe
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSensorSDK.set_precision_node
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSensorSDK.set_safety_lidar_mode
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBAmrSettingSDK
+   :show-inheritance:
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSettingSDK.get_drive_param
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSettingSDK.get_pdu_param
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSettingSDK.get_robot_type
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSettingSDK.get_sensor_info
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSettingSDK.get_sensor_mode
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSettingSDK.get_setting_category
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSettingSDK.get_setting_param
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSettingSDK.get_setting_preset
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSettingSDK.get_setting_preset_list
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSettingSDK.parse_setting_param_collection
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSettingSDK.parse_setting_param_type
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSettingSDK.set_drive_param
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSettingSDK.set_pdu_param
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSettingSDK.set_robot_type
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSettingSDK.set_sensor_info
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSettingSDK.set_sensor_mode
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSettingSDK.set_setting_param
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSettingSDK.set_setting_preset
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBAmrStatusSDK
+   :show-inheritance:
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrStatusSDK.get_global_path
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrStatusSDK.get_info_category
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrStatusSDK.get_lidar2d
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrStatusSDK.get_local_path
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrStatusSDK.get_move_status
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrStatusSDK.get_status
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrStatusSDK.get_variable

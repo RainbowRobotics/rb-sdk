@@ -1,0 +1,34 @@
+sdk.localization
+================
+
+``sdk.localization`` of :class:`RBAmrSDK` (:doc:`rb_sdk.rb_sdk_cpp.amr`).
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBAmrLocalizationSDK
+   :show-inheritance:
+
+   .. rubric:: Functions
+
+   .. autosummary::
+      :nosignatures:
+
+      ~RBAmrLocalizationSDK.get_localization_result
+      ~RBAmrLocalizationSDK.localization_auto_init
+      ~RBAmrLocalizationSDK.localization_init
+      ~RBAmrLocalizationSDK.localization_random_init
+      ~RBAmrLocalizationSDK.localization_semi_auto_init
+      ~RBAmrLocalizationSDK.localization_start
+      ~RBAmrLocalizationSDK.localization_stop
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrLocalizationSDK.get_localization_result
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrLocalizationSDK.localization_auto_init
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrLocalizationSDK.localization_init
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrLocalizationSDK.localization_random_init
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrLocalizationSDK.localization_semi_auto_init
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrLocalizationSDK.localization_start
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrLocalizationSDK.localization_stop

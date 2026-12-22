@@ -1,0 +1,31 @@
+sdk.sensor
+==========
+
+``sdk.sensor`` of :class:`RBAmrSDK` (:doc:`rb_sdk.rb_sdk_cpp.amr`).
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBAmrSensorSDK
+   :show-inheritance:
+
+   .. rubric:: Functions
+
+   .. autosummary::
+      :nosignatures:
+
+      ~RBAmrSensorSDK.marker_scan_start
+      ~RBAmrSensorSDK.marker_scan_stop
+      ~RBAmrSensorSDK.register_marker
+      ~RBAmrSensorSDK.rtsp_subscribe
+      ~RBAmrSensorSDK.set_precision_node
+      ~RBAmrSensorSDK.set_safety_lidar_mode
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSensorSDK.marker_scan_start
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSensorSDK.marker_scan_stop
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSensorSDK.register_marker
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSensorSDK.rtsp_subscribe
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSensorSDK.set_precision_node
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrSensorSDK.set_safety_lidar_mode

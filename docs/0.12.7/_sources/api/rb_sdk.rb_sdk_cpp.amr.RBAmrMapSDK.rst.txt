@@ -1,0 +1,55 @@
+sdk.map
+=======
+
+``sdk.map`` of :class:`RBAmrSDK` (:doc:`rb_sdk.rb_sdk_cpp.amr`).
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBAmrMapSDK
+   :show-inheritance:
+
+   .. rubric:: Functions
+
+   .. autosummary::
+      :nosignatures:
+
+      ~RBAmrMapSDK.delete_map
+      ~RBAmrMapSDK.get_current_map
+      ~RBAmrMapSDK.get_map_cloud
+      ~RBAmrMapSDK.get_map_cloud_stream
+      ~RBAmrMapSDK.get_map_list
+      ~RBAmrMapSDK.get_map_topology
+      ~RBAmrMapSDK.map_load
+      ~RBAmrMapSDK.mapping_reload
+      ~RBAmrMapSDK.mapping_save
+      ~RBAmrMapSDK.mapping_start
+      ~RBAmrMapSDK.mapping_stop
+      ~RBAmrMapSDK.set_map_cloud
+      ~RBAmrMapSDK.set_map_topology
+      ~RBAmrMapSDK.topo_reload
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMapSDK.delete_map
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMapSDK.get_current_map
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMapSDK.get_map_cloud
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMapSDK.get_map_cloud_stream
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMapSDK.get_map_list
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMapSDK.get_map_topology
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMapSDK.map_load
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMapSDK.mapping_reload
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMapSDK.mapping_save
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMapSDK.mapping_start
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMapSDK.mapping_stop
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMapSDK.set_map_cloud
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMapSDK.set_map_topology
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMapSDK.topo_reload

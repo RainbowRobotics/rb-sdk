@@ -1,0 +1,78 @@
+sdk.status
+==========
+
+``sdk.status`` of :class:`RBAmrSDK` (:doc:`rb_sdk.rb_sdk_cpp.amr`).
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBAmrStatusSDK
+   :show-inheritance:
+
+   Also has every function of :class:`RBBaseSDK` (``connect()``, ``log()``, ...).
+
+   .. rubric:: Functions
+
+   .. autosummary::
+      :nosignatures:
+
+      ~RBAmrStatusSDK.get_global_path
+      ~RBAmrStatusSDK.get_info_category
+      ~RBAmrStatusSDK.get_lidar2d
+      ~RBAmrStatusSDK.get_local_path
+      ~RBAmrStatusSDK.get_move_status
+      ~RBAmrStatusSDK.get_status
+      ~RBAmrStatusSDK.get_variable
+      ~RBAmrStatusSDK.on_camera_depth
+      ~RBAmrStatusSDK.on_global_path
+      ~RBAmrStatusSDK.on_info_status
+      ~RBAmrStatusSDK.on_lidar2d
+      ~RBAmrStatusSDK.on_lidar3d
+      ~RBAmrStatusSDK.on_local_path
+      ~RBAmrStatusSDK.on_log
+      ~RBAmrStatusSDK.on_move_status
+      ~RBAmrStatusSDK.on_notify
+      ~RBAmrStatusSDK.on_obstacle
+      ~RBAmrStatusSDK.on_obstacle_map
+      ~RBAmrStatusSDK.on_safety
+      ~RBAmrStatusSDK.on_status
+      ~RBAmrStatusSDK.on_trajectory
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrStatusSDK.get_global_path
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrStatusSDK.get_info_category
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrStatusSDK.get_lidar2d
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrStatusSDK.get_local_path
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrStatusSDK.get_move_status
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrStatusSDK.get_status
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrStatusSDK.get_variable
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrStatusSDK.on_camera_depth
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrStatusSDK.on_global_path
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrStatusSDK.on_info_status
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrStatusSDK.on_lidar2d
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrStatusSDK.on_lidar3d
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrStatusSDK.on_local_path
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrStatusSDK.on_log
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrStatusSDK.on_move_status
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrStatusSDK.on_notify
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrStatusSDK.on_obstacle
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrStatusSDK.on_obstacle_map
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrStatusSDK.on_safety
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrStatusSDK.on_status
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrStatusSDK.on_trajectory
