@@ -1,0 +1,64 @@
+RBY1
+====
+
+.. code-block:: cpp
+
+   #include <rainbow/rb_sdk/rby1/rb_rby1_sdk.hpp>
+
+SDK
+---
+
+.. doxygenclass:: RBRby1SDK
+   :project: rb_sdk
+   :members:
+
+Types
+-----
+
+.. doxygenstruct:: RBRby1SystemTime
+   :project: rb_sdk
+   :members:
+
+.. doxygenstruct:: RBRby1Timestamp
+   :project: rb_sdk
+   :members:
+
+.. doxygenstruct:: RBRby1Bytes
+   :project: rb_sdk
+   :members:
+
+.. doxygenclass:: RBRby1CommandHandle
+   :project: rb_sdk
+   :members:
+
+.. doxygenclass:: RBRby1CommandStream
+   :project: rb_sdk
+   :members:
+
+.. doxygenclass:: RBRby1SerialStream
+   :project: rb_sdk
+   :members:
+
+.. doxygenstruct:: RBRby1CommandResult
+   :project: rb_sdk
+   :members:
+
+.. doxygenstruct:: RBRby1EmergencyStopResult
+   :project: rb_sdk
+   :members:
+
+.. doxygenstruct:: RBRby1JointLimit
+   :project: rb_sdk
+   :members:
+
+.. doxygenstruct:: RBRby1JointLimits
+   :project: rb_sdk
+   :members:
+
+.. doxygenstruct:: RBRby1Controller
+   :project: rb_sdk
+   :members:
+
+.. doxygenfile:: rb_rby1_sdk.hpp
+   :project: rb_sdk
+   :sections: enum typedef func

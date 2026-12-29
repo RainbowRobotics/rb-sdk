@@ -1,0 +1,37 @@
+sdk.program
+===========
+
+``sdk.program`` of :class:`RBAmrSDK` (:doc:`rb_sdk.rb_sdk_cpp.amr`).
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBAmrProgramSDK
+   :show-inheritance:
+
+   .. rubric:: Functions
+
+   .. autosummary::
+      :nosignatures:
+
+      ~RBAmrProgramSDK.call_halt
+      ~RBAmrProgramSDK.call_pause
+      ~RBAmrProgramSDK.call_program_after
+      ~RBAmrProgramSDK.call_program_before
+      ~RBAmrProgramSDK.call_resume
+      ~RBAmrProgramSDK.get_program_version
+      ~RBAmrProgramSDK.send_acs
+      ~RBAmrProgramSDK.set_begin
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrProgramSDK.call_halt
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrProgramSDK.call_pause
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrProgramSDK.call_program_after
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrProgramSDK.call_program_before
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrProgramSDK.call_resume
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrProgramSDK.get_program_version
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrProgramSDK.send_acs
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrProgramSDK.set_begin

@@ -1,0 +1,24 @@
+Python SDK
+==========
+
+Install with ``pip install rainbow-rb-sdk`` and import from ``rainbow.rb_sdk``.
+
+.. toctree::
+   :maxdepth: 1
+
+   rb_sdk.rb_sdk_cpp.base
+   rb_sdk.rb_sdk_cpp.manipulate
+   rb_sdk.rb_sdk_cpp.amr
+   rb_sdk.rb_sdk_cpp.rby1
+   rb_sdk.rb_sdk_cpp.program
+   rb_sdk.rb_sdk_cpp.plugin_program_context
+   rb_sdk.rb_sdk_cpp.plugin_call
+   rb_sdk.rb_sdk_cpp.exceptions
+
+.. toctree::
+   :maxdepth: 1
+   :caption: Other Python modules
+
+   rb_sdk.amr_sdk
+   rb_sdk.base_sdk
+   rb_sdk.schema

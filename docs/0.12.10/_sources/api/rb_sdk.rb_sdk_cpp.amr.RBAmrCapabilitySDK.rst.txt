@@ -1,0 +1,49 @@
+sdk.capability
+==============
+
+``sdk.capability`` of :class:`RBAmrSDK` (:doc:`rb_sdk.rb_sdk_cpp.amr`).
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBAmrCapabilitySDK
+   :show-inheritance:
+
+   .. rubric:: Functions
+
+   .. autosummary::
+      :nosignatures:
+
+      ~RBAmrCapabilitySDK.get_capability_bms
+      ~RBAmrCapabilitySDK.get_capability_camera
+      ~RBAmrCapabilitySDK.get_capability_dock
+      ~RBAmrCapabilitySDK.get_capability_imu
+      ~RBAmrCapabilitySDK.get_capability_lidar2d
+      ~RBAmrCapabilitySDK.get_capability_lidar3d
+      ~RBAmrCapabilitySDK.get_capability_safety_bumper
+      ~RBAmrCapabilitySDK.get_capability_safety_interlock
+      ~RBAmrCapabilitySDK.get_capability_safety_io
+      ~RBAmrCapabilitySDK.get_capability_safety_obstacle
+      ~RBAmrCapabilitySDK.get_capability_safety_operation_stop
+      ~RBAmrCapabilitySDK.get_capability_safety_speed_control
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrCapabilitySDK.get_capability_bms
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrCapabilitySDK.get_capability_camera
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrCapabilitySDK.get_capability_dock
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrCapabilitySDK.get_capability_imu
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrCapabilitySDK.get_capability_lidar2d
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrCapabilitySDK.get_capability_lidar3d
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrCapabilitySDK.get_capability_safety_bumper
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrCapabilitySDK.get_capability_safety_interlock
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrCapabilitySDK.get_capability_safety_io
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrCapabilitySDK.get_capability_safety_obstacle
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrCapabilitySDK.get_capability_safety_operation_stop
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrCapabilitySDK.get_capability_safety_speed_control

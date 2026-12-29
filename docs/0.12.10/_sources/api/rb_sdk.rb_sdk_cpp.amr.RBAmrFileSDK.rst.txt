@@ -1,0 +1,28 @@
+sdk.file
+========
+
+``sdk.file`` of :class:`RBAmrSDK` (:doc:`rb_sdk.rb_sdk_cpp.amr`).
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBAmrFileSDK
+   :show-inheritance:
+
+   .. rubric:: Functions
+
+   .. autosummary::
+      :nosignatures:
+
+      ~RBAmrFileSDK.compress_files
+      ~RBAmrFileSDK.decompress_file
+      ~RBAmrFileSDK.delete_file
+      ~RBAmrFileSDK.get_file_chunk
+      ~RBAmrFileSDK.get_file_meta
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrFileSDK.compress_files
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrFileSDK.decompress_file
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrFileSDK.delete_file
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrFileSDK.get_file_chunk
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrFileSDK.get_file_meta

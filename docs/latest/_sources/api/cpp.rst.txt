@@ -1,0 +1,35 @@
+C++ SDK
+=======
+
+``librb_sdk``. Install the ``rainbow-rb-sdk-dev`` apt package (amd64 / arm64) from the rb-sdk APT repository:
+
+.. code-block:: bash
+
+   curl -fsSL https://rainbowrobotics.github.io/rb-sdk/rb-sdk-apt-repo.gpg.key \
+     | sudo gpg --dearmor -o /usr/share/keyrings/rb-sdk-apt.gpg
+   echo 'deb [signed-by=/usr/share/keyrings/rb-sdk-apt.gpg] https://rainbowrobotics.github.io/rb-sdk stable main' \
+     | sudo tee /etc/apt/sources.list.d/rb-sdk.list
+   sudo apt update
+   sudo apt install rainbow-rb-sdk-dev
+
+``rainbow-rb-sdk-dev`` pulls in the exact-version runtime (``rainbow-rb-sdk``) and ``rainbow-rb-zenoh(-dev)``. Use ``dev`` instead of ``stable`` for pre-release builds. To upgrade, use ``sudo apt install rainbow-rb-sdk-dev`` or ``sudo apt full-upgrade`` (plain ``apt upgrade`` may hold the package back when dependencies change).
+
+Then link it from CMake:
+
+.. code-block:: cmake
+
+   find_package(rb_sdk REQUIRED)
+   target_link_libraries(my_plugin PRIVATE rb_sdk::rb_sdk)
+
+AMR is available only in the Python SDK.
+
+.. toctree::
+   :maxdepth: 1
+
+   cpp.base
+   cpp.manipulate
+   cpp.rby1
+   cpp.program
+   cpp.plugin
+   cpp.types
+   cpp.internals

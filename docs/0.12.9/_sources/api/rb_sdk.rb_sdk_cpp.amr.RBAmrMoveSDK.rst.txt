@@ -1,0 +1,72 @@
+sdk.move
+========
+
+``sdk.move`` of :class:`RBAmrSDK` (:doc:`rb_sdk.rb_sdk_cpp.amr`).
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBAmrMoveSDK
+   :show-inheritance:
+
+   Also has every function of :class:`RBBaseSDK` (``connect()``, ``log()``, ...).
+
+   .. rubric:: Functions
+
+   .. autosummary::
+      :nosignatures:
+
+      ~RBAmrMoveSDK.get_move_result
+      ~RBAmrMoveSDK.on_action_history
+      ~RBAmrMoveSDK.on_action_queue
+      ~RBAmrMoveSDK.on_charging_notice
+      ~RBAmrMoveSDK.on_move_result
+      ~RBAmrMoveSDK.on_multi_arrival
+      ~RBAmrMoveSDK.send_move_circular
+      ~RBAmrMoveSDK.send_move_goal
+      ~RBAmrMoveSDK.send_move_jog
+      ~RBAmrMoveSDK.send_move_pause
+      ~RBAmrMoveSDK.send_move_resume
+      ~RBAmrMoveSDK.send_move_rotate
+      ~RBAmrMoveSDK.send_move_stop
+      ~RBAmrMoveSDK.send_move_target
+      ~RBAmrMoveSDK.send_move_x_linear
+      ~RBAmrMoveSDK.send_move_y_linear
+      ~RBAmrMoveSDK.send_multi_enqueue
+      ~RBAmrMoveSDK.send_multi_path
+      ~RBAmrMoveSDK.send_multi_vobs
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMoveSDK.get_move_result
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMoveSDK.on_action_history
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMoveSDK.on_action_queue
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMoveSDK.on_charging_notice
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMoveSDK.on_move_result
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMoveSDK.on_multi_arrival
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMoveSDK.send_move_circular
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMoveSDK.send_move_goal
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMoveSDK.send_move_jog
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMoveSDK.send_move_pause
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMoveSDK.send_move_resume
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMoveSDK.send_move_rotate
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMoveSDK.send_move_stop
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMoveSDK.send_move_target
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMoveSDK.send_move_x_linear
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMoveSDK.send_move_y_linear
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMoveSDK.send_multi_enqueue
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMoveSDK.send_multi_path
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrMoveSDK.send_multi_vobs

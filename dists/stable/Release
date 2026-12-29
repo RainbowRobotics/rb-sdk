@@ -1,0 +1,31 @@
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Tue, 29 Dec 2026 08:35:01 +0000
+Label: rb-sdk
+Origin: RainbowRobotics
+Suite: stable
+MD5Sum:
+ df74e748ac34b243ddb5117ba1f458ae              151 Release
+ 713901d29416de6a8f966c847b452592            15266 main/binary-amd64/Packages
+ a991276ae858cade60e98d79efd934bf             2967 main/binary-amd64/Packages.gz
+ ebb85026940a14b7a9a806ce3efd3f34            15266 main/binary-arm64/Packages
+ 3991563f7db99830c724d042f3d3d897             2972 main/binary-arm64/Packages.gz
+SHA1:
+ 824f6c94f84e009ef5122725bfd10a1dc21064ee              151 Release
+ cd8409be03d22a3a26f4a1290ade38d38b229d62            15266 main/binary-amd64/Packages
+ 3489023ca8e1c98d0802c41ceda84b9715e96dca             2967 main/binary-amd64/Packages.gz
+ c0bdab73945d2b77d01b203ffcbdd4869663eb12            15266 main/binary-arm64/Packages
+ e15bcf162d25171292c599216acc9bdd7496a5be             2972 main/binary-arm64/Packages.gz
+SHA256:
+ de58261852f6b8c45263b26490207cfec9b8982f17e1aedec42db28d5c8ff1da              151 Release
+ 3970444fa333cea39981c463cc6bbd22873cb82f6cda00c9b88de4bad45688dd            15266 main/binary-amd64/Packages
+ a3fb8fcf3f63b8d2df3b82217f2fc539ba03e6a81472e466c5628072d2da44cc             2967 main/binary-amd64/Packages.gz
+ f2e3387ee73d5e98945cb3ddec5b4779c84ba27e7762a92d6aa50b8f02b62d76            15266 main/binary-arm64/Packages
+ cad37bc61a1dd3ad2e4faa6d4531ecb9c27feb02e8875173588ee56fcf0badee             2972 main/binary-arm64/Packages.gz
+SHA512:
+ cde1afe908a34fec03a7bae51241683a800c91fa7cd82424a8d592938ca0bf32b901fcfe6fd4a3ff3d5414f95dfae7680e52e19862e5542c5e55538d9bf54290              151 Release
+ a0b111b12923d981b5be25217172186a530438fcbf73a00624e708c4e73be67d9d92dae9bd4bc9c1e6ed629f71041fffe7fdfaee1cb2e940b48fc0698b829990            15266 main/binary-amd64/Packages
+ 2a10b4809ca52e03d148b86a15a15ae53f60e172df2c5f17f0c7c1ecccab5b085f5440ce2f65fe7c4d453ec5d7f4a7314f684a08088fe370485ce8c5c70989cb             2967 main/binary-amd64/Packages.gz
+ fbe92480d935722c678dca468f5a6320eecbe2a480121b18f18983637eb30e1478ff85df4801a74cb0995211db5b8cd6592eccb929b021af300de0ba699fcfc6            15266 main/binary-arm64/Packages
+ b6dc2a475d53853ae2d349472e5293839e1276dffd6e6781a740dd1eab0cf10ed8468d7b528ee7ac9d3f3da8bbf802d332f04a33e79f286f2255a51b4206ebb5             2972 main/binary-arm64/Packages.gz

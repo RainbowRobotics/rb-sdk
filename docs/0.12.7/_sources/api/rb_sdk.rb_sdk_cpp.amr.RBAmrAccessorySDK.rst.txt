@@ -1,0 +1,16 @@
+sdk.accessory
+=============
+
+``sdk.accessory`` of :class:`RBAmrSDK` (:doc:`rb_sdk.rb_sdk_cpp.amr`).
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBAmrAccessorySDK
+   :show-inheritance:
+
+   .. rubric:: Functions
+
+   .. autosummary::
+      :nosignatures:
+
+      ~RBAmrAccessorySDK.set_lift_power
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBAmrAccessorySDK.set_lift_power

@@ -1,0 +1,192 @@
+sdk.config
+==========
+
+``sdk.config`` of :class:`RBManipulateSDK` (:doc:`rb_sdk.rb_sdk_cpp.manipulate`).
+
+.. autoclass:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK
+   :show-inheritance:
+
+   Also has every function of :class:`RBBaseSDK` (``connect()``, ``log()``, ...).
+
+   .. rubric:: Functions
+
+   .. autosummary::
+      :nosignatures:
+
+      ~RBManipulateConfigSDK.call_config_controlbox
+      ~RBManipulateConfigSDK.call_config_flangeoption
+      ~RBManipulateConfigSDK.call_config_globpinlist
+      ~RBManipulateConfigSDK.call_config_gripperattach
+      ~RBManipulateConfigSDK.call_config_network
+      ~RBManipulateConfigSDK.call_config_robotarm
+      ~RBManipulateConfigSDK.call_config_toollist
+      ~RBManipulateConfigSDK.call_datalog_done
+      ~RBManipulateConfigSDK.call_datalog_start
+      ~RBManipulateConfigSDK.call_speedbar
+      ~RBManipulateConfigSDK.call_vibration_motion_off
+      ~RBManipulateConfigSDK.call_vibration_motion_on
+      ~RBManipulateConfigSDK.pop_gravity_vector
+      ~RBManipulateConfigSDK.pub_realtime_index
+      ~RBManipulateConfigSDK.save_area_parameter
+      ~RBManipulateConfigSDK.save_basic_joint_impedance
+      ~RBManipulateConfigSDK.save_collision_parameter
+      ~RBManipulateConfigSDK.save_coredata_pub_frequency
+      ~RBManipulateConfigSDK.save_deflection_compensation
+      ~RBManipulateConfigSDK.save_direct_teach_sensitivity
+      ~RBManipulateConfigSDK.save_globpin_parameter
+      ~RBManipulateConfigSDK.save_gravity_parameter
+      ~RBManipulateConfigSDK.save_gripper_attachment
+      ~RBManipulateConfigSDK.save_joint_kinematic_limit
+      ~RBManipulateConfigSDK.save_led_color_option
+      ~RBManipulateConfigSDK.save_robot_code
+      ~RBManipulateConfigSDK.save_selfcoll_parameter
+      ~RBManipulateConfigSDK.save_tool_list_parameter
+      ~RBManipulateConfigSDK.save_user_frame_parameter
+      ~RBManipulateConfigSDK.set_ascii_functioncall
+      ~RBManipulateConfigSDK.set_din_function_mask
+      ~RBManipulateConfigSDK.set_dout_function_mask
+      ~RBManipulateConfigSDK.set_external_axis_sync
+      ~RBManipulateConfigSDK.set_fixed_speed
+      ~RBManipulateConfigSDK.set_freedrive
+      ~RBManipulateConfigSDK.set_ik_damping_mode
+      ~RBManipulateConfigSDK.set_jacob_speed_mode
+      ~RBManipulateConfigSDK.set_joint_impedance
+      ~RBManipulateConfigSDK.set_joint_reference_filter
+      ~RBManipulateConfigSDK.set_master_mode
+      ~RBManipulateConfigSDK.set_move_break
+      ~RBManipulateConfigSDK.set_oprange_check
+      ~RBManipulateConfigSDK.set_out_collision_para
+      ~RBManipulateConfigSDK.set_program_flow_manage
+      ~RBManipulateConfigSDK.set_realtime_index
+      ~RBManipulateConfigSDK.set_remote_tcp
+      ~RBManipulateConfigSDK.set_self_collision_blind
+      ~RBManipulateConfigSDK.set_self_collision_para
+      ~RBManipulateConfigSDK.set_self_vibration_mode
+      ~RBManipulateConfigSDK.set_shift
+      ~RBManipulateConfigSDK.set_shift_landmark
+      ~RBManipulateConfigSDK.set_tcp_speed_bound
+      ~RBManipulateConfigSDK.set_timeconstraint
+      ~RBManipulateConfigSDK.set_toollist_num
+      ~RBManipulateConfigSDK.set_userframe_3points
+      ~RBManipulateConfigSDK.set_userframe_6dof
+      ~RBManipulateConfigSDK.set_userframe_num
+      ~RBManipulateConfigSDK.set_userframe_tcp
+      ~RBManipulateConfigSDK.set_wrist_singularity_mode
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.call_config_controlbox
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.call_config_flangeoption
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.call_config_globpinlist
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.call_config_gripperattach
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.call_config_network
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.call_config_robotarm
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.call_config_toollist
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.call_datalog_done
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.call_datalog_start
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.call_speedbar
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.call_vibration_motion_off
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.call_vibration_motion_on
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.pop_gravity_vector
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.pub_realtime_index
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.save_area_parameter
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.save_basic_joint_impedance
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.save_collision_parameter
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.save_coredata_pub_frequency
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.save_deflection_compensation
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.save_direct_teach_sensitivity
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.save_globpin_parameter
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.save_gravity_parameter
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.save_gripper_attachment
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.save_joint_kinematic_limit
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.save_led_color_option
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.save_robot_code
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.save_selfcoll_parameter
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.save_tool_list_parameter
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.save_user_frame_parameter
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_ascii_functioncall
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_din_function_mask
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_dout_function_mask
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_external_axis_sync
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_fixed_speed
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_freedrive
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_ik_damping_mode
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_jacob_speed_mode
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_joint_impedance
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_joint_reference_filter
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_master_mode
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_move_break
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_oprange_check
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_out_collision_para
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_program_flow_manage
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_realtime_index
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_remote_tcp
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_self_collision_blind
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_self_collision_para
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_self_vibration_mode
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_shift
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_shift_landmark
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_tcp_speed_bound
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_timeconstraint
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_toollist_num
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_userframe_3points
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_userframe_6dof
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_userframe_num
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_userframe_tcp
+
+   .. automethod:: rb_sdk.rb_sdk_cpp.RBManipulateConfigSDK.set_wrist_singularity_mode

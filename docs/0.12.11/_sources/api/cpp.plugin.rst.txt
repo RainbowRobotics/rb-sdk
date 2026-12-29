@@ -1,0 +1,43 @@
+Plugin
+======
+
+.. code-block:: cpp
+
+   #include <rainbow/rb_sdk/plugin/rb_plugin.hpp>
+
+SDK
+---
+
+.. doxygenclass:: rb_plugin::RBPluginCall
+   :project: rb_sdk
+   :members:
+
+.. doxygenclass:: rb_plugin::PluginProgramContext
+   :project: rb_sdk
+   :members:
+
+Types
+-----
+
+.. doxygenclass:: rb_plugin::Subscription
+   :project: rb_sdk
+   :members:
+
+.. doxygenclass:: rb_plugin::PluginRouter
+   :project: rb_sdk
+   :members:
+
+Exceptions
+----------
+
+.. doxygenclass:: rb_plugin::RBPluginGatewayError
+   :project: rb_sdk
+   :members:
+
+.. doxygenclass:: rb_plugin::PluginRouteError
+   :project: rb_sdk
+   :members:
+
+.. doxygenstruct:: rb_plugin::PluginStopped
+   :project: rb_sdk
+   :members:
